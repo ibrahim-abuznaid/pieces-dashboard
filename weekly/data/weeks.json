@@ -83702,16 +83702,375 @@
         ]
       },
       "tickets": {
-        "status": "no-data",
-        "reason": "Linear refresh pending — internal dashboard wrote NEEDS-LINEAR-REFRESH"
+        "status": "ok",
+        "total": 33,
+        "inReview": 150,
+        "byPerson": {
+          "kishan": 14,
+          "sanket": 4,
+          "odai": 15,
+          "talal": 0
+        },
+        "prsMerged": {
+          "kishan": 3,
+          "sanket": 4,
+          "odai": 5,
+          "talal": 0
+        },
+        "reviews": {
+          "kishan": 7,
+          "sanket": 8,
+          "odai": 2,
+          "talal": 0
+        },
+        "shipped": [
+          {
+            "id": "PIE-927",
+            "title": "Teams 'New Channel Message' and 'New Chat Message' fail every poll once Microsoft expires their sync token",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1164",
+            "title": "Microsoft Teams 'New Channel Message' and 'New Chat Message' run for system events and deleted posts",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1167",
+            "title": "Microsoft Teams triggers and dropdowns ignore Microsoft's 'wait before retrying' signal when throttled",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-926",
+            "title": "Teams message flows on a long, busy channel or chat never deliver messages because the first sync times out",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-999",
+            "title": "Microsoft Teams message flows keep watching the old channel or chat after you switch to a new one",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1153",
+            "title": "Slack 'New Team Custom Emoji' test returns and saves one sample per custom emoji, thousands in big workspaces",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1156",
+            "title": "Slack 'New Team Custom Emoji' puts 'alias:name' text in Image URL when someone adds an emoji alias",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-899",
+            "title": "Slack command triggers never fire for a command set up with a capital letter or a stray space",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-901",
+            "title": "Slack reaction triggers filtered on an emoji ignore reactions from people who have a skin tone set",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-893",
+            "title": "Slack direct-message triggers silently drop messages when Slack rate-limits a lookup (Bot Token connections)",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-998",
+            "title": "Slack 'New Mention in Channel' flows run when a watched person joins or leaves a channel",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-900",
+            "title": "Slack command triggers hand links, emails and symbols like & to the flow wrapped in Slack's raw formatting",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1000",
+            "title": "Slack new-message triggers run the flow again when someone edits or deletes a message",
+            "assignee": "kishan",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-767",
+            "title": "Amazon Textract: let the Multi-Page action take a file and upload it to S3 inside the step",
+            "assignee": "odai",
+            "team": "Pieces"
+          },
+          {
+            "id": "GIT-2114",
+            "title": "[Feature]: OpenAI piece: run steps saved with a retired model ID on its documented replacement",
+            "assignee": "odai",
+            "team": "GIT"
+          },
+          {
+            "id": "GIT-2079",
+            "title": "[BUG] [Pieces] Google Gemini model dropdown hides every Gemini 3+ text model (hard-coded prefix whitelist)",
+            "assignee": "kishan",
+            "team": "GIT"
+          },
+          {
+            "id": "GIT-2090",
+            "title": "[Feature]: Slack New Button Click trigger (community PR 17500)",
+            "assignee": "odai",
+            "team": "GIT"
+          },
+          {
+            "id": "PIE-1110",
+            "title": "Okta 'New Event' leaves its event hook active in Okta after the flow is turned off",
+            "assignee": "sanket",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-905",
+            "title": "Wrike \"New Task\" crashes, \"New Folder\" never fires, and \"New Subtask\" fires on every event except subtasks",
+            "assignee": "sanket",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1107",
+            "title": "Google Sheets 'Get All Rows' and 'Get Next Rows' fail when row 1 is blank, even with column names turned off",
+            "assignee": "odai",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1118",
+            "title": "Google Sheets 'New Worksheet' can run for every existing tab when the flow is turned off during a check",
+            "assignee": "odai",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1163",
+            "title": "Google Sheets 'Get Row by Number' and 'Get Next Rows' fail when Header Row is below an empty row 1",
+            "assignee": "odai",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1112",
+            "title": "Google Sheets row triggers ignore a sheet change when Google's notification also reports another change type",
+            "assignee": "odai",
+            "team": "Pieces"
+          },
+          {
+            "id": "PIE-1154",
+            "title": "Google Sheets 'New or Updated Row' misses a row changed back to a value it had under 30 seconds earlier",
+            "assignee": "odai",
+            "team": "Pieces"
+          }
+        ]
       },
       "shipping": {
-        "status": "no-data",
-        "reason": "internal dashboard GitHub data only reaches 2026-11-21, but this week ends 2026-11-27 — needs a full refresh"
+        "status": "ok",
+        "prsMerged": 12,
+        "piecePrs": 12,
+        "byPerson": {
+          "kishan": 3,
+          "sanket": 4,
+          "odai": 5,
+          "talal": 0
+        },
+        "reviews": 17,
+        "reviewsByPerson": {
+          "kishan": 7,
+          "sanket": 8,
+          "odai": 2,
+          "talal": 0
+        },
+        "reviewsApprox": true,
+        "shipped": [
+          {
+            "number": 17852,
+            "title": "chore(goodmem): bump vitest to 5.0.5",
+            "url": "https://github.com/activepieces/activepieces/pull/17852",
+            "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 17727,
+            "title": "fix(microsoft-teams): message triggers stop skipping, failing and running for system events",
+            "url": "https://github.com/activepieces/activepieces/pull/17727",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 17661,
+            "title": "fix(slack): triggers ignore edits and notices, match commands and skin tones",
+            "url": "https://github.com/activepieces/activepieces/pull/17661",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 17792,
+            "title": "fix(openai): keep steps saved with retired GPT-5 models running on their replacements",
+            "url": "https://github.com/activepieces/activepieces/pull/17792",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17780,
+            "title": "feat(slack): New Button Click trigger",
+            "url": "https://github.com/activepieces/activepieces/pull/17780",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17770,
+            "title": "feat(sage-intacct): new piece: contacts, customers, vendors, invoices, bills, payments, lookups",
+            "url": "https://github.com/activepieces/activepieces/pull/17770",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17737,
+            "title": "fix(okta): new event removes its Okta event hook when the flow is turned off",
+            "url": "https://github.com/activepieces/activepieces/pull/17737",
+            "author": "sanket",
+            "kind": "mixed"
+          },
+          {
+            "number": 17732,
+            "title": "fix(wrike): new task, folder and subtask triggers fire once per matching event",
+            "url": "https://github.com/activepieces/activepieces/pull/17732",
+            "author": "sanket",
+            "kind": "mixed"
+          },
+          {
+            "number": 17454,
+            "title": "fix(google-sheets): row triggers stop sending duplicate, blank and lost rows; header-row fixes",
+            "url": "https://github.com/activepieces/activepieces/pull/17454",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17729,
+            "title": "fix(schedule): show real GMT offsets in the timezone dropdown",
+            "url": "https://github.com/activepieces/activepieces/pull/17729",
+            "author": "sanket",
+            "kind": "pieces"
+          },
+          {
+            "number": 17725,
+            "title": "fix(salesforce): New Case in Queue runs once when a Case re-enters the queue between checks",
+            "url": "https://github.com/activepieces/activepieces/pull/17725",
+            "author": "sanket",
+            "kind": "mixed"
+          },
+          {
+            "number": 17626,
+            "title": "feat(http-oauth2): make Scopes optional on the HTTP (OAuth2) connection",
+            "url": "https://github.com/activepieces/activepieces/pull/17626",
+            "author": "odai",
+            "kind": "mixed"
+          }
+        ]
       },
       "qaSweeps": {
-        "status": "no-data",
-        "reason": "qa.json only reaches 2026-11-21, but this week ends 2026-11-27 — needs a QA refresh"
+        "status": "ok",
+        "total": 210,
+        "fixed": 117,
+        "fixedThisWeek": 28,
+        "inReview": 38,
+        "inProgress": 3,
+        "open": 52,
+        "canceled": 0,
+        "byPerson": {
+          "kishan": {
+            "assigned": 85,
+            "fixed": 24,
+            "fixedThisWeek": 13,
+            "inReview": 35,
+            "inProgress": 2
+          },
+          "sanket": {
+            "assigned": 7,
+            "fixed": 5,
+            "fixedThisWeek": 4,
+            "inReview": 1,
+            "inProgress": 1
+          },
+          "odai": {
+            "assigned": 112,
+            "fixed": 82,
+            "fixedThisWeek": 11,
+            "inReview": 2,
+            "inProgress": 0
+          },
+          "talal": {
+            "assigned": 0,
+            "fixed": 0,
+            "fixedThisWeek": 0,
+            "inReview": 0,
+            "inProgress": 0
+          }
+        },
+        "others": {
+          "assigned": 0,
+          "fixed": 0,
+          "fixedThisWeek": 0,
+          "inReview": 0,
+          "inProgress": 0
+        },
+        "unassigned": {
+          "assigned": 6,
+          "fixed": 6,
+          "fixedThisWeek": 0,
+          "inReview": 0,
+          "inProgress": 0
+        },
+        "projects": [
+          {
+            "id": "P-PIE-366",
+            "name": "qa sweep 3",
+            "total": 210,
+            "fixed": 117,
+            "fixedThisWeek": 28,
+            "url": "https://linear.app/activepieces/project/qa-sweep-3-0f3675b93747",
+            "inReview": 38,
+            "inProgress": 3,
+            "open": 52
+          }
+        ],
+        "fixedIds": [
+          "PIE-893",
+          "PIE-899",
+          "PIE-900",
+          "PIE-901",
+          "PIE-905",
+          "PIE-926",
+          "PIE-927",
+          "PIE-998",
+          "PIE-999",
+          "PIE-1000",
+          "PIE-1002",
+          "PIE-1104",
+          "PIE-1107",
+          "PIE-1109",
+          "PIE-1110",
+          "PIE-1112",
+          "PIE-1115",
+          "PIE-1118",
+          "PIE-1139",
+          "PIE-1153",
+          "PIE-1154",
+          "PIE-1156",
+          "PIE-1157",
+          "PIE-1160",
+          "PIE-1163",
+          "PIE-1164",
+          "PIE-1166",
+          "PIE-1167"
+        ]
       },
       "targets": {
         "aiActions": {
