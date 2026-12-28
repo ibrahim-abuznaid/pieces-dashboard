@@ -2,8 +2,8 @@
 // Tickets come from the internal pieces-team dashboard's already-refreshed data
 // files, NOT from a fresh Linear query — the Linear MCP is not reachable
 // headless, and refresh.sh already solves that. One Linear pipeline, not two.
-import { mondayOfWeekId } from '../../lib/isoweek.mjs';
 import { PEOPLE, zeroed } from './people.mjs';
+import { reviewsOrNull } from './reviews.mjs';
 const inWindow = (day, { start, end }) => Boolean(day) && day >= start && day <= end;
 
 // The queue the headline cannot show. `total` counts tickets CLOSED inside the
@@ -36,7 +36,7 @@ function inReviewOf(rows) {
   return total;
 }
 
-export function collectTickets({ window, weekId, readJson, linearRefreshPending }) {
+export function collectTickets({ window, readJson, linearRefreshPending }) {
   if (linearRefreshPending) {
     return { status: 'no-data', reason: 'Linear refresh pending — internal dashboard wrote NEEDS-LINEAR-REFRESH' };
   }
@@ -68,9 +68,7 @@ export function collectTickets({ window, weekId, readJson, linearRefreshPending 
       if (inWindow(e.d, window) && e.p in prsMerged) prsMerged[e.p] += 1;
     }
 
-    const monday = mondayOfWeekId(weekId);
-    const bucket = (github.reviews?.weekly ?? []).find((w) => w.w === monday);
-    const reviews = Object.fromEntries(PEOPLE.map((p) => [p, Number(bucket?.[p] ?? 0)]));
+    const reviews = reviewsOrNull(github, window);
 
     const shipped = (linear.recent ?? [])
       .filter((i) => inWindow(i.completedAt?.slice(0, 10), window))

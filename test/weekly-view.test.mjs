@@ -229,7 +229,7 @@ const ticketsFrom = (events) => collectTickets({
   window: { start: '2026-07-25', end: '2026-07-31' }, weekId: '2026-W31', linearRefreshPending: false,
   readJson: (name) => ({
     'linear.json': { stamp: '2026-07-31', events, recent: [] },
-    'github.json': { stamp: '2026-07-31', mergedEvents: [], reviews: { weekly: [] } },
+    'github.json': { stamp: '2026-07-31', mergedEvents: [], reviews: { events: [] } },
   }[name]),
 });
 
@@ -258,7 +258,7 @@ test('only the tiles that count people carry a per-person line', () =>
 test('every ok tile carries the full field set', () => {
   for (const t of buildView(archive).tiles.filter((x) => x.status === 'ok')) {
     assert.deepEqual(Object.keys(t).sort(),
-      ['actions', 'delta', 'inReview', 'key', 'links', 'note', 'perPerson', 'prior', 'reason', 'running', 'status', 'strip', 'targets', 'title', 'unit', 'value', 'wide']);
+      ['actions', 'delta', 'inReview', 'key', 'links', 'note', 'perPerson', 'prior', 'reason', 'reviewSplit', 'running', 'status', 'strip', 'targets', 'title', 'unit', 'value', 'wide']);
   }
 });
 
@@ -754,7 +754,7 @@ const shippingWith = (shipped) => ({ ...snap('2026-W31').shipping, shipped });
 
 test("the PRs merged tile's strip is the titles of the PRs it shipped", () =>
   assert.deepEqual(stripOf(buildView(archive), 'prsMerged'),
-    { kind: 'prs', label: 'Shipped', items: [{ name: 'X', href: 'https://g/9' }], rest: [], more: 0 }));
+    { kind: 'prs', label: 'Latest 1 of 7', items: [{ name: 'X', href: 'https://g/9' }], rest: [], more: 0 }));
 
 test('the PRs merged strip is capped like any other', () => {
   const shipped = Array.from({ length: STRIP_CAP + 1 }, (_, i) => ({ number: i, title: `pr ${i}`, url: 'u' }));
@@ -802,7 +802,7 @@ test('no detail of the private repo reaches the view model, whichever headline t
 // chip verbatim.
 test('the tickets strip is one linked chip per closed ticket', () =>
   assert.deepEqual(stripOf(buildView(archive), 'tickets'),
-    { kind: 'tickets', label: '', more: 0, rest: [],
+    { kind: 'tickets', label: 'Latest 1 of 11', more: 0, rest: [],
       items: [{ id: 'PIE-101', name: 'x', href: 'https://linear.app/activepieces/issue/PIE-101' }] }));
 
 // The id goes into a URL, so junk must cost the chip, never become a dead or
@@ -1706,10 +1706,53 @@ test('the QA delta is the fixes since the week before', () => {
   assert.equal(tileOf(v, 'qaSweeps').delta, 4);
 });
 
+// 2026-W51: the tile started counting a second sweep (P-PIE-518, 111 fixed,
+// 61 of them that week). The running total jumped 146 → 272; the week's work
+// was 15 + 61 = 76, not 126 — the other 50 were fixed before it was in scope.
+test('a sweep newly in scope adds its own week to the QA delta, not its whole history', () => {
+  const sweep518 = { id: 'P-PIE-518', name: 'Piece review sweep W1.1', url: 'https://linear.app/activepieces/project/piece-review-sweep-w11',
+    total: 314, fixed: 111, fixedThisWeek: 61, inReview: 7, inProgress: 4, open: 192 };
+  const w50 = qaLive({ total: 222, fixed: 146, fixedThisWeek: 24,
+    projects: [{ ...qaLive().projects[0], total: 222, fixed: 146, fixedThisWeek: 24 }] });
+  const w51 = qaLive({ total: 536, fixed: 272, fixedThisWeek: 76,
+    projects: [sweep518, { ...qaLive().projects[0], total: 222, fixed: 161, fixedThisWeek: 15 }] });
+  const w52 = qaLive({ total: 540, fixed: 280, fixedThisWeek: 8,
+    projects: [{ ...sweep518, total: 318, fixed: 116, fixedThisWeek: 5 }, { ...qaLive().projects[0], total: 222, fixed: 164, fixedThisWeek: 3 }] });
+  const v = buildView({ weeks: [snap('2026-W50', { qaSweeps: w50 }), snap('2026-W51', { qaSweeps: w51 }), snap('2026-W52', { qaSweeps: w52 })] }, { weekId: '2026-W51' });
+  assert.equal(tileOf(v, 'qaSweeps').value, 272);
+  assert.equal(tileOf(v, 'qaSweeps').delta, 76);
+  const next = buildView({ weeks: [snap('2026-W50', { qaSweeps: w50 }), snap('2026-W51', { qaSweeps: w51 }), snap('2026-W52', { qaSweeps: w52 })] });
+  assert.equal(tileOf(next, 'qaSweeps').delta, 8);
+  assert.equal(tileOf(next, 'qaSweeps').prior, 76, 'the week after reads the same +76 as last week');
+});
+
+test('a QA week whose projects do not add up to its total keeps the plain running difference', () => {
+  const w50 = qaLive({ fixed: 2, fixedThisWeek: 2, projects: [{ ...qaLive().projects[0], fixed: 2, fixedThisWeek: 2 }] });
+  const w51 = qaLive({ fixed: 9, fixedThisWeek: 7, projects: [{ ...qaLive().projects[0], fixed: 6, fixedThisWeek: 4 }] });
+  const v = buildView({ weeks: [snap('2026-W50', { qaSweeps: w50 }), snap('2026-W51', { qaSweeps: w51 })] });
+  assert.equal(tileOf(v, 'qaSweeps').delta, 7);
+});
+
 test('a degraded QA week is a no-data tile with no rows, links or strip', () => {
   const t = qaTile({ status: 'no-data', reason: 'QA refresh pending' });
   assert.equal(t.status, 'no-data');
   assert.equal(t.targets, null);
   assert.equal(t.links, null);
   assert.equal(t.strip, null);
+});
+
+// ── 2026-12-28 audit: say what the lists and the ticket count hold ──────────
+test('a list shorter than its number says so, and a full one does not', async () => {
+  const { listLabel } = await import('../weekly/lib/view.mjs');
+  assert.equal(listLabel('Shipped', 20, 58), 'Latest 20 of 58');
+  assert.equal(listLabel('Shipped', 58, 58), 'Shipped');
+  assert.equal(listLabel('', 12, 104), 'Latest 12 of 104');
+  assert.equal(listLabel('', 12, undefined), '');
+});
+
+test('the tickets note says how many are also in the QA tile', async () => {
+  const { qaOverlapNote } = await import('../weekly/lib/view.mjs');
+  const snap = { qaSweeps: { status: 'ok', byPerson: { kishan: { fixedThisWeek: 60 }, odai: { fixedThisWeek: 38 } } } };
+  assert.equal(qaOverlapNote({}, snap), '98 of them are QA sweep tickets');
+  assert.equal(qaOverlapNote({}, { qaSweeps: { status: 'no-data' } }), '');
 });

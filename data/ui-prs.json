@@ -1,0 +1,1352 @@
+{
+ "openai": {
+  "pr": 16051,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T18:54:28Z"
+ },
+ "twitter": {
+  "pr": 16050,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T18:54:30Z"
+ },
+ "twilio": {
+  "pr": 16030,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T18:54:39Z"
+ },
+ "groq": {
+  "pr": 16048,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T18:55:51Z"
+ },
+ "rss": {
+  "pr": 16029,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:07:56Z"
+ },
+ "claude": {
+  "pr": 16031,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:08:14Z"
+ },
+ "ai": {
+  "pr": 16032,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:08:33Z"
+ },
+ "linear": {
+  "pr": 16052,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:08:56Z"
+ },
+ "perplexity-ai": {
+  "pr": 16060,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:09:12Z"
+ },
+ "apitable": {
+  "pr": 16061,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:09:26Z"
+ },
+ "stripe": {
+  "pr": 16063,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:09:54Z"
+ },
+ "google-my-business": {
+  "pr": 16062,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-03T20:10:22Z"
+ },
+ "supabase": {
+  "pr": 16103,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T05:20:03Z"
+ },
+ "linkedin": {
+  "pr": 16081,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T07:07:32Z"
+ },
+ "facebook-pages": {
+  "pr": 16101,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T07:07:59Z"
+ },
+ "clickup": {
+  "pr": 16112,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T07:26:51Z"
+ },
+ "telegram-bot": {
+  "pr": 16083,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T07:31:07Z"
+ },
+ "smtp": {
+  "pr": 16080,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T07:31:30Z"
+ },
+ "google-forms": {
+  "pr": 16078,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T07:42:41Z"
+ },
+ "lead-connector": {
+  "pr": 16104,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-06T08:19:42Z"
+ },
+ "github": {
+  "pr": 16379,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-12T13:55:37Z"
+ },
+ "http": {
+  "pr": 16358,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-12T13:56:03Z"
+ },
+ "google-tasks": {
+  "pr": 16377,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-12T13:56:34Z"
+ },
+ "google-sheets": {
+  "pr": 16361,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-12T13:57:04Z"
+ },
+ "gmail": {
+  "pr": 16359,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-12T14:12:28Z"
+ },
+ "sendinblue": {
+  "pr": 16375,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:46:34Z"
+ },
+ "google-docs": {
+  "pr": 16404,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:46:53Z"
+ },
+ "todoist": {
+  "pr": 16372,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:47:16Z"
+ },
+ "date-helper": {
+  "pr": 16364,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:47:52Z"
+ },
+ "slack": {
+  "pr": 16405,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:52:00Z"
+ },
+ "google-gemini": {
+  "pr": 16406,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:52:22Z"
+ },
+ "delay": {
+  "pr": 16403,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:53:04Z"
+ },
+ "google-drive": {
+  "pr": 16367,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-13T06:53:24Z"
+ },
+ "woocommerce": {
+  "pr": 16442,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T12:09:12Z"
+ },
+ "pdf": {
+  "pr": 16625,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:15Z"
+ },
+ "baserow": {
+  "pr": 16609,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:21Z"
+ },
+ "file-helper": {
+  "pr": 16613,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:35Z"
+ },
+ "firecrawl": {
+  "pr": 16601,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:41Z"
+ },
+ "math-helper": {
+  "pr": 16624,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:47Z"
+ },
+ "mailer-lite": {
+  "pr": 16608,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:53Z"
+ },
+ "resend": {
+  "pr": 16610,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:13:59Z"
+ },
+ "serp-api": {
+  "pr": 16599,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:05Z"
+ },
+ "apify": {
+  "pr": 16503,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:10Z"
+ },
+ "connections": {
+  "pr": 16607,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:16Z"
+ },
+ "trello": {
+  "pr": 16596,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:23Z"
+ },
+ "crypto": {
+  "pr": 16440,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:30Z"
+ },
+ "pushover": {
+  "pr": 16594,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:37Z"
+ },
+ "facebook-leads": {
+  "pr": 16598,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:43Z"
+ },
+ "tidycal": {
+  "pr": 16498,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:48Z"
+ },
+ "flow-helper": {
+  "pr": 16438,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:14:54Z"
+ },
+ "instagram-business": {
+  "pr": 16600,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:00Z"
+ },
+ "google-calendar": {
+  "pr": 16455,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:05Z"
+ },
+ "discord": {
+  "pr": 16453,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:11Z"
+ },
+ "jira-cloud": {
+  "pr": 16597,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:17Z"
+ },
+ "notion": {
+  "pr": 16454,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:23Z"
+ },
+ "calendly": {
+  "pr": 16441,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:29Z"
+ },
+ "shopify": {
+  "pr": 16499,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:35Z"
+ },
+ "wordpress": {
+  "pr": 16618,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T15:15:42Z"
+ },
+ "typeform": {
+  "pr": 16500,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T16:08:13Z"
+ },
+ "tables": {
+  "pr": 16448,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T16:09:12Z"
+ },
+ "tally": {
+  "pr": 16634,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T16:27:36Z"
+ },
+ "youtube": {
+  "pr": 16631,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T16:29:37Z"
+ },
+ "hubspot": {
+  "pr": 16641,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T16:30:55Z"
+ },
+ "open-router": {
+  "pr": 16614,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-19T16:33:10Z"
+ },
+ "postgres": {
+  "pr": 16783,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:50:05Z"
+ },
+ "sendfox": {
+  "pr": 16784,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:50:10Z"
+ },
+ "mysql": {
+  "pr": 16801,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:50:16Z"
+ },
+ "http-oauth2": {
+  "pr": 16802,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:50:26Z"
+ },
+ "salesforce": {
+  "pr": 16804,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:50:33Z"
+ },
+ "mastodon": {
+  "pr": 16793,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:50:57Z"
+ },
+ "qrcode": {
+  "pr": 16791,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:52:07Z"
+ },
+ "approval": {
+  "pr": 16790,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:52:12Z"
+ },
+ "cal-com": {
+  "pr": 16781,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T10:52:17Z"
+ },
+ "line": {
+  "pr": 16706,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T11:11:19Z"
+ },
+ "asana": {
+  "pr": 16710,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T11:11:59Z"
+ },
+ "mistral-ai": {
+  "pr": 16704,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T11:14:12Z"
+ },
+ "dropbox": {
+  "pr": 16805,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T11:24:02Z"
+ },
+ "google-contacts": {
+  "pr": 16595,
+  "author": "Talaljaber",
+  "mergedAt": "2026-10-25T11:39:48Z"
+ },
+ "microsoft-excel-365": {
+  "pr": 17059,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T14:55:56Z"
+ },
+ "microsoft-teams": {
+  "pr": 17867,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T15:15:41Z"
+ },
+ "hackernews": {
+  "pr": 17266,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T20:26:19Z"
+ },
+ "fireflies-ai": {
+  "pr": 17265,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T20:44:04Z"
+ },
+ "socialkit": {
+  "pr": 17264,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T20:48:49Z"
+ },
+ "sendy": {
+  "pr": 17263,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T20:51:31Z"
+ },
+ "binance": {
+  "pr": 17273,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T20:54:03Z"
+ },
+ "apollo": {
+  "pr": 17274,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T21:04:49Z"
+ },
+ "queue": {
+  "pr": 17275,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T21:05:57Z"
+ },
+ "jina-ai": {
+  "pr": 17277,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-29T21:07:47Z"
+ },
+ "buffer": {
+  "pr": 17272,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T11:44:17Z"
+ },
+ "azure-openai": {
+  "pr": 17276,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T11:44:35Z"
+ },
+ "sessions-us": {
+  "pr": 17285,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:19:38Z"
+ },
+ "dappier": {
+  "pr": 17363,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:23:01Z"
+ },
+ "whatsable": {
+  "pr": 17261,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:32:07Z"
+ },
+ "fathom": {
+  "pr": 17278,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:37:38Z"
+ },
+ "supadata": {
+  "pr": 17279,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:42:21Z"
+ },
+ "clicksend": {
+  "pr": 17281,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:45:42Z"
+ },
+ "certopus": {
+  "pr": 17282,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:48:52Z"
+ },
+ "google-vertexai": {
+  "pr": 17283,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:51:55Z"
+ },
+ "deepl": {
+  "pr": 17284,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T12:53:46Z"
+ },
+ "beehiiv": {
+  "pr": 17280,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T13:24:50Z"
+ },
+ "nifty": {
+  "pr": 17475,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T14:57:46Z"
+ },
+ "customer-io": {
+  "pr": 17468,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:03:26Z"
+ },
+ "zerobounce": {
+  "pr": 17471,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:05:53Z"
+ },
+ "brave-search": {
+  "pr": 17472,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:07:05Z"
+ },
+ "retune": {
+  "pr": 17364,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:08:18Z"
+ },
+ "gamma": {
+  "pr": 17365,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:09:51Z"
+ },
+ "greenpt": {
+  "pr": 17367,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:11:12Z"
+ },
+ "open-phone": {
+  "pr": 17366,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:32:43Z"
+ },
+ "hume-ai": {
+  "pr": 17469,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T15:34:15Z"
+ },
+ "spotify": {
+  "pr": 17476,
+  "author": "Talaljaber",
+  "mergedAt": "2026-11-30T16:00:24Z"
+ },
+ "graphql": {
+  "pr": 17109,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:01:09Z"
+ },
+ "data-summarizer": {
+  "pr": 17068,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:09:59Z"
+ },
+ "tavily": {
+  "pr": 17110,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:10:41Z"
+ },
+ "sftp": {
+  "pr": 17111,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:10:41Z"
+ },
+ "contiguity": {
+  "pr": 17114,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:11:50Z"
+ },
+ "assemblyai": {
+  "pr": 17118,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:14:25Z"
+ },
+ "tags": {
+  "pr": 17108,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:17:19Z"
+ },
+ "ntfy": {
+  "pr": 17144,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:22:47Z"
+ },
+ "vbout": {
+  "pr": 17115,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T10:28:39Z"
+ },
+ "xml": {
+  "pr": 17254,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T11:49:19Z"
+ },
+ "deepseek": {
+  "pr": 17258,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T11:53:10Z"
+ },
+ "exa": {
+  "pr": 17147,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T11:55:07Z"
+ },
+ "amazon-s3": {
+  "pr": 17477,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T11:55:07Z"
+ },
+ "activecampaign": {
+  "pr": 17503,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T12:05:17Z"
+ },
+ "zoho-mail": {
+  "pr": 17259,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T12:07:19Z"
+ },
+ "gravityforms": {
+  "pr": 17255,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T12:14:27Z"
+ },
+ "connectuc": {
+  "pr": 17149,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T12:26:03Z"
+ },
+ "fillout-forms": {
+  "pr": 17257,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T12:53:21Z"
+ },
+ "nocodb": {
+  "pr": 17116,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T12:54:41Z"
+ },
+ "zoho-crm": {
+  "pr": 17478,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T13:24:50Z"
+ },
+ "mongodb": {
+  "pr": 17146,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-01T13:47:48Z"
+ },
+ "image-router": {
+  "pr": 17587,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T20:50:42Z"
+ },
+ "youform": {
+  "pr": 17625,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T20:52:26Z"
+ },
+ "afforai": {
+  "pr": 17629,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T20:55:29Z"
+ },
+ "bika": {
+  "pr": 17616,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T20:56:55Z"
+ },
+ "timelines-ai": {
+  "pr": 17618,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T20:57:48Z"
+ },
+ "apitemplate-io": {
+  "pr": 17588,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T20:58:07Z"
+ },
+ "reachinbox": {
+  "pr": 17620,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T21:03:25Z"
+ },
+ "webscraping-ai": {
+  "pr": 17615,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T21:04:20Z"
+ },
+ "kapso": {
+  "pr": 17617,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T21:06:43Z"
+ },
+ "eden-ai": {
+  "pr": 17589,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-02T21:20:29Z"
+ },
+ "imap": {
+  "pr": 16835,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T16:11:47Z"
+ },
+ "image-helper": {
+  "pr": 16782,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T16:20:51Z"
+ },
+ "sendgrid": {
+  "pr": 17054,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T16:39:56Z"
+ },
+ "mailchimp": {
+  "pr": 17056,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T16:46:22Z"
+ },
+ "acumbamail": {
+  "pr": 17055,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T16:49:20Z"
+ },
+ "whatsapp": {
+  "pr": 16849,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:15:45Z"
+ },
+ "cohere": {
+  "pr": 17515,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:17:37Z"
+ },
+ "asknews": {
+  "pr": 17517,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:21:21Z"
+ },
+ "localai": {
+  "pr": 17518,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:25:16Z"
+ },
+ "pinterest": {
+  "pr": 16948,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:27:07Z"
+ },
+ "pastebin": {
+  "pr": 17521,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:28:27Z"
+ },
+ "gotify": {
+  "pr": 17584,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:31:55Z"
+ },
+ "chatbase": {
+  "pr": 17632,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:36:27Z"
+ },
+ "presentation": {
+  "pr": 17066,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:39:25Z"
+ },
+ "reoon-verifier": {
+  "pr": 17065,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T17:54:10Z"
+ },
+ "opnform": {
+  "pr": 17585,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:03:46Z"
+ },
+ "skyvern": {
+  "pr": 17634,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:06:19Z"
+ },
+ "bitly": {
+  "pr": 17516,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:09:43Z"
+ },
+ "circle": {
+  "pr": 17635,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:10:51Z"
+ },
+ "returning-ai": {
+  "pr": 17690,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:18:00Z"
+ },
+ "robolly": {
+  "pr": 17691,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:21:17Z"
+ },
+ "frame": {
+  "pr": 17692,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:23:17Z"
+ },
+ "manychat": {
+  "pr": 17696,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:26:14Z"
+ },
+ "drupal": {
+  "pr": 17672,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:29:38Z"
+ },
+ "netlify": {
+  "pr": 17668,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:30:52Z"
+ },
+ "simplepdf": {
+  "pr": 17698,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:45:41Z"
+ },
+ "chatwoot": {
+  "pr": 17699,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:48:12Z"
+ },
+ "instasent": {
+  "pr": 17716,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:51:53Z"
+ },
+ "poper": {
+  "pr": 17701,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T18:59:20Z"
+ },
+ "zoom": {
+  "pr": 17693,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T19:00:48Z"
+ },
+ "magical-api": {
+  "pr": 17715,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T19:02:36Z"
+ },
+ "browse-ai": {
+  "pr": 17717,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T19:05:35Z"
+ },
+ "pdfmonkey": {
+  "pr": 17671,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T19:07:12Z"
+ },
+ "generatebanners": {
+  "pr": 17700,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T19:27:02Z"
+ },
+ "google-search-console": {
+  "pr": 17673,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T19:51:30Z"
+ },
+ "browserless": {
+  "pr": 17702,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-05T20:10:40Z"
+ },
+ "runway": {
+  "pr": 17718,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:12:16Z"
+ },
+ "mcp": {
+  "pr": 17857,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:12:16Z"
+ },
+ "acuity-scheduling": {
+  "pr": 17740,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:13:25Z"
+ },
+ "json": {
+  "pr": 17860,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:14:26Z"
+ },
+ "elevenlabs": {
+  "pr": 17856,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:17:28Z"
+ },
+ "straico": {
+  "pr": 17861,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:20:21Z"
+ },
+ "dumpling-ai": {
+  "pr": 17719,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:27:37Z"
+ },
+ "cognito-forms": {
+  "pr": 17775,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:27:37Z"
+ },
+ "ghostcms": {
+  "pr": 17864,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:30:47Z"
+ },
+ "mindee": {
+  "pr": 17744,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:33:30Z"
+ },
+ "chargekeep": {
+  "pr": 17778,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:41:02Z"
+ },
+ "monday": {
+  "pr": 17865,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:43:52Z"
+ },
+ "data-mapper": {
+  "pr": 17823,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:45:31Z"
+ },
+ "scrapegrapghai": {
+  "pr": 17777,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:49:18Z"
+ },
+ "subflows": {
+  "pr": 17858,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:51:26Z"
+ },
+ "webhook": {
+  "pr": 17827,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T13:53:34Z"
+ },
+ "reddit": {
+  "pr": 17950,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T14:07:26Z"
+ },
+ "store": {
+  "pr": 17825,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T14:12:51Z"
+ },
+ "schedule": {
+  "pr": 17826,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T14:16:44Z"
+ },
+ "teable": {
+  "pr": 17779,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T14:45:40Z"
+ },
+ "text-helper": {
+  "pr": 17828,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T14:48:12Z"
+ },
+ "alai": {
+  "pr": 17741,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T14:49:50Z"
+ },
+ "convertkit": {
+  "pr": 17869,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T15:07:57Z"
+ },
+ "bettermode": {
+  "pr": 17745,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T15:19:01Z"
+ },
+ "emailit": {
+  "pr": 17776,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T15:27:17Z"
+ },
+ "kommo": {
+  "pr": 17670,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T15:58:23Z"
+ },
+ "krisp-call": {
+  "pr": 17286,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T16:03:32Z"
+ },
+ "razorpay": {
+  "pr": 17473,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T16:08:39Z"
+ },
+ "csv": {
+  "pr": 16836,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T16:10:05Z"
+ },
+ "microsoft-outlook": {
+  "pr": 16848,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T16:12:31Z"
+ },
+ "forms": {
+  "pr": 16941,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T16:13:34Z"
+ },
+ "microsoft-onedrive": {
+  "pr": 17866,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-06T16:15:33Z"
+ },
+ "google-slides": {
+  "pr": 18144,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:25:48Z"
+ },
+ "mautic": {
+  "pr": 18130,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:35:54Z"
+ },
+ "quickbooks": {
+  "pr": 18112,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:38:54Z"
+ },
+ "microsoft-todo": {
+  "pr": 18088,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:42:05Z"
+ },
+ "cloudinary": {
+  "pr": 17953,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:45:10Z"
+ },
+ "ticktick": {
+  "pr": 17952,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:47:46Z"
+ },
+ "systeme-io": {
+  "pr": 17932,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:50:10Z"
+ },
+ "bluesky": {
+  "pr": 17931,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:52:26Z"
+ },
+ "retable": {
+  "pr": 17930,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:53:29Z"
+ },
+ "jotform": {
+  "pr": 17928,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T12:56:28Z"
+ },
+ "drip": {
+  "pr": 18134,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:00:49Z"
+ },
+ "pdf-co": {
+  "pr": 18114,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:02:57Z"
+ },
+ "grist": {
+  "pr": 17951,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:03:42Z"
+ },
+ "runware": {
+  "pr": 18103,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:04:01Z"
+ },
+ "webflow": {
+  "pr": 16708,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:07:18Z"
+ },
+ "heartbeat": {
+  "pr": 18111,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:10:15Z"
+ },
+ "activepieces": {
+  "pr": 18087,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:33:00Z"
+ },
+ "attio": {
+  "pr": 18089,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T13:50:11Z"
+ },
+ "microsoft-outlook-calendar": {
+  "pr": 18104,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T14:09:57Z"
+ },
+ "xero": {
+  "pr": 18115,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T14:31:50Z"
+ },
+ "mailjet": {
+  "pr": 18133,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T15:04:22Z"
+ },
+ "microsoft-sharepoint": {
+  "pr": 18105,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T15:55:04Z"
+ },
+ "zendesk": {
+  "pr": 17958,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T16:45:07Z"
+ },
+ "pdfcrowd": {
+  "pr": 17746,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-08T17:08:02Z"
+ },
+ "wedof": {
+  "pr": 18403,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:25:04Z"
+ },
+ "gcloud-pubsub": {
+  "pr": 18400,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:28:28Z"
+ },
+ "agentx": {
+  "pr": 18399,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:29:35Z"
+ },
+ "snowflake": {
+  "pr": 18343,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:34:59Z"
+ },
+ "gitlab": {
+  "pr": 18341,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:40:47Z"
+ },
+ "instantly-ai": {
+  "pr": 18312,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:42:52Z"
+ },
+ "nuelink": {
+  "pr": 18310,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:44:40Z"
+ },
+ "brilliant-directories": {
+  "pr": 18309,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:45:32Z"
+ },
+ "zoho-books": {
+  "pr": 18276,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:50:16Z"
+ },
+ "scrapeless": {
+  "pr": 18274,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:55:23Z"
+ },
+ "telnyx": {
+  "pr": 18273,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T18:56:32Z"
+ },
+ "klaviyo": {
+  "pr": 18269,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T19:07:16Z"
+ },
+ "pinecone": {
+  "pr": 18267,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T19:15:08Z"
+ },
+ "taskade": {
+  "pr": 18113,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T19:53:10Z"
+ },
+ "mattermost": {
+  "pr": 18132,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:13:01Z"
+ },
+ "discourse": {
+  "pr": 18369,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:13:37Z"
+ },
+ "maileroo": {
+  "pr": 18086,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:13:55Z"
+ },
+ "square": {
+  "pr": 18268,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:17:14Z"
+ },
+ "totalcms": {
+  "pr": 18136,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:19:59Z"
+ },
+ "clockify": {
+  "pr": 18275,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:22:26Z"
+ },
+ "flowise": {
+  "pr": 18262,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:24:24Z"
+ },
+ "google-bigquery": {
+  "pr": 18344,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:25:54Z"
+ },
+ "microsoft-onenote": {
+  "pr": 18263,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:27:46Z"
+ },
+ "confluence": {
+  "pr": 18270,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:31:11Z"
+ },
+ "sender": {
+  "pr": 18277,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:33:32Z"
+ },
+ "coda": {
+  "pr": 18106,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:36:55Z"
+ },
+ "flowlu": {
+  "pr": 18090,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:41:27Z"
+ },
+ "constant-contact": {
+  "pr": 18264,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:49:16Z"
+ },
+ "odoo": {
+  "pr": 17929,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:55:50Z"
+ },
+ "softr": {
+  "pr": 18271,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T20:57:27Z"
+ },
+ "matrix": {
+  "pr": 18340,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T21:20:44Z"
+ },
+ "toggl-track": {
+  "pr": 18266,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T21:21:55Z"
+ },
+ "deepgram": {
+  "pr": 18311,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T21:25:58Z"
+ },
+ "short-io": {
+  "pr": 18402,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T21:36:03Z"
+ },
+ "vtiger": {
+  "pr": 18342,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T21:37:58Z"
+ },
+ "zoho-desk": {
+  "pr": 18265,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T21:47:08Z"
+ },
+ "intercom": {
+  "pr": 18315,
+  "author": "Talaljaber",
+  "mergedAt": "2026-12-15T22:16:18Z"
+ }
+}

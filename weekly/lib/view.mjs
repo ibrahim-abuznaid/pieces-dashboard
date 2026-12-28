@@ -20,6 +20,7 @@ import { pick, deltaFor } from './deltas.mjs';
 import { previousWeekId } from '../../lib/isoweek.mjs';
 import { landedRows } from './landed.mjs';
 import { targetsFor, checkedByPerson } from './targets.mjs';
+import { isTeamLogin } from '../collect/people.mjs';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -209,14 +210,19 @@ const httpsHref = (v) => (typeof v === 'string' && /^https:\/\//.test(v) ? v : u
 // missing it, or carrying a titleless entry, costs the strip and never the
 // tile's number. `href` is omitted rather than set undefined when the URL is
 // unusable, so a chip's shape says what it carries.
-function prStrip(shipped) {
+// A list can hold fewer rows than the number above it: the PR list was capped at 20
+// until 2026-12-28 and the ticket list still holds the newest 24. Say so.
+export const listLabel = (label, held, total) =>
+  (typeof total === 'number' && held < total ? `Latest ${held} of ${total}` : label);
+
+function prStrip(shipped, total) {
   const items = (Array.isArray(shipped) ? shipped : [])
     .filter((pr) => typeof pr?.title === 'string' && pr.title)
     .map(({ title, url }) => {
       const href = httpsHref(url);
       return href ? { name: prTitle(title), href } : { name: prTitle(title) };
     });
-  return items.length ? capped('prs', 'Shipped', items) : null;
+  return items.length ? capped('prs', listLabel('Shipped', items.length, total), items) : null;
 }
 
 // ── the tickets a week closed ───────────────────────────────────────────────
@@ -250,6 +256,14 @@ export function ticketTitle(title) {
   return out.charAt(0).toUpperCase() + out.slice(1);
 }
 
+// A QA sweep ticket somebody closed counts here and in the QA sweeps tile. Both are
+// right; the note keeps a reader from adding them up.
+export function qaOverlapNote(ws, snap) {
+  if (snap?.qaSweeps?.status !== 'ok') return '';
+  const n = Object.values(snap.qaSweeps.byPerson ?? {}).reduce((sum, p) => sum + (p?.fixedThisWeek ?? 0), 0);
+  return n > 0 ? `${n} of them are QA sweep tickets` : '';
+}
+
 function ticketStrip(ws) {
   const items = (Array.isArray(ws.shipped) ? ws.shipped : [])
     .filter((t) => typeof t?.id === 'string' && LINEAR_ID.test(t.id))
@@ -258,7 +272,7 @@ function ticketStrip(ws) {
       name: typeof t.title === 'string' && t.title ? ticketTitle(t.title) : '',
       href: ticketUrl(t.id),
     }));
-  return items.length ? capped('tickets', '', items) : null;
+  return items.length ? capped('tickets', listLabel('', items.length, ws.total), items) : null;
 }
 
 // ── the pieces the tester covers ────────────────────────────────────────────
@@ -292,6 +306,27 @@ function coveredStrip(ws) {
 // tickets FIXED, a running total; `total` is every ticket in scope, canceled
 // ones excluded. A week with no ticket of this team's yet — W31–W43: the
 // Engineering sweeps existed, ours did not — says so rather than "0 of 0".
+// The week's change in the running total, compared like with like, project by
+// project: a sweep the week before counted adds what it gained since; a sweep
+// newly in scope adds its own week's fixes, not its whole history. 2026-W51
+// first counted P-PIE-518 (111 fixed, 61 that week), and the plain difference
+// said +126 for a week that fixed 76. Null — the plain difference — when the
+// projects do not add up to the week's total, so a block that cannot be split
+// by project is read the way it always was.
+const qaDelta = (cur, prev) => {
+  const rows = Array.isArray(cur?.projects) ? cur.projects : [];
+  const fixedOf = new Map((Array.isArray(prev?.projects) ? prev.projects : []).map((p) => [p.id, p.fixed]));
+  if (!rows.length || !rows.every((p) => Number.isFinite(p.fixed))) return null;
+  if (rows.reduce((n, p) => n + p.fixed, 0) !== cur.fixed) return null;
+  let delta = 0;
+  for (const p of rows) {
+    if (Number.isFinite(fixedOf.get(p.id))) delta += p.fixed - fixedOf.get(p.id);
+    else if (Number.isFinite(p.fixedThisWeek)) delta += p.fixedThisWeek;
+    else return null;
+  }
+  return delta;
+};
+
 const qaUnit = (ws) => (ws.total > 0
   ? `of ${ws.total} QA ${plural(ws.total, 'ticket')} fixed`
   : 'QA tickets — none for the team yet');
@@ -371,6 +406,28 @@ function qaStrip(ws) {
     : { kind: 'tickets', label: 'Nothing fixed this week', items: [], rest: [], more: 0 };
 }
 
+// The plugin's bugs opened this week. IDS ONLY, for the same reason as qaStrip.
+function pluginStrip({ plugin }) {
+  const items = (Array.isArray(plugin.openedIds) ? plugin.openedIds : [])
+    .filter((id) => typeof id === 'string' && LINEAR_ID.test(id))
+    .map((id) => ({ id, name: '', href: ticketUrl(id) }));
+  return items.length
+    ? capped('tickets', 'Opened this week', items)
+    : { kind: 'tickets', label: 'Nothing opened this week', items: [], rest: [], more: 0 };
+}
+
+// Whose PRs a rollout's review queue holds: the team's or everybody else's. Read off the
+// roster when each queued row names its author, or off the count a collector stored
+// (outputSchema's rows carry none). Null when the parts would not add up to the queue.
+function reviewSplit(spec, ws, total) {
+  if (!Number.isInteger(total) || total === 0) return null;
+  if (Number.isInteger(ws.prOpenTeam)) return { team: ws.prOpenTeam, community: total - ws.prOpenTeam };
+  const rows = (Array.isArray(ws.roster) ? ws.roster : []).filter((r) => r.stage === 'review' || r.stage === 'pr-open');
+  if (rows.length !== total || !rows.every((r) => usable(r.author))) return null;
+  const team = rows.filter((r) => isTeamLogin(r.author)).length;
+  return { team, community: total - team };
+}
+
 // key, title, the metric the big number shows, and how to phrase it. A box is a
 // number, its unit and the pieces behind it: the sub-lines each one used to
 // carry (`9 live on cloud · 8 in review`, `28 tracked · 24 PRs open`,
@@ -435,7 +492,7 @@ const TILES = [
     // piece this line would repeat the headline back to the reader.
     note: (ws) => (typeof ws.piecePrs === 'number' && ws.piecePrs < ws.prsMerged
       ? `${ws.piecePrs} of them touched a piece` : ''),
-    strip: (ws) => prStrip(ws.shipped) },
+    strip: (ws) => prStrip(ws.shipped, ws.prsMerged) },
   // Tickets are not pieces, so the strip is ids and titles, each linking to the
   // ticket itself. Who closed them is the one line of detail management does
   // read, so it stays folded into this box rather than becoming a table.
@@ -447,13 +504,13 @@ const TILES = [
   // closed, so the two still cannot double-count a ticket.
   { key: 'tickets', title: 'Tickets solved', path: 'tickets.total',
     unit: () => 'closed this week', review: 'tickets.inReview',
-    perPerson: perPersonLine, strip: (ws) => ticketStrip(ws) },
+    perPerson: perPersonLine, strip: (ws) => ticketStrip(ws), note: qaOverlapNote },
   // Reviewing is most of what a maintainer does on a busy week and none of what
-  // the page used to show: 269 of them in six months, invisible. No strip --
-  // GitHub's search API cannot resolve a review below the week it happened in,
-  // which is also why the internal pull stamps these `approx` and why there is
-  // no list of individual reviews to link to.
+  // the page used to show: 269 of them in six months, invisible. Counted as PRs
+  // reviewed, by the review's own date (weekly/collect/reviews.mjs). No strip:
+  // the snapshot keeps the counts, not the list of PRs.
   { key: 'reviews', ws: 'shipping', title: 'Reviews given', path: 'shipping.reviews',
+    measured: (ws) => ws.reviews !== null, // null = that fetch failed, the PRs beside it did not
     unit: () => 'on other people\'s PRs',
     perPerson: (ws) => personLine(ws.reviewsByPerson, ws.reviews) },
   // Two headlines, chosen by what the snapshot measured. With coverage recorded
@@ -531,8 +588,20 @@ const TILES = [
   // same pill the rollouts carry; "+N in review" is the queue behind it. The
   // per-person rows are the assignment, not a target — see qaRows.
   { key: 'qaSweeps', title: 'QA sweeps', path: 'qaSweeps.fixed',
-    unit: qaUnit, review: 'qaSweeps.inReview', wide: true, running: true,
+    unit: qaUnit, review: 'qaSweeps.inReview', wide: true, running: true, delta: qaDelta,
     rows: qaRows, perPerson: qaPersonLine, links: qaLinks, strip: qaStrip },
+  // The bugs our piece-review plugin found (Ibrahim, 2026-12-28). The headline is what it
+  // OPENED, so the pill is this week's finds; how many are fixed is in the unit and the
+  // rows. Same Linear read as the sweeps above, so it fails with them, and absent from
+  // the weeks before the first such ticket.
+  { key: 'pluginBugs', ws: 'qaSweeps', title: 'Bugs found by the piece plugin', path: 'qaSweeps.plugin.total',
+    when: (ws) => Boolean(ws?.plugin),
+    unit: ({ plugin }) => `${plural(plugin.total, 'bug')} opened, ${plugin.fixed} fixed`,
+    review: 'qaSweeps.plugin.inReview', wide: true, running: true,
+    delta: (cur) => cur.plugin?.openedThisWeek ?? null,
+    rows: (ws) => qaRows(ws.plugin), perPerson: (ws) => qaPersonLine(ws.plugin),
+    links: (ws) => qaLinks(ws.plugin), strip: pluginStrip,
+    note: () => 'These tickets are also counted in QA sweeps' },
   // The property-UI rollout: pieces carrying the new step-settings UI — grouped
   // props, the essential/Advanced split, the widget set.
   //
@@ -684,10 +753,21 @@ const curatedNote = (v) =>
 // Null when the archive does not hold the literal previous ISO week, for the
 // reason deltaFor gives: a hole must not pass for one week's work. A running
 // total needs the week before THAT one too, and deltaFor checks it.
-function priorFor(weeks, selected, path, running) {
+function priorFor(weeks, selected, path, running, spec) {
   const before = weeks.find((w) => w.week === previousWeekId(selected.week));
   if (!before) return null;
-  return running ? deltaFor(weeks, before.week, path) : pick(before, path);
+  return running ? deltaOf(spec, weeks, before.week, path) : pick(before, path);
+}
+
+// deltaFor, unless the tile can compare the two weeks more closely (`spec.delta`,
+// today only the QA sweeps). Asked only where deltaFor found both weeks, so the
+// gap guard holds for it too; its null falls back to the plain difference.
+function deltaOf(spec, weeks, weekId, path) {
+  const plain = deltaFor(weeks, weekId, path);
+  if (plain === null || !spec.delta) return plain;
+  const at = weeks.findIndex((w) => w.week === weekId);
+  const key = spec.ws ?? spec.key;
+  return spec.delta(weeks[at][key], weeks[at - 1][key]) ?? plain;
 }
 
 // `opts.today` is accepted for caller symmetry with snapshot.mjs but deliberately
@@ -703,14 +783,14 @@ export function buildView(archive, { weekId, notes } = {}) {
   const selected = weeks.find((w) => w.week === weekId) ?? weeks.at(-1);
   const list = weeks.map((w) => w.week).reverse();
 
-  const tiles = TILES.map((spec) => {
+  const tiles = TILES.filter((spec) => !spec.when || spec.when(selected[spec.ws ?? spec.key])).map((spec) => {
     // `ws` defaults to `key` and differs only where two tiles read one
     // collector: PRs merged and Reviews given are both `shipping`, because they
     // come from one file, one freshness gate and one roster. Splitting them
     // into two collectors to satisfy a naming convention would have duplicated
     // all three.
     const ws = selected[spec.ws ?? spec.key];
-    if (ws?.status !== 'ok') {
+    if (ws?.status !== 'ok' || spec.measured?.(ws) === false) {
       // No strip on a degraded tile: that the number is missing is the only honest
       // content it has, and a stale list beside it would read as this week's work.
       // A workstream absent from the snapshot altogether lands here too — there is
@@ -719,7 +799,7 @@ export function buildView(archive, { weekId, notes } = {}) {
       return { key: spec.key, title: spec.title, wide: spec.wide === true,
                status: 'no-data', reason: NOT_MEASURED,
                value: null, delta: null, running: false, prior: null,
-               inReview: null, unit: '', strip: null, perPerson: '',
+               inReview: null, reviewSplit: null, unit: '', strip: null, perPerson: '',
                targets: null, note: '', actions: null, links: null };
     }
     // Resolved per week when the spec asks (pathFor), so value and delta always
@@ -732,14 +812,15 @@ export function buildView(archive, { weekId, notes } = {}) {
     return {
       key: spec.key, title: spec.title, wide: spec.wide === true, status: 'ok', reason: '',
       value: pick(selected, path),
-      delta: deltaFor(weeks, selected.week, path),
+      delta: deltaOf(spec, weeks, selected.week, path),
       running,
-      prior: priorFor(weeks, selected, path, running),
+      prior: priorFor(weeks, selected, path, running, spec),
       // `pick` is what keeps a real 0 apart from a count the snapshot never
       // took: it yields the number when there is one and null otherwise, so a
       // week written before a collector recorded its queue reports no queue
       // rather than an empty one. Whether a 0 draws is the template's call.
       inReview: spec.review ? pick(selected, spec.review) : null,
+      reviewSplit: spec.done ? reviewSplit(spec, ws, pick(selected, spec.review)) : null,
       unit: spec.unit(ws),
       strip: spec.strip?.(ws, spec, weeks, selected) ?? null,
       perPerson: targets ? '' : (spec.perPerson?.(ws) ?? ''),
@@ -749,7 +830,7 @@ export function buildView(archive, { weekId, notes } = {}) {
       // checked to add up to the same total, so every ticket closed stays in
       // view. A zero with no target behind it is not listed.
       targets,
-      note: curatedNote(notes?.[selected.week]?.[spec.key]) ?? spec.note?.(ws) ?? '',
+      note: curatedNote(notes?.[selected.week]?.[spec.key]) ?? spec.note?.(ws, selected) ?? '',
       // On every tile so the shape never varies; only AI actions fills it.
       actions: spec.actions?.(ws) ?? null,
       // Links under the headline — the sweeps' projects in Linear. Every tile

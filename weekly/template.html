@@ -352,8 +352,9 @@ function stripHtml(s) {
 // The "+" is not arithmetic and must not invite it. It marks the count as
 // ADDITIONAL to the number on its left — that one landed, this one has not — so
 // that a second figure on a tile cannot be read as a correction to the first.
-function inReviewHtml(n) {
+function inReviewHtml(n, split) {
   if (typeof n !== 'number' || n <= 0) return '';
+  if (split) return `<span class="inreview">+${num(split.team)} in review · ${num(split.community)} from the community</span>`;
   return `<span class="inreview">+${num(n)} in review</span>`;
 }
 
@@ -449,7 +450,7 @@ function tileHtml(t) {
       <div class="nodata"><b>No data</b> — ${esc(t.reason)}</div></div>`;
   }
   return `<div class="tile${wide}"><h2>${esc(t.title)}</h2>
-    <div><span class="big">${num(t.value)}</span><span class="unit">${esc(t.unit)}</span>${inReviewHtml(t.inReview)}${deltaHtml(t)}</div>
+    <div><span class="big">${num(t.value)}</span><span class="unit">${esc(t.unit)}</span>${inReviewHtml(t.inReview, t.reviewSplit)}${deltaHtml(t)}</div>
     ${actionsHtml(t.actions)}
     ${linksHtml(t.links)}
     ${targetsHtml(t.targets)}

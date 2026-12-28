@@ -1,1258 +1,1084 @@
 {
-  "fetched": "2026-10-09",
-  "since": "2026-09-18",
+  "fetched": "2026-12-28",
+  "since": "2026-12-07",
   "complete": true,
   "outputSchema": {
-    "mailjet": {
-      "pr": 16324,
+    "google-tasks": {
+      "pr": 18601,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-23T13:20:35Z"
+    },
+    "notion": {
+      "pr": 18593,
       "author": "kishanprmr",
-      "mergedAt": "2026-10-09T06:29:55Z"
-    },
-    "toggl-track": {
-      "pr": 16318,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-09T03:31:23Z"
-    },
-    "mautic": {
-      "pr": 16316,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-08T19:58:16Z"
-    },
-    "softr": {
-      "pr": 16300,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-09T03:28:34Z"
-    },
-    "robolly": {
-      "pr": 16297,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-08T20:00:59Z"
-    },
-    "localai": {
-      "pr": 16296,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-09T03:21:43Z"
-    },
-    "image-router": {
-      "pr": 16293,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-08T20:01:17Z"
-    },
-    "google-search-console": {
-      "pr": 16227,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T15:28:05Z"
-    },
-    "square": {
-      "pr": 16219,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T16:53:32Z"
-    },
-    "bika": {
-      "pr": 16217,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T11:21:10Z"
-    },
-    "browserless": {
-      "pr": 16215,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T11:55:15Z"
-    },
-    "totalcms": {
-      "pr": 16212,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T15:55:35Z"
-    },
-    "facebook-leads": {
-      "pr": 16209,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-07T11:07:53Z"
-    },
-    "amazon-s3": {
-      "pr": 16204,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-07T10:15:25Z"
-    },
-    "rss": {
-      "pr": 16202,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-07T09:36:10Z"
-    },
-    "drip": {
-      "pr": 16180,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T11:07:09Z"
-    },
-    "firecrawl": {
-      "pr": 16173,
-      "author": "JuampiHernandez",
-      "mergedAt": "2026-10-07T07:08:39Z"
-    },
-    "taskade": {
-      "pr": 16172,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T15:13:03Z"
-    },
-    "heartbeat": {
-      "pr": 16169,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T10:45:15Z"
-    },
-    "coda": {
-      "pr": 16160,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T10:31:31Z"
-    },
-    "zoom": {
-      "pr": 16137,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-07T20:29:15Z"
-    },
-    "xero": {
-      "pr": 16136,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-07T00:32:20Z"
-    },
-    "pdf-co": {
-      "pr": 16134,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:16:06Z"
-    },
-    "fathom": {
-      "pr": 16133,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T10:05:08Z"
-    },
-    "hackernews": {
-      "pr": 16129,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-06T05:37:01Z"
-    },
-    "nifty": {
-      "pr": 16128,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:56:57Z"
-    },
-    "bluesky": {
-      "pr": 16125,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:47:31Z"
-    },
-    "attio": {
-      "pr": 16105,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T10:24:47Z"
-    },
-    "reddit": {
-      "pr": 16100,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T09:19:22Z"
-    },
-    "microsoft-todo": {
-      "pr": 16099,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:13:45Z"
-    },
-    "moxie-crm": {
-      "pr": 16097,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-05T23:53:16Z"
-    },
-    "shopify": {
-      "pr": 16087,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T12:41:23Z"
-    },
-    "telegram-bot": {
-      "pr": 16083,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:31:07Z"
-    },
-    "zendesk": {
-      "pr": 16079,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:14:14Z"
-    },
-    "cloudinary": {
-      "pr": 16077,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:20:32Z"
-    },
-    "hugging-face": {
-      "pr": 15793,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-25T11:42:53Z"
-    },
-    "mastodon": {
-      "pr": 15756,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-25T10:38:37Z"
-    },
-    "asana": {
-      "pr": 15757,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T16:16:34Z"
-    },
-    "odoo": {
-      "pr": 15949,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T07:07:32Z"
-    },
-    "linear": {
-      "pr": 15944,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T06:04:38Z"
-    },
-    "ticktick": {
-      "pr": 16049,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:14:51Z"
-    },
-    "grist": {
-      "pr": 16047,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:15:16Z"
-    },
-    "presentation": {
-      "pr": 16045,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:15:58Z"
-    },
-    "supadata": {
-      "pr": 16044,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:15:30Z"
-    },
-    "flowlu": {
-      "pr": 16015,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T17:44:06Z"
-    },
-    "jina-ai": {
-      "pr": 16011,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-01T10:47:34Z"
-    },
-    "google-slides": {
-      "pr": 16007,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T17:43:51Z"
-    },
-    "binance": {
-      "pr": 16006,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T17:43:28Z"
-    },
-    "maileroo": {
-      "pr": 16005,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-01T09:34:56Z"
-    },
-    "queue": {
-      "pr": 16002,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-05T19:42:02Z"
-    },
-    "exa": {
-      "pr": 15983,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T15:44:18Z"
-    },
-    "zoho-crm": {
-      "pr": 15982,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T15:51:26Z"
-    },
-    "elevenlabs": {
-      "pr": 15981,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-30T12:38:03Z"
-    },
-    "systeme-io": {
-      "pr": 15979,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T05:31:38Z"
-    },
-    "ntfy": {
-      "pr": 15969,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T13:12:06Z"
-    },
-    "microsoft-sql-server": {
-      "pr": 15946,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-30T05:11:55Z"
-    },
-    "mysql": {
-      "pr": 15946,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-30T05:11:55Z"
-    },
-    "postgres": {
-      "pr": 15946,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-30T05:11:55Z"
-    },
-    "csv": {
-      "pr": 15942,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T05:35:44Z"
-    },
-    "convertkit": {
-      "pr": 15902,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T14:01:30Z"
-    },
-    "ghostcms": {
-      "pr": 15901,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T13:48:00Z"
-    },
-    "jsm-operations": {
-      "pr": 15900,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T15:13:27Z"
-    },
-    "jotform": {
-      "pr": 15879,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T11:23:23Z"
-    },
-    "tavily": {
-      "pr": 15870,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T08:25:03Z"
-    },
-    "nocodb": {
-      "pr": 15865,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T07:01:21Z"
-    },
-    "apitemplate-io": {
-      "pr": 15862,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T05:18:45Z"
-    },
-    "convertapi": {
-      "pr": 15855,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T13:12:57Z"
-    },
-    "cal-com": {
-      "pr": 15816,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T04:35:51Z"
-    },
-    "monday": {
-      "pr": 15798,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-25T08:20:35Z"
-    },
-    "baserow": {
-      "pr": 15797,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-25T05:37:39Z"
-    },
-    "microsoft-onedrive": {
-      "pr": 15781,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-24T17:13:54Z"
-    },
-    "salesforce": {
-      "pr": 15768,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:53:51Z"
-    },
-    "mistral-ai": {
-      "pr": 15762,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:48:17Z"
-    },
-    "crypto": {
-      "pr": 15756,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-25T10:38:37Z"
-    },
-    "typeform": {
-      "pr": 15734,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:43:31Z"
-    },
-    "calendly": {
-      "pr": 15731,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:41:15Z"
-    },
-    "facebook-pages": {
-      "pr": 15728,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:40:44Z"
-    },
-    "jira-cloud": {
-      "pr": 15726,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:38:55Z"
-    },
-    "mailer-lite": {
-      "pr": 15725,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:00:54Z"
-    },
-    "pipedrive": {
-      "pr": 15725,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:00:54Z"
-    },
-    "google-my-business": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
+      "mergedAt": "2026-12-23T09:12:24Z"
     },
     "imap": {
-      "pr": 15722,
+      "pr": 18583,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
+      "mergedAt": "2026-12-23T09:09:56Z"
     },
-    "woocommerce": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
-    },
-    "wordpress": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
-    },
-    "apitable": {
-      "pr": 15703,
+    "monday": {
+      "pr": 18577,
       "author": "kishanprmr",
-      "mergedAt": "2026-09-22T10:50:50Z"
+      "mergedAt": "2026-12-22T13:54:47Z"
     },
-    "claude": {
-      "pr": 15703,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-22T10:50:50Z"
+    "todoist": {
+      "pr": 18556,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-22T11:57:57Z"
     },
     "microsoft-outlook": {
-      "pr": 15696,
+      "pr": 18553,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:00:28Z"
+      "mergedAt": "2026-12-22T10:20:59Z"
     },
-    "google-contacts": {
-      "pr": 15695,
+    "slack": {
+      "pr": 18552,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-22T09:09:31Z"
+    },
+    "rss": {
+      "pr": 18528,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T11:14:39Z"
+      "mergedAt": "2026-12-21T08:10:04Z"
     },
-    "pushover": {
-      "pr": 15694,
+    "wordpress": {
+      "pr": 18525,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T11:11:47Z"
+      "mergedAt": "2026-12-21T07:50:12Z"
     },
-    "linkedin": {
-      "pr": 15688,
+    "sftp": {
+      "pr": 18476,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-21T07:28:18Z"
+    },
+    "hubspot": {
+      "pr": 18455,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-21T18:02:47Z"
+      "mergedAt": "2026-12-17T13:28:57Z"
     },
-    "twitter": {
-      "pr": 15688,
+    "google-calendar": {
+      "pr": 18408,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-21T18:02:47Z"
+      "mergedAt": "2026-12-15T16:15:02Z"
     },
-    "youtube": {
-      "pr": 15688,
+    "tables": {
+      "pr": 18407,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-21T18:02:47Z"
+      "mergedAt": "2026-12-15T16:33:00Z"
     },
-    "math-helper": {
-      "pr": 15679,
+    "bird": {
+      "pr": 18363,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-15T12:38:52Z"
+    },
+    "fleet": {
+      "pr": 18362,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-15T12:04:33Z"
+    },
+    "airtable": {
+      "pr": 18335,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-14T11:26:15Z"
+    },
+    "sender": {
+      "pr": 18277,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T22:44:21Z"
+      "mergedAt": "2026-12-15T20:33:32Z"
     },
-    "dropbox": {
-      "pr": 15661,
+    "gmail": {
+      "pr": 18151,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-08T07:00:02Z"
+    },
+    "salesforce": {
+      "pr": 18003,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T16:33:29Z"
+      "mergedAt": "2026-12-13T15:15:57Z"
     },
-    "instagram-business": {
-      "pr": 15618,
+    "fathom-analytics": {
+      "pr": 17966,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T18:00:52Z"
+      "mergedAt": "2026-12-13T09:48:47Z"
     },
-    "whatsapp": {
-      "pr": 15585,
+    "extracta-ai": {
+      "pr": 17963,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:16:18Z"
+      "mergedAt": "2026-12-13T14:15:17Z"
     },
-    "pinterest": {
-      "pr": 15471,
+    "enrichlayer": {
+      "pr": 17959,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T07:48:15Z"
+    },
+    "systeme-io": {
+      "pr": 17932,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-18T12:28:51Z"
+      "mergedAt": "2026-12-08T12:50:10Z"
     },
-    "trello": {
-      "pr": 15539,
+    "denser-ai": {
+      "pr": 17927,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-20T12:19:58Z"
+      "mergedAt": "2026-12-14T13:25:13Z"
     },
-    "google-gemini": {
-      "pr": 15389,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-22T06:32:43Z"
+    "dittofeed": {
+      "pr": 17917,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-13T15:34:40Z"
     },
-    "open-router": {
-      "pr": 15389,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-22T06:32:43Z"
+    "chargebee": {
+      "pr": 17907,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T15:52:14Z"
     },
-    "supabase": {
-      "pr": 15389,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-22T06:32:43Z"
+    "chaindesk": {
+      "pr": 17820,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T07:52:56Z"
+    },
+    "carbone": {
+      "pr": 17816,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T08:49:45Z"
+    },
+    "captain-data": {
+      "pr": 17807,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T09:09:58Z"
+    },
+    "capsule-crm": {
+      "pr": 17799,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T09:36:07Z"
+    },
+    "amazon-sns": {
+      "pr": 17749,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-13T18:42:05Z"
+    },
+    "clockodo": {
+      "pr": 17703,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-14T11:03:47Z"
+    },
+    "bigcommerce": {
+      "pr": 17695,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-27T16:30:23Z"
+    },
+    "bokio": {
+      "pr": 17687,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-24T14:33:08Z"
+    },
+    "postiz": {
+      "pr": 17639,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-27T17:21:26Z"
+    },
+    "jogg-ai": {
+      "pr": 17611,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-24T13:14:06Z"
+    },
+    "placid": {
+      "pr": 17609,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-21T14:37:05Z"
+    },
+    "matomo": {
+      "pr": 17602,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-21T13:13:09Z"
+    },
+    "brave-search": {
+      "pr": 17600,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T11:19:55Z"
+    },
+    "insightly": {
+      "pr": 17577,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-21T10:35:37Z"
+    },
+    "vapi": {
+      "pr": 17575,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T15:41:58Z"
+    },
+    "mailchimp": {
+      "pr": 17572,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T14:40:26Z"
+    },
+    "village": {
+      "pr": 17565,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T12:13:40Z"
+    },
+    "alttextify": {
+      "pr": 17505,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T10:07:26Z"
+    },
+    "airparser": {
+      "pr": 17504,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-08T12:17:36Z"
+    },
+    "algolia": {
+      "pr": 17502,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-08T18:37:50Z"
+    },
+    "alt-text-ai": {
+      "pr": 17501,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-08T09:18:18Z"
+    },
+    "azure-ad": {
+      "pr": 17495,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T10:48:36Z"
+    },
+    "constant-contact": {
+      "pr": 17430,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T19:12:32Z"
+    },
+    "klaviyo": {
+      "pr": 17429,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T08:25:35Z"
+    },
+    "freshservice": {
+      "pr": 17126,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T10:56:48Z"
     }
   },
   "uiImprovements": {
-    "clickup": {
-      "pr": 16112,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:26:51Z"
-    },
-    "lead-connector": {
-      "pr": 16104,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T08:19:42Z"
-    },
-    "supabase": {
-      "pr": 16103,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T05:20:03Z"
-    },
-    "facebook-pages": {
-      "pr": 16101,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:07:59Z"
-    },
-    "telegram-bot": {
-      "pr": 16083,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:31:07Z"
-    },
-    "linkedin": {
-      "pr": 16081,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:07:32Z"
-    },
-    "smtp": {
-      "pr": 16080,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:31:30Z"
-    },
-    "google-forms": {
-      "pr": 16078,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T07:42:41Z"
-    },
-    "stripe": {
-      "pr": 16063,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:09:54Z"
-    },
-    "google-my-business": {
-      "pr": 16062,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:10:22Z"
-    },
-    "apitable": {
-      "pr": 16061,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:09:26Z"
-    },
-    "perplexity-ai": {
-      "pr": 16060,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:09:12Z"
-    },
-    "linear": {
-      "pr": 16052,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:08:56Z"
-    },
-    "openai": {
-      "pr": 16051,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T18:54:28Z"
-    },
-    "twitter": {
-      "pr": 16050,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T18:54:30Z"
-    },
-    "groq": {
-      "pr": 16048,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T18:55:51Z"
-    },
-    "ai": {
-      "pr": 16032,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:08:33Z"
-    },
-    "claude": {
-      "pr": 16031,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:08:14Z"
-    },
-    "twilio": {
-      "pr": 16030,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-03T18:54:39Z"
-    },
-    "jsm-operations": {
-      "pr": 15900,
+    "schedule": {
+      "pr": 18584,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T15:13:27Z"
+      "mergedAt": "2026-12-23T09:09:10Z"
     },
-    "microsoft-outlook": {
-      "pr": 15829,
-      "author": "Talaljaber",
-      "mergedAt": "2026-10-06T08:25:32Z"
+    "fleet": {
+      "pr": 18362,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-15T12:04:33Z"
     },
-    "google-gemini": {
-      "pr": 15826,
+    "wedof": {
+      "pr": 18403,
       "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:06:43Z"
+      "mergedAt": "2026-12-15T18:25:04Z"
     },
-    "hubspot": {
-      "pr": 15814,
+    "short-io": {
+      "pr": 18402,
       "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:05:41Z"
+      "mergedAt": "2026-12-15T21:36:03Z"
     },
-    "youtube": {
-      "pr": 15813,
+    "agentx": {
+      "pr": 18399,
       "author": "Talaljaber",
-      "mergedAt": "2026-10-03T20:05:09Z"
+      "mergedAt": "2026-12-15T18:29:35Z"
     },
-    "gmail": {
-      "pr": 15753,
+    "discourse": {
+      "pr": 18369,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-24T17:53:58Z"
+      "mergedAt": "2026-12-15T20:13:37Z"
     },
-    "whatsapp": {
-      "pr": 15752,
-      "author": "Talaljaber",
-      "mergedAt": "2026-09-25T15:42:16Z"
+    "bird": {
+      "pr": 18363,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-15T12:38:52Z"
     },
-    "google-drive": {
-      "pr": 15685,
+    "google-bigquery": {
+      "pr": 18344,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-23T15:39:12Z"
+      "mergedAt": "2026-12-15T20:25:54Z"
     },
-    "file-helper": {
-      "pr": 15684,
+    "snowflake": {
+      "pr": 18343,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T22:44:58Z"
+      "mergedAt": "2026-12-15T18:34:59Z"
     },
-    "wordpress": {
-      "pr": 15680,
+    "vtiger": {
+      "pr": 18342,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T20:41:12Z"
+      "mergedAt": "2026-12-15T21:37:58Z"
     },
-    "pdf": {
-      "pr": 15532,
+    "matrix": {
+      "pr": 18340,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T22:41:46Z"
+      "mergedAt": "2026-12-15T21:20:44Z"
     },
-    "discord": {
-      "pr": 15531,
+    "intercom": {
+      "pr": 18315,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T22:33:44Z"
+      "mergedAt": "2026-12-15T22:16:18Z"
     },
-    "open-router": {
-      "pr": 15484,
+    "instantly-ai": {
+      "pr": 18312,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-25T12:26:00Z"
+      "mergedAt": "2026-12-15T18:42:52Z"
     },
-    "airtable": {
-      "pr": 15483,
+    "deepgram": {
+      "pr": 18311,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T22:46:41Z"
+      "mergedAt": "2026-12-15T21:25:58Z"
     },
-    "pinterest": {
-      "pr": 15471,
+    "nuelink": {
+      "pr": 18310,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-18T12:28:51Z"
+      "mergedAt": "2026-12-15T18:44:40Z"
     },
-    "notion": {
-      "pr": 15397,
+    "brilliant-directories": {
+      "pr": 18309,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-25T15:42:51Z"
+      "mergedAt": "2026-12-15T18:45:32Z"
     },
-    "google-docs": {
-      "pr": 15298,
+    "sender": {
+      "pr": 18277,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-23T17:48:07Z"
+      "mergedAt": "2026-12-15T20:33:32Z"
     },
-    "tables": {
-      "pr": 15287,
+    "clockify": {
+      "pr": 18275,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-22T20:58:06Z"
+      "mergedAt": "2026-12-15T20:22:26Z"
     },
-    "date-helper": {
-      "pr": 15281,
+    "scrapeless": {
+      "pr": 18274,
       "author": "Talaljaber",
-      "mergedAt": "2026-09-25T15:49:41Z"
+      "mergedAt": "2026-12-15T18:55:23Z"
+    },
+    "telnyx": {
+      "pr": 18273,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T18:56:32Z"
+    },
+    "softr": {
+      "pr": 18271,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:57:27Z"
+    },
+    "confluence": {
+      "pr": 18270,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:31:11Z"
+    },
+    "klaviyo": {
+      "pr": 18269,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T19:07:16Z"
+    },
+    "square": {
+      "pr": 18268,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:17:14Z"
+    },
+    "pinecone": {
+      "pr": 18267,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T19:15:08Z"
+    },
+    "toggl-track": {
+      "pr": 18266,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T21:21:55Z"
+    },
+    "zoho-desk": {
+      "pr": 18265,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T21:47:08Z"
+    },
+    "constant-contact": {
+      "pr": 18264,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:49:16Z"
+    },
+    "microsoft-onenote": {
+      "pr": 18263,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:27:46Z"
+    },
+    "flowise": {
+      "pr": 18262,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:24:24Z"
+    },
+    "google-slides": {
+      "pr": 18144,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:25:48Z"
+    },
+    "totalcms": {
+      "pr": 18136,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:19:59Z"
+    },
+    "drip": {
+      "pr": 18134,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:00:49Z"
+    },
+    "mailjet": {
+      "pr": 18133,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T15:04:22Z"
+    },
+    "mautic": {
+      "pr": 18130,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:35:54Z"
+    },
+    "xero": {
+      "pr": 18115,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T14:31:50Z"
+    },
+    "pdf-co": {
+      "pr": 18114,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:02:57Z"
+    },
+    "taskade": {
+      "pr": 18113,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T19:53:10Z"
+    },
+    "quickbooks": {
+      "pr": 18112,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:38:54Z"
+    },
+    "heartbeat": {
+      "pr": 18111,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:10:15Z"
+    },
+    "coda": {
+      "pr": 18106,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:36:55Z"
+    },
+    "microsoft-sharepoint": {
+      "pr": 18105,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T15:55:04Z"
+    },
+    "microsoft-outlook-calendar": {
+      "pr": 18104,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T14:09:57Z"
+    },
+    "runware": {
+      "pr": 18103,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:04:01Z"
+    },
+    "flowlu": {
+      "pr": 18090,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:41:27Z"
+    },
+    "attio": {
+      "pr": 18089,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:50:11Z"
+    },
+    "microsoft-todo": {
+      "pr": 18088,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:42:05Z"
+    },
+    "activepieces": {
+      "pr": 18087,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:33:00Z"
+    },
+    "maileroo": {
+      "pr": 18086,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:13:55Z"
+    },
+    "zendesk": {
+      "pr": 17958,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T16:45:07Z"
+    },
+    "cloudinary": {
+      "pr": 17953,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:45:10Z"
+    },
+    "ticktick": {
+      "pr": 17952,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:47:46Z"
+    },
+    "grist": {
+      "pr": 17951,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:03:42Z"
+    },
+    "systeme-io": {
+      "pr": 17932,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:50:10Z"
+    },
+    "bluesky": {
+      "pr": 17931,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:52:26Z"
+    },
+    "retable": {
+      "pr": 17930,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T12:53:29Z"
+    },
+    "odoo": {
+      "pr": 17929,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-15T20:55:50Z"
+    },
+    "pdfcrowd": {
+      "pr": 17746,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T17:08:02Z"
+    },
+    "mailchimp": {
+      "pr": 17572,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T14:40:26Z"
+    },
+    "azure-ad": {
+      "pr": 17495,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T10:48:36Z"
+    },
+    "webflow": {
+      "pr": 16708,
+      "author": "Talaljaber",
+      "mergedAt": "2026-12-08T13:07:18Z"
     }
   },
   "aiActions": {
-    "mailjet": {
-      "pr": 16324,
+    "notion": {
+      "pr": 18593,
       "author": "kishanprmr",
-      "mergedAt": "2026-10-09T06:29:55Z"
+      "mergedAt": "2026-12-23T09:12:24Z"
     },
-    "toggl-track": {
-      "pr": 16318,
+    "fathom-analytics": {
+      "pr": 17966,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-09T03:31:23Z"
+      "mergedAt": "2026-12-13T09:48:47Z"
     },
-    "mautic": {
-      "pr": 16316,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-08T19:58:16Z"
-    },
-    "softr": {
-      "pr": 16300,
+    "extracta-ai": {
+      "pr": 17963,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-09T03:28:34Z"
+      "mergedAt": "2026-12-13T14:15:17Z"
     },
-    "robolly": {
-      "pr": 16297,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-08T20:00:59Z"
-    },
-    "image-router": {
-      "pr": 16293,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-08T20:01:17Z"
-    },
-    "google-search-console": {
-      "pr": 16227,
+    "denser-ai": {
+      "pr": 17927,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T15:28:05Z"
+      "mergedAt": "2026-12-14T13:25:13Z"
     },
-    "square": {
-      "pr": 16219,
+    "capsule-crm": {
+      "pr": 17799,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T16:53:32Z"
+      "mergedAt": "2026-12-09T09:36:07Z"
     },
-    "bika": {
-      "pr": 16217,
+    "clockodo": {
+      "pr": 17703,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T11:21:10Z"
+      "mergedAt": "2026-12-14T11:03:47Z"
     },
-    "browserless": {
-      "pr": 16215,
+    "bigcommerce": {
+      "pr": 17695,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T11:55:15Z"
+      "mergedAt": "2026-12-27T16:30:23Z"
     },
-    "totalcms": {
-      "pr": 16212,
+    "bokio": {
+      "pr": 17687,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T15:55:35Z"
+      "mergedAt": "2026-12-24T14:33:08Z"
     },
-    "facebook-leads": {
-      "pr": 16209,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-07T11:07:53Z"
-    },
-    "amazon-s3": {
-      "pr": 16204,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-07T10:15:25Z"
-    },
-    "rss": {
-      "pr": 16202,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-07T09:36:10Z"
-    },
-    "drip": {
-      "pr": 16180,
+    "postiz": {
+      "pr": 17639,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T11:07:09Z"
+      "mergedAt": "2026-12-27T17:21:26Z"
     },
-    "taskade": {
-      "pr": 16172,
+    "jogg-ai": {
+      "pr": 17611,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T15:13:03Z"
+      "mergedAt": "2026-12-24T13:14:06Z"
     },
-    "heartbeat": {
-      "pr": 16169,
+    "placid": {
+      "pr": 17609,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T10:45:15Z"
+      "mergedAt": "2026-12-21T14:37:05Z"
     },
-    "coda": {
-      "pr": 16160,
+    "brave-search": {
+      "pr": 17600,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-08T10:31:31Z"
+      "mergedAt": "2026-12-09T11:19:55Z"
     },
-    "zoom": {
-      "pr": 16137,
+    "insightly": {
+      "pr": 17577,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-07T20:29:15Z"
+      "mergedAt": "2026-12-21T10:35:37Z"
     },
-    "xero": {
-      "pr": 16136,
+    "vapi": {
+      "pr": 17575,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-07T00:32:20Z"
+      "mergedAt": "2026-12-20T15:41:58Z"
     },
-    "pdf-co": {
-      "pr": 16134,
+    "mailchimp": {
+      "pr": 17572,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:16:06Z"
+      "mergedAt": "2026-12-10T14:40:26Z"
     },
-    "fathom": {
-      "pr": 16133,
+    "village": {
+      "pr": 17565,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T10:05:08Z"
+      "mergedAt": "2026-12-20T12:13:40Z"
     },
-    "hackernews": {
-      "pr": 16129,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-06T05:37:01Z"
-    },
-    "nifty": {
-      "pr": 16128,
+    "airparser": {
+      "pr": 17504,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:56:57Z"
+      "mergedAt": "2026-12-08T12:17:36Z"
     },
-    "bluesky": {
-      "pr": 16125,
+    "algolia": {
+      "pr": 17502,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:47:31Z"
+      "mergedAt": "2026-12-08T18:37:50Z"
     },
-    "attio": {
-      "pr": 16105,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T10:24:47Z"
-    },
-    "reddit": {
-      "pr": 16100,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T09:19:22Z"
-    },
-    "microsoft-todo": {
-      "pr": 16099,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:13:45Z"
-    },
-    "moxie-crm": {
-      "pr": 16097,
+    "azure-ad": {
+      "pr": 17495,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-05T23:53:16Z"
+      "mergedAt": "2026-12-20T10:48:36Z"
     },
-    "shopify": {
-      "pr": 16087,
+    "constant-contact": {
+      "pr": 17430,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T12:41:23Z"
+      "mergedAt": "2026-12-09T19:12:32Z"
     },
-    "zendesk": {
-      "pr": 16079,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:14:14Z"
-    },
-    "cloudinary": {
-      "pr": 16077,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:20:32Z"
-    },
-    "hugging-face": {
-      "pr": 15793,
+    "klaviyo": {
+      "pr": 17429,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-25T11:42:53Z"
+      "mergedAt": "2026-12-10T08:25:35Z"
     },
-    "asana": {
-      "pr": 15757,
+    "freshservice": {
+      "pr": 17126,
       "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T16:16:34Z"
-    },
-    "odoo": {
-      "pr": 16070,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-06T09:23:47Z"
-    },
-    "linear": {
-      "pr": 16069,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-05T19:48:05Z"
-    },
-    "ticktick": {
-      "pr": 16049,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:14:51Z"
-    },
-    "grist": {
-      "pr": 16047,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:15:16Z"
-    },
-    "presentation": {
-      "pr": 16045,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:15:58Z"
-    },
-    "supadata": {
-      "pr": 16044,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-05T06:15:30Z"
-    },
-    "flowlu": {
-      "pr": 16015,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T17:44:06Z"
-    },
-    "jina-ai": {
-      "pr": 16011,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-01T10:47:34Z"
-    },
-    "google-slides": {
-      "pr": 16007,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T17:43:51Z"
-    },
-    "binance": {
-      "pr": 16006,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T17:43:28Z"
-    },
-    "maileroo": {
-      "pr": 16005,
-      "author": "kishanprmr",
-      "mergedAt": "2026-10-01T09:34:56Z"
-    },
-    "exa": {
-      "pr": 15983,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T15:44:18Z"
-    },
-    "zoho-crm": {
-      "pr": 15982,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T15:51:26Z"
-    },
-    "elevenlabs": {
-      "pr": 15981,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-30T12:38:03Z"
-    },
-    "systeme-io": {
-      "pr": 15979,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-10-01T05:31:38Z"
-    },
-    "ntfy": {
-      "pr": 15969,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T13:12:06Z"
-    },
-    "convertkit": {
-      "pr": 15902,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T14:01:30Z"
-    },
-    "ghostcms": {
-      "pr": 15901,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-30T13:48:00Z"
-    },
-    "jotform": {
-      "pr": 15879,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T11:23:23Z"
-    },
-    "tavily": {
-      "pr": 15870,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T08:25:03Z"
-    },
-    "nocodb": {
-      "pr": 15865,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T07:01:21Z"
-    },
-    "apitemplate-io": {
-      "pr": 15862,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T05:18:45Z"
-    },
-    "cal-com": {
-      "pr": 15816,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-28T04:35:51Z"
-    },
-    "monday": {
-      "pr": 15798,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-25T08:20:35Z"
-    },
-    "baserow": {
-      "pr": 15797,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-25T05:37:39Z"
-    },
-    "microsoft-onedrive": {
-      "pr": 15781,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-24T17:13:54Z"
-    },
-    "salesforce": {
-      "pr": 15768,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:53:51Z"
-    },
-    "mistral-ai": {
-      "pr": 15762,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:48:17Z"
-    },
-    "mastodon": {
-      "pr": 15756,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-25T10:38:37Z"
-    },
-    "typeform": {
-      "pr": 15734,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:43:31Z"
-    },
-    "calendly": {
-      "pr": 15731,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:41:15Z"
-    },
-    "facebook-pages": {
-      "pr": 15728,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:40:44Z"
-    },
-    "jira-cloud": {
-      "pr": 15726,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-24T13:38:55Z"
-    },
-    "mailer-lite": {
-      "pr": 15725,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:00:54Z"
-    },
-    "pipedrive": {
-      "pr": 15725,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:00:54Z"
-    },
-    "google-my-business": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
-    },
-    "imap": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
-    },
-    "woocommerce": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
-    },
-    "wordpress": {
-      "pr": 15722,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T22:24:08Z"
-    },
-    "apitable": {
-      "pr": 15703,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-22T10:50:50Z"
-    },
-    "claude": {
-      "pr": 15703,
-      "author": "kishanprmr",
-      "mergedAt": "2026-09-22T10:50:50Z"
-    },
-    "microsoft-outlook": {
-      "pr": 15696,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:00:28Z"
-    },
-    "google-contacts": {
-      "pr": 15695,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T11:14:39Z"
-    },
-    "pushover": {
-      "pr": 15694,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-22T11:11:47Z"
-    },
-    "linkedin": {
-      "pr": 15688,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-21T18:02:47Z"
-    },
-    "twitter": {
-      "pr": 15688,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-21T18:02:47Z"
-    },
-    "youtube": {
-      "pr": 15688,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-21T18:02:47Z"
-    },
-    "dropbox": {
-      "pr": 15661,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T16:33:29Z"
-    },
-    "whatsapp": {
-      "pr": 15585,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-27T13:16:18Z"
-    },
-    "pinterest": {
-      "pr": 15539,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-20T12:19:58Z"
-    },
-    "trello": {
-      "pr": 15539,
-      "author": "OdaiAhmed99",
-      "mergedAt": "2026-09-20T12:19:58Z"
+      "mergedAt": "2026-12-10T10:56:48Z"
     }
   },
   "connectionIdentifier": {
-    "gitlab": {
-      "pr": 16041,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-07T05:55:57Z"
-    },
-    "quickbooks-sandbox": {
-      "pr": 16041,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-07T05:55:57Z"
-    },
-    "quickbooks": {
-      "pr": 16041,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-07T05:55:57Z"
-    },
-    "salesforce": {
-      "pr": 16041,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-07T05:55:57Z"
-    },
-    "clicdata": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "digital-ocean": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "free-agent": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "github": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "gmail": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "instagram-business": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "intercom": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "klaviyo": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "mailchimp": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "notion": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "pinterest": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "pipedrive": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "podio": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "ringcentral": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "savvycal": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "sign-now": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "simplyprint": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "spotify": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "todoist": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "zoom": {
-      "pr": 16025,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-06T02:25:01Z"
-    },
-    "asana": {
-      "pr": 16020,
-      "author": "ibrahim-abuznaid",
-      "mergedAt": "2026-10-01T14:07:15Z"
+    "bird": {
+      "pr": 18363,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-15T12:38:52Z"
     }
-  }
+  },
+  "actionsLanded": [
+    {
+      "pr": 17501,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-08T09:18:18Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 6,
+      "newActions": {
+        "alt-text-ai": 6
+      }
+    },
+    {
+      "pr": 17504,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-08T12:17:36Z",
+      "n": 7,
+      "pieces": {
+        "airparser": 7
+      },
+      "nNew": 8,
+      "newActions": {
+        "airparser": 8
+      }
+    },
+    {
+      "pr": 17502,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-08T18:37:50Z",
+      "n": 6,
+      "pieces": {
+        "algolia": 6
+      },
+      "nNew": 6,
+      "newActions": {
+        "algolia": 6
+      }
+    },
+    {
+      "pr": 17820,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T07:52:56Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 8,
+      "newActions": {
+        "chaindesk": 8
+      }
+    },
+    {
+      "pr": 17816,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T08:49:45Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 7,
+      "newActions": {
+        "carbone": 7
+      }
+    },
+    {
+      "pr": 17807,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T09:09:58Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 11,
+      "newActions": {
+        "captain-data": 11
+      }
+    },
+    {
+      "pr": 17799,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T09:36:07Z",
+      "n": 21,
+      "pieces": {
+        "capsule-crm": 21
+      },
+      "nNew": 21,
+      "newActions": {
+        "capsule-crm": 21
+      }
+    },
+    {
+      "pr": 17505,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T10:07:26Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 3,
+      "newActions": {
+        "alttextify": 3
+      }
+    },
+    {
+      "pr": 17600,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T11:19:55Z",
+      "n": 2,
+      "pieces": {
+        "brave-search": 2
+      },
+      "nNew": 5,
+      "newActions": {
+        "brave-search": 5
+      }
+    },
+    {
+      "pr": 17430,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-09T19:12:32Z",
+      "n": 21,
+      "pieces": {
+        "constant-contact": 21
+      },
+      "nNew": 27,
+      "newActions": {
+        "constant-contact": 27
+      }
+    },
+    {
+      "pr": 17429,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T08:25:35Z",
+      "n": 11,
+      "pieces": {
+        "klaviyo": 11
+      },
+      "nNew": 16,
+      "newActions": {
+        "klaviyo": 16
+      }
+    },
+    {
+      "pr": 17126,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T10:56:48Z",
+      "n": 21,
+      "pieces": {
+        "freshservice": 21
+      },
+      "nNew": 21,
+      "newActions": {
+        "freshservice": 21
+      }
+    },
+    {
+      "pr": 17572,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T14:40:26Z",
+      "n": 10,
+      "pieces": {
+        "mailchimp": 10
+      },
+      "nNew": 32,
+      "newActions": {
+        "mailchimp": 32
+      }
+    },
+    {
+      "pr": 17907,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-10T15:52:14Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 14,
+      "newActions": {
+        "chargebee": 14
+      }
+    },
+    {
+      "pr": 17966,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-13T09:48:47Z",
+      "n": 2,
+      "pieces": {
+        "fathom-analytics": 2
+      },
+      "nNew": 12,
+      "newActions": {
+        "fathom-analytics": 12
+      }
+    },
+    {
+      "pr": 17963,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-13T14:15:17Z",
+      "n": 2,
+      "pieces": {
+        "extracta-ai": 2
+      },
+      "nNew": 5,
+      "newActions": {
+        "extracta-ai": 5
+      }
+    },
+    {
+      "pr": 17917,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-13T15:34:40Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 9,
+      "newActions": {
+        "dittofeed": 9
+      }
+    },
+    {
+      "pr": 17749,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-13T18:42:05Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 9,
+      "newActions": {
+        "amazon-sns": 9
+      }
+    },
+    {
+      "pr": 17703,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-14T11:03:47Z",
+      "n": 22,
+      "pieces": {
+        "clockodo": 22
+      },
+      "nNew": 31,
+      "newActions": {
+        "clockodo": 31
+      }
+    },
+    {
+      "pr": 17927,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-14T13:25:13Z",
+      "n": 1,
+      "pieces": {
+        "denser-ai": 1
+      },
+      "nNew": 2,
+      "newActions": {
+        "denser-ai": 2
+      }
+    },
+    {
+      "pr": 18362,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-15T12:04:33Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 11,
+      "newActions": {
+        "fleet": 11
+      }
+    },
+    {
+      "pr": 18363,
+      "author": "kishanprmr",
+      "mergedAt": "2026-12-15T12:38:52Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 16,
+      "newActions": {
+        "bird": 16
+      }
+    },
+    {
+      "pr": 17495,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T10:48:36Z",
+      "n": 1,
+      "pieces": {
+        "azure-ad": 1
+      },
+      "nNew": 8,
+      "newActions": {
+        "azure-ad": 8
+      }
+    },
+    {
+      "pr": 17565,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T12:13:40Z",
+      "n": 11,
+      "pieces": {
+        "village": 11
+      },
+      "nNew": 34,
+      "newActions": {
+        "village": 34
+      }
+    },
+    {
+      "pr": 17575,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-20T15:41:58Z",
+      "n": 9,
+      "pieces": {
+        "vapi": 9
+      },
+      "nNew": 30,
+      "newActions": {
+        "vapi": 30
+      }
+    },
+    {
+      "pr": 17577,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-21T10:35:37Z",
+      "n": 28,
+      "pieces": {
+        "insightly": 28
+      },
+      "nNew": 31,
+      "newActions": {
+        "insightly": 31
+      }
+    },
+    {
+      "pr": 17602,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-21T13:13:09Z",
+      "n": 0,
+      "pieces": {},
+      "nNew": 10,
+      "newActions": {
+        "matomo": 10
+      }
+    },
+    {
+      "pr": 17609,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-21T14:37:05Z",
+      "n": 9,
+      "pieces": {
+        "placid": 9
+      },
+      "nNew": 9,
+      "newActions": {
+        "placid": 9
+      }
+    },
+    {
+      "pr": 17611,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-24T13:14:06Z",
+      "n": 15,
+      "pieces": {
+        "jogg-ai": 15
+      },
+      "nNew": 15,
+      "newActions": {
+        "jogg-ai": 15
+      }
+    },
+    {
+      "pr": 17687,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-24T14:33:08Z",
+      "n": 5,
+      "pieces": {
+        "bokio": 5
+      },
+      "nNew": 11,
+      "newActions": {
+        "bokio": 11
+      }
+    },
+    {
+      "pr": 17695,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-27T16:30:23Z",
+      "n": 4,
+      "pieces": {
+        "bigcommerce": 4
+      },
+      "nNew": 10,
+      "newActions": {
+        "bigcommerce": 10
+      }
+    },
+    {
+      "pr": 17639,
+      "author": "OdaiAhmed99",
+      "mergedAt": "2026-12-27T17:21:26Z",
+      "n": 4,
+      "pieces": {
+        "postiz": 4
+      },
+      "nNew": 6,
+      "newActions": {
+        "postiz": 6
+      }
+    }
+  ]
 }

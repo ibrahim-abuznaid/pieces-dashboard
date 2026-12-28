@@ -175,6 +175,25 @@ export function qaSweepsForWindow(qa, window, { asOf = null } = {}) {
   };
 }
 
+// The bugs the team's piece-review plugin found. Its tickets live in the Linear
+// projects named "Piece review …" (P-PIE-518 so far), which the QA fetch already
+// downloads, so this is the same reading over those projects alone, plus the tickets
+// OPENED this week. They count in the QA totals too; the tile says so. Null when there
+// is no such ticket yet.
+const PLUGIN_PROJECT = /\bpiece review\b/i;
+export function pluginBugsForWindow(qa, window, opts) {
+  const projects = (qa.projects ?? []).filter((p) => PLUGIN_PROJECT.test(p?.name ?? ''));
+  const ids = new Set(projects.map((p) => p.id));
+  const tickets = (qa.tickets ?? []).filter((t) => ids.has(t.project));
+  const block = qaSweepsForWindow({ ...qa, projects, tickets }, window, opts);
+  if (!block.total) return null;
+  const openedIds = tickets
+    .filter((t) => inScope(t) && inWindow(t.createdAt, window)
+      && !(CLOSED_TYPES.includes(t.statusType) && !(isDate(t.canceledAt) && t.canceledAt > window.end)))
+    .map((t) => t.id).sort(byIdNumber);
+  return { ...block, openedThisWeek: openedIds.length, openedIds };
+}
+
 export function collectQaSweeps({ window, readJson, qaRefreshPending }) {
   if (qaRefreshPending) {
     return { status: 'no-data', reason: 'QA refresh pending — internal dashboard wrote NEEDS-QA-REFRESH' };
@@ -188,7 +207,8 @@ export function collectQaSweeps({ window, readJson, qaRefreshPending }) {
       return { status: 'no-data',
         reason: `qa.json only reaches ${qa.stamp}, but this week ends ${window.end} — needs a QA refresh` };
     }
-    return qaSweepsForWindow(qa, window);
+    const plugin = pluginBugsForWindow(qa, window);
+    return { ...qaSweepsForWindow(qa, window), ...(plugin ? { plugin } : {}) };
   } catch (err) {
     return { status: 'no-data', reason: `QA sweeps data unavailable (${err.message})` };
   }

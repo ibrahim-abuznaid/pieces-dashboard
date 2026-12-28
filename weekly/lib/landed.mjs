@@ -70,6 +70,13 @@ export function landedRows(weeks, selected, key, isDone, wasDone = isDone) {
   if (!Array.isArray(rows)) return null;
   const prior = priorRoster(weeks, selected, key);
   if (!prior) return null;
-  const before = alreadyDone(prior.filter(wasDone));
-  return rows.filter(isDone).filter((r) => !before(r));
+  const priorDone = prior.filter(wasDone);
+  const before = alreadyDone(priorDone);
+  // Two open PRs on one piece are two people's work. When last week's open row was
+  // somebody else's, this week's open row is new for its author. Open rows only: once a
+  // piece is done, its author can be resolved from another PR and must not count again.
+  const open = (r) => r.stage === 'review' || r.stage === 'pr-open';
+  const takenOver = (r) => open(r) && r.author
+    && priorDone.some((p) => p.name === r.name && open(p) && p.author && p.author !== r.author);
+  return rows.filter(isDone).filter((r) => !before(r) || takenOver(r));
 }

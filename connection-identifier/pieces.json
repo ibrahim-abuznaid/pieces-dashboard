@@ -2,6 +2,26 @@
   "_comment": "Pieces that label a new connection with its account (email or name under the connection). road: hook = the piece defines getConnectionIdentifier, and cloud says so itself (hasConnectionIdentifier), so a hook landed without a row still counts and the build WARNs; token = the OAuth token or id_token carries the email, which nothing on cloud shows, so these rows are the only record. No status field: stage derives from pr + data/pr-states.json + the cloud flag. none = OAuth2 pieces whose provider exposes no identity; they leave the denominator. Open hook PRs are discovered from their diff; a token-road PR (a scope edit) must be added here by hand.",
   "pieces": [
     {
+      "slug": "google-ads",
+      "road": "token",
+      "pr": 16294
+    },
+    {
+      "slug": "google-document-ai",
+      "road": "token",
+      "pr": 16251
+    },
+    {
+      "slug": "google-translate",
+      "road": "token",
+      "pr": 16232
+    },
+    {
+      "slug": "google-workspace",
+      "road": "token",
+      "pr": 16295
+    },
+    {
       "slug": "slack",
       "road": "hook",
       "pr": 14403,

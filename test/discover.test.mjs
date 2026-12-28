@@ -345,3 +345,28 @@ test('an action moved between files of one piece is not created twice', () => {
   ])]);
   assert.deepEqual(out, []);
 });
+
+// ── 2026-12-28 audit ────────────────────────────────────────────────────────
+test('a schema written inside the action file is the outputSchema signature too', () => {
+  for (const line of ['+  outputSchema: {', '+    outputSchema: bitlinkOutputSchema,', '+  outputSchema,']) {
+    const m = classifyFiles([file(piece('bitly', 'src/lib/actions/ai/get.ts'), line)]);
+    assert.deepEqual(rollouts(m, 'bitly'), ['outputSchema'], `missed: ${line}`);
+  }
+});
+
+test('an input field that happens to be called outputSchema is not a schema', () => {
+  const m = classifyFiles([
+    file(piece('airtop', 'src/lib/actions/query.ts'), '+    outputSchema: Property.LongText({'),
+    file(piece('airtop', 'test/x.ts'), '+  outputSchema: {'),
+  ]);
+  assert.equal(m.size, 0);
+});
+
+// Every "ui improvement" PR may swap the shared custom API call for a local copy
+// (#18340, #18334). That is one generic form, not rollout work and not a new action.
+test('a local copy of the custom API call is no rollout and no new action', () => {
+  const patch = "+export const matrixCustomApiCall = createAction({\n+  propertyGroups: base.propertyGroups,\n+  outputSchema: {";
+  const f = file(piece('matrix', 'src/lib/actions/custom-api-call.ts'), patch);
+  assert.equal(classifyFiles([f]).size, 0);
+  assert.deepEqual(discoverActionsLanded([{ number: 1, mergedAt: '2026-12-15T00:00:00Z', author: 'Talaljaber', files: [f] }]), []);
+});

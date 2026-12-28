@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { deriveStage, assigneesOf } from '../lib/stages.mjs';
 import { claimedPr } from '../lib/discover.mjs';
+import { isTeamLogin } from '../weekly/collect/people.mjs';
 import { renderPage } from '../lib/render.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -45,6 +46,7 @@ const pieces = catalog.map((p) => {
   const folder = folderOf(p.name);
   const cov = covByName.get(p.name);
   const wiredLive = cov && !cov.error ? (cov.actionsWithSchema ?? 0) + (cov.triggersWithSchema ?? 0) : 0;
+  const live = wiredLive > 0 || (cov && !cov.error && (cov.aiActionsWithSchema ?? 0) > 0);
   const steps = (p.actions ?? 0) + (p.triggers ?? 0);
   const repoSchema = repoSchemas.pieces[folder]
     ?? (repoSchemaFiles.has(folder) ? { repoVersion: null, wiredRepo: null } : undefined);
@@ -53,7 +55,7 @@ const pieces = catalog.map((p) => {
 
   let status;
   if (ov.status === 'in-progress') status = 'in-progress';
-  else if (wiredLive > 0) status = 'live';
+  else if (live) status = 'live';
   else if (repoSchema) status = 'merged-not-live';
   else if (ov.status === 'review' || ov.status === 'skip') status = ov.status;
   else status = 'todo';
@@ -89,7 +91,7 @@ const pieces = catalog.map((p) => {
     gapReason,
     aiAtomicsWave: waveOf[folder] ?? null,
     linear: ov.linear ?? null,
-    stage: (wiredLive > 0 || repoSchema) ? 'merged' : deriveStage(claim, prStates),
+    stage: (live || repoSchema) ? 'merged' : deriveStage(claim, prStates),
     pr: claim.pr,
     assignees: assigneesOf(claim, prStates),
     note: ov.note ?? null,
@@ -149,6 +151,7 @@ const summary = {
   stages: {
     assigned: pieces.filter((p) => p.stage === 'assigned').length,
     prOpen: pieces.filter((p) => p.stage === 'pr-open').length,
+    prOpenTeam: pieces.filter((p) => p.stage === 'pr-open' && isTeamLogin(prStates[p.pr]?.author)).length,
     merged: by('merged-not-live').length,
     live: by('live').length,
   },

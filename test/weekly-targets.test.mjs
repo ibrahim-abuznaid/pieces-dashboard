@@ -13,7 +13,6 @@ test('the committed targets file is valid and starts at W39', () => {
   assert.deepEqual(file.targets, {
     aiActions: { kishan: 20, odai: 20 },
     uiImprovements: { talal: 15 },
-    testing: { sanket: 70 },
     tickets: { kishan: 5, odai: 5 },
   });
 });
@@ -315,4 +314,17 @@ test('no other tile\'s rows carry an actions key', () => {
     const t = targetsFor(spec, WEEKS, W40);
     assert.ok(t.rows.every((r) => !('actions' in r)), spec.key);
   }
+});
+
+// 2026-W51: a community PR was already open on matomo, so Talal's own PR counted for nobody.
+test('an open PR counts for its author even when someone else already had one open', async () => {
+  const { landedRows } = await import('../weekly/lib/landed.mjs');
+  const row = (folder, stage, author) => ({ folder, name: folder, stage, author, actions: 1 });
+  const week = (id, roster) => ({ week: id, uiImprovements: { status: 'ok', roster } });
+  const inPlay = (r) => ['live', 'review'].includes(r.stage);
+  const weeks = [
+    week('2026-W50', [row('matomo', 'review', 'joe'), row('odoo', 'review', 'Talaljaber'), row('klaviyo', 'review', 'Talaljaber')]),
+    week('2026-W51', [row('matomo', 'review', 'Talaljaber'), row('odoo', 'review', 'Talaljaber'), row('klaviyo', 'live', 'OdaiAhmed99')]),
+  ];
+  assert.deepEqual(landedRows(weeks, weeks[1], 'uiImprovements', inPlay).map((r) => r.folder), ['matomo']);
 });

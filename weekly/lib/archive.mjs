@@ -316,7 +316,12 @@ export const WORKSTREAMS = ['outputSchema', 'aiActions', 'uiImprovements', 'conn
 
 // A no-data tile is a collector that failed, never a measured quiet week (a
 // quiet week is `ok` with zeros), so this list is what the week is still missing.
-export const degradedWorkstreams = (snap) => WORKSTREAMS.filter((k) => snap?.[k]?.status === 'no-data');
+// `reviews` is the one tile that can fail alone inside a collected workstream: its own
+// fetch, its own null (weekly/collect/reviews.mjs).
+export const degradedWorkstreams = (snap) => [
+  ...WORKSTREAMS.filter((k) => snap?.[k]?.status === 'no-data'),
+  ...(snap?.shipping?.status === 'ok' && snap.shipping.reviews === null ? ['reviews'] : []),
+];
 
 // The one way an archived week may be replaced without --force-week. A week
 // archived degraded used to be sealed by the job's own guard: the next run saw
@@ -328,7 +333,7 @@ export function healWeek(archive, snap) {
   if (!existing) return { archive: appendWeek(archive, snap), replaced: true };
   const before = degradedWorkstreams(existing);
   const after = degradedWorkstreams(snap);
-  const better = after.length < before.length && after.every((k) => before.includes(k));
+  const better = after.length < before.length && after.every((k) => before.includes(k) || (k === 'reviews' && before.includes('shipping')));
   if (!better) return { archive, replaced: false };
   return { archive: appendWeek(archive, snap, { force: true }), replaced: true };
 }

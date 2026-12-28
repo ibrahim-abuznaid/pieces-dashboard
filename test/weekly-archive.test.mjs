@@ -575,3 +575,13 @@ qaBad('QA: a dates-only block may carry no board state', (b) => {
   for (const f of ['inReview', 'inProgress', 'open', 'canceled']) delete b[f];
 }, /assigned must be absent on a dates-only block/);
 qaBad('QA: a board block must carry every board count', (b) => { delete b.inProgress; }, /inProgress must be an integer when the board was read/);
+
+test('a week that only missed its reviews is valid, degraded, and heals', () => {
+  const missed = ok({ shipping: { ...shipped, reviews: null, reviewsByPerson: null } });
+  missed.tickets = { ...missed.tickets, reviews: null };
+  validateSnapshot(missed);
+  assert.deepEqual(degradedWorkstreams(missed), ['reviews']);
+  assert.equal(healWeek({ weeks: [missed] }, ok({ shipping: shipped })).replaced, true);
+  const worse = ok({ tickets: noData(), shipping: noData() });
+  assert.equal(healWeek({ weeks: [worse] }, missed).replaced, true);
+});

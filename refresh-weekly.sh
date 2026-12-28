@@ -176,6 +176,47 @@ ai_audit_private() {
 }
 ai_audit_private || log "WARN ai-audit private report failed — the snapshot job carries on; the next run retries"
 
+# The headless Linear and QA halves run on the saved claude.ai login, and that
+# login ends on a fixed date (`claude auth status` → loginExpiresAt). W42 was
+# lost to an expired one. Say so while there is still time to /login: once a
+# day, from LOGIN_WARN_DAYS out. Skipped when the long-lived token file is in
+# use, because refresh-linear.sh and refresh-qa.sh then run on it instead.
+# Runs on every run, BEFORE the guard below, which exits early on most of them.
+# Never fatal, like the audit above: called from `||`, every failure is a WARN.
+LOGIN_WARN_DAYS="${LOGIN_WARN_DAYS:-10}"
+claude_login_check() {
+  [ -f "${CLAUDE_TOKEN_FILE:-$HOME/.config/pieces-dashboard/claude-oauth-token}" ] && return 0
+  command -v claude >/dev/null || return 1
+  local status left stamp
+  status="$(timeout 60 claude auth status </dev/null 2>/dev/null)" || true
+  left="$(printf '%s' "$status" | node -e '
+    let s = ""; process.stdin.on("data", d => s += d).on("end", () => {
+      const j = JSON.parse(s);
+      if (j.loggedIn !== true) return console.log("out");
+      const t = Date.parse(j.loginExpiresAt ?? "");
+      if (Number.isNaN(t)) return console.log("none");
+      console.log(Math.floor((t - Date.now()) / 86400000) + " " + new Date(t).toISOString().slice(0, 10));
+    });' 2>/dev/null)" || return 1
+  [ "$left" = "none" ] && return 0
+  if [ "$left" != "out" ] && [ "${left%% *}" -gt "$LOGIN_WARN_DAYS" ]; then
+    log "claude login ok — ends ${left#* } (${left%% *} days)"
+    return 0
+  fi
+  stamp="$LOCK_DIR/login-expiry-alert-$TODAY"
+  [ -e "$stamp" ] && return 0
+  touch "$stamp" 2>/dev/null || true
+  if [ "$left" = "out" ] || [ "${left%% *}" -lt 0 ]; then
+    log "WARN headless Claude is logged out — the Linear and QA halves will fail"
+    alert "headless Claude is logged out" \
+      "The Linear and QA halves will fail until you log in. Run \`claude\` in a terminal and /login, or set up the long-lived token (see $DASHBOARD/REFRESH.md)."
+  else
+    log "WARN claude login ends ${left#* } (${left%% *} days) — /login before then"
+    alert "Claude login ends ${left#* } (${left%% *} days left)" \
+      "Headless Claude runs the Linear and QA halves on this login; once it ends they fail and the week degrades. Run \`claude\` in a terminal and /login, or set up the long-lived token (see $DASHBOARD/REFRESH.md)."
+  fi
+}
+claude_login_check || log "WARN could not read the Claude login's end date — the snapshot job carries on"
+
 # Cheapest check first. Re-running the job in the same week is a normal
 # outcome, not a failure: without this guard a re-run burns the internal
 # refresh plus a ~3-minute fetch before discovering it has nothing to do,

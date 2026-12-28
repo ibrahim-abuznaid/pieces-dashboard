@@ -30,7 +30,7 @@ jq -r '.[].name' data/cloud-catalog.json | xargs -P10 -n1 sh -c '
   # looking fine and was not. Three curl attempts inside each of two rounds.
   fetch_one() {
     curl -sf --retry 3 --retry-delay 1 --retry-all-errors --max-time 30 \
-      "https://cloud.activepieces.com/api/v1/pieces/$1" 2>/dev/null || echo ""
+      "https://cloud.activepieces.com/api/v1/pieces/$1?audience=all" 2>/dev/null || echo ""
   }
   valid() { [ -n "$1" ] && printf "%s" "$1" | jq -e . >/dev/null 2>&1; }
 
@@ -45,20 +45,30 @@ jq -r '.[].name' data/cloud-catalog.json | xargs -P10 -n1 sh -c '
     # generic form nobody on this team authored. The outputSchema counts above
     # deliberately keep it: a schema on the shared action is still a schema that
     # piece publishes.
+    # audience=all: by default the API hides agent-only actions, and seven pieces whose
+    # schemas sit only on those read as "merged but not live" from W45 to W52. The agent-only
+    # ones are counted apart (aiActionsWithSchema); every other field leaves them out, as before.
+    # custom_action is the name coupa gives the shared custom API call, left out of the UI counts too.
     # oauth2 / connIdHook feed connection-identifier/build.mjs. `auth` is one
     # object or an array of them (multi-auth pieces), so both are flattened.
     # connIdHook is the flag the framework itself sets for a getConnectionIdentifier hook
     # on ANY of the auths -- the hook works on API-key auths too.
-    printf "%s" "$m" | jq -c "{name:.name, version:.version,
+    printf "%s" "$m" | jq -c "((.actions // {}) | map_values(select(.audience == \"ai\"))) as \$ai
+      | .actions = ((.actions // {}) | map_values(select(.audience != \"ai\")))
+      | {name:.name, version:.version,
       oauth2: ([.auth]|flatten|map(select(. != null))|any(.type == \"OAUTH2\")),
       connIdHook: ([.auth]|flatten|map(select(. != null))|any(.hasConnectionIdentifier == true)),
       totalActions: ((.actions // {})|length), totalTriggers: ((.triggers // {})|length),
       actionsWithSchema: ([(.actions // {})|to_entries[]|select(.value.outputSchema != null)]|length),
+      aiActionsWithSchema: ([\$ai|to_entries[]|select(.value.outputSchema != null)]|length),
+      maxFields: ([((.actions // {})|to_entries[]), ((.triggers // {})|to_entries[])]
+        |map(select(.key != \"custom_api_call\" and .key != \"custom_action\"))
+        |map((.value.props // {})|map(select(.type != \"MARKDOWN\"))|length)|max // 0),
       triggersWithSchema: ([(.triggers // {})|to_entries[]|select(.value.outputSchema != null)]|length),
       uiGrouped: ([((.actions // {})|to_entries[]), ((.triggers // {})|to_entries[])]
-        |map(select(.key != \"custom_api_call\"))|map(select(.value.propertyGroups != null))|length),
+        |map(select(.key != \"custom_api_call\" and .key != \"custom_action\"))|map(select(.value.propertyGroups != null))|length),
       uiAdvanced: ([((.actions // {})|to_entries[]), ((.triggers // {})|to_entries[])]
-        |map(select(.key != \"custom_api_call\"))
+        |map(select(.key != \"custom_api_call\" and .key != \"custom_action\"))
         |map((.value.props // {})|to_entries|map(select(.value.advanced == true))|length)|add // 0)}"
   fi' _ > data/.coverage.jsonl
 jq -s '.' data/.coverage.jsonl > data/cloud-coverage.json && rm data/.coverage.jsonl

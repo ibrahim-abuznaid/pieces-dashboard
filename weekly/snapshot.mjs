@@ -245,7 +245,7 @@ export function main(argv) {
         connectionIdentifier: () => collectConnectionIdentifier({ readJson: readRepoJson }),
         testing: () => collectTesting({ window, gh, curl, testerUrl, readJson: readRepoJson }),
         tickets: () => collectTickets({
-          window, weekId, readJson: readTeamJson,
+          window, readJson: readTeamJson,
           linearRefreshPending: existsSync(join(TEAM_DASHBOARD, 'NEEDS-LINEAR-REFRESH')),
         }),
         // No NEEDS-LINEAR-REFRESH gate: that marker means the LINEAR half of
@@ -253,7 +253,7 @@ export function main(argv) {
         // GitHub-sourced tile going dark because a Linear query timed out would
         // be a self-inflicted outage; github.json carries its own stamp and the
         // collector checks it.
-        shipping: () => collectShipping({ window, weekId, readJson: readTeamJson }),
+        shipping: () => collectShipping({ window, readJson: readTeamJson }),
         // The QA sweeps: dashboard/data/qa.json, written by the internal
         // refresh's refresh-qa.sh (headless Claude + Linear MCP, keyword "qa").
         // Its own marker, so a failed QA fetch degrades this tile alone.

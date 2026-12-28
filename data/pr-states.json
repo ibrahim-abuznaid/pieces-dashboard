@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-10-09",
+  "fetched": "2026-12-28",
   "prs": {
     "13937": {
       "state": "MERGED",
@@ -243,6 +243,20 @@
       "approvedAt": null,
       "assignees": []
     },
+    "14611": {
+      "state": "OPEN",
+      "createdAt": "2026-08-05T07:20:24Z",
+      "mergedAt": null,
+      "title": "feat: piece-declared sensitive output, declare via outputSchema, redact on serve",
+      "url": "https://github.com/activepieces/activepieces/pull/14611",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-02T06:42:33Z",
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
     "14943": {
       "state": "CLOSED",
       "createdAt": "2026-08-20T08:02:56Z",
@@ -347,18 +361,6 @@
       "approvedAt": null,
       "assignees": []
     },
-    "15258": {
-      "state": "OPEN",
-      "createdAt": "2026-09-04T07:51:57Z",
-      "mergedAt": null,
-      "title": "feat(firecrawl): capture browser action outputs & add storeInCache toggle",
-      "url": "https://github.com/activepieces/activepieces/pull/15258",
-      "author": "chiadayy",
-      "base": "main",
-      "approved": false,
-      "approvedAt": null,
-      "assignees": []
-    },
     "15351": {
       "state": "MERGED",
       "createdAt": "2026-09-08T08:48:54Z",
@@ -449,18 +451,6 @@
         "OdaiAhmed99"
       ]
     },
-    "15567": {
-      "state": "OPEN",
-      "createdAt": "2026-09-15T14:08:03Z",
-      "mergedAt": null,
-      "title": "feat(pieces): add SAP SuccessFactors SAML2 OAuth piece",
-      "url": "https://github.com/activepieces/activepieces/pull/15567",
-      "author": "majewskibartosz",
-      "base": "main",
-      "approved": false,
-      "approvedAt": null,
-      "assignees": []
-    },
     "15582": {
       "state": "MERGED",
       "createdAt": "2026-09-16T11:01:22Z",
@@ -495,8 +485,8 @@
       "url": "https://github.com/activepieces/activepieces/pull/15868",
       "author": "kishanprmr",
       "base": "main",
-      "approved": false,
-      "approvedAt": null,
+      "approved": true,
+      "approvedAt": "2026-11-02T06:42:31Z",
       "assignees": []
     },
     "16020": {
@@ -523,6 +513,18 @@
       "approvedAt": null,
       "assignees": []
     },
+    "16039": {
+      "state": "OPEN",
+      "createdAt": "2026-10-01T22:03:43Z",
+      "mergedAt": null,
+      "title": "feat(pieces): add Sent messaging integration",
+      "url": "https://github.com/activepieces/activepieces/pull/16039",
+      "author": "amari2000",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
     "16041": {
       "state": "MERGED",
       "createdAt": "2026-10-01T22:39:44Z",
@@ -530,6 +532,18 @@
       "title": "feat(pieces): see which GitLab, Salesforce or QuickBooks account each connection belongs to",
       "url": "https://github.com/activepieces/activepieces/pull/16041",
       "author": "ibrahim-abuznaid",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "16075": {
+      "state": "OPEN",
+      "createdAt": "2026-10-03T22:56:59Z",
+      "mergedAt": null,
+      "title": "feat(famulor)!: migrate to API v1 with native actions and triggers",
+      "url": "https://github.com/activepieces/activepieces/pull/16075",
+      "author": "bekservice",
       "base": "main",
       "approved": false,
       "approvedAt": null,
@@ -550,57 +564,37 @@
       ]
     },
     "16251": {
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-08T02:56:31Z",
-      "mergedAt": null,
+      "mergedAt": "2026-10-14T06:04:16Z",
       "title": "feat(google-document-ai): add Google Document AI piece",
       "url": "https://github.com/activepieces/activepieces/pull/16251",
       "author": "fabio-kozlowski",
       "base": "main",
       "approved": false,
       "approvedAt": null,
-      "assignees": []
-    },
-    "16291": {
-      "state": "OPEN",
-      "createdAt": "2026-10-08T13:41:21Z",
-      "mergedAt": null,
-      "title": "feat(apache-kafka): add a piece to publish and consume messages",
-      "url": "https://github.com/activepieces/activepieces/pull/16291",
-      "author": "eliseukadesh67",
-      "base": "main",
-      "approved": false,
-      "approvedAt": null,
-      "assignees": []
-    },
-    "16292": {
-      "state": "OPEN",
-      "createdAt": "2026-10-08T13:46:40Z",
-      "mergedAt": null,
-      "title": "feat(jumpcloud): add JumpCloud piece to manage users, devices, groups and apps",
-      "url": "https://github.com/activepieces/activepieces/pull/16292",
-      "author": "eliseukadesh67",
-      "base": "main",
-      "approved": false,
-      "approvedAt": null,
-      "assignees": []
+      "assignees": [
+        "kishanprmr"
+      ]
     },
     "16294": {
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-08T14:02:17Z",
-      "mergedAt": null,
+      "mergedAt": "2026-10-20T10:31:54Z",
       "title": "feat(google-ads): add Google Ads piece",
       "url": "https://github.com/activepieces/activepieces/pull/16294",
       "author": "fabio-kozlowski",
       "base": "main",
       "approved": false,
       "approvedAt": null,
-      "assignees": []
+      "assignees": [
+        "kishanprmr"
+      ]
     },
     "16295": {
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-08T14:02:20Z",
-      "mergedAt": null,
+      "mergedAt": "2026-10-26T11:48:04Z",
       "title": "feat(google-workspace): add Google Workspace piece",
       "url": "https://github.com/activepieces/activepieces/pull/16295",
       "author": "fabio-kozlowski",
@@ -609,16 +603,1432 @@
       "approvedAt": null,
       "assignees": []
     },
-    "16319": {
+    "16339": {
+      "state": "MERGED",
+      "createdAt": "2026-10-09T11:50:57Z",
+      "mergedAt": "2026-10-09T12:10:13Z",
+      "title": "feat(opnform): add AI actions and output schemas",
+      "url": "https://github.com/activepieces/activepieces/pull/16339",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "16352": {
       "state": "OPEN",
-      "createdAt": "2026-10-08T21:08:42Z",
+      "createdAt": "2026-10-09T17:53:21Z",
       "mergedAt": null,
-      "title": "feat(teable): manage tables, fields and batch records, with AI agent actions and polling triggers",
-      "url": "https://github.com/activepieces/activepieces/pull/16319",
+      "title": "feat(runware): add AI actions and output schemas",
+      "url": "https://github.com/activepieces/activepieces/pull/16352",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-02T06:42:27Z",
+      "assignees": []
+    },
+    "16638": {
+      "state": "OPEN",
+      "createdAt": "2026-10-18T18:03:07Z",
+      "mergedAt": null,
+      "title": "feat(senja): send form invites, list links, and catch up with API changes",
+      "url": "https://github.com/activepieces/activepieces/pull/16638",
+      "author": "bst1n",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "16785": {
+      "state": "OPEN",
+      "createdAt": "2026-10-23T10:27:13Z",
+      "mergedAt": null,
+      "title": "feat(snapdub): add SnapDub piece",
+      "url": "https://github.com/activepieces/activepieces/pull/16785",
+      "author": "aheront",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "16787": {
+      "state": "OPEN",
+      "createdAt": "2026-10-23T11:58:39Z",
+      "mergedAt": null,
+      "title": "feat(agentx): let AI agents chat with AgentX agents and manage conversations",
+      "url": "https://github.com/activepieces/activepieces/pull/16787",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-02T06:42:24Z",
+      "assignees": []
+    },
+    "16792": {
+      "state": "OPEN",
+      "createdAt": "2026-10-23T12:46:38Z",
+      "mergedAt": null,
+      "title": "feat(scrapeless): let AI agents search, scrape and crawl the web and run browsers",
+      "url": "https://github.com/activepieces/activepieces/pull/16792",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-02T06:42:22Z",
+      "assignees": []
+    },
+    "16808": {
+      "state": "OPEN",
+      "createdAt": "2026-10-23T18:45:08Z",
+      "mergedAt": null,
+      "title": "feat(telnyx): add AI actions and output schemas",
+      "url": "https://github.com/activepieces/activepieces/pull/16808",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-02T06:42:21Z",
+      "assignees": []
+    },
+    "16934": {
+      "state": "OPEN",
+      "createdAt": "2026-10-27T09:03:02Z",
+      "mergedAt": null,
+      "title": "feat(scrapeless): add AI Scraper with bounded automatic waiting",
+      "url": "https://github.com/activepieces/activepieces/pull/16934",
+      "author": "sunorains",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "17067": {
+      "state": "OPEN",
+      "createdAt": "2026-10-31T09:51:37Z",
+      "mergedAt": null,
+      "title": "feat(stability-ai): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/17067",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-15T16:34:44Z",
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "17093": {
+      "state": "OPEN",
+      "createdAt": "2026-11-01T12:56:28Z",
+      "mergedAt": null,
+      "title": "feat(bolna): let AI agents manage Bolna agents, calls and account info",
+      "url": "https://github.com/activepieces/activepieces/pull/17093",
       "author": "OdaiAhmed99",
       "base": "main",
       "approved": true,
-      "approvedAt": "2026-10-09T03:03:28Z",
+      "approvedAt": "2026-12-09T11:19:45Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17177": {
+      "state": "OPEN",
+      "createdAt": "2026-11-03T14:06:02Z",
+      "mergedAt": null,
+      "title": "feat(quickbooks): let AI agents manage QuickBooks transactions, lists and reports",
+      "url": "https://github.com/activepieces/activepieces/pull/17177",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-04T06:44:11Z",
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "17325": {
+      "state": "OPEN",
+      "createdAt": "2026-11-09T10:17:48Z",
+      "mergedAt": null,
+      "title": "feat(apollo): let AI agents prospect and manage Apollo contacts, accounts, deals and sequences",
+      "url": "https://github.com/activepieces/activepieces/pull/17325",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:35Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17499": {
+      "state": "OPEN",
+      "createdAt": "2026-11-15T10:59:57Z",
+      "mergedAt": null,
+      "title": "feat(sprinklr): add Sprinklr piece to create, update and find support cases",
+      "url": "https://github.com/activepieces/activepieces/pull/17499",
+      "author": "ibrahim-abuznaid",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "17580": {
+      "state": "OPEN",
+      "createdAt": "2026-11-17T15:39:08Z",
+      "mergedAt": null,
+      "title": "feat(postgres): add Updated Row trigger",
+      "url": "https://github.com/activepieces/activepieces/pull/17580",
+      "author": "bjacobs42",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "17581": {
+      "state": "OPEN",
+      "createdAt": "2026-11-17T15:39:20Z",
+      "mergedAt": null,
+      "title": "feat(twenty): support any object, including custom objects, with new record actions and triggers",
+      "url": "https://github.com/activepieces/activepieces/pull/17581",
+      "author": "bjacobs42",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "17627": {
+      "state": "OPEN",
+      "createdAt": "2026-11-19T09:15:20Z",
+      "mergedAt": null,
+      "title": "feat(sendpulse): add AI agent actions, output schemas and trigger fixes",
+      "url": "https://github.com/activepieces/activepieces/pull/17627",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:17Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17628": {
+      "state": "OPEN",
+      "createdAt": "2026-11-19T09:15:42Z",
+      "mergedAt": null,
+      "title": "feat(bitly): add AI agent actions, output schemas and error fixes",
+      "url": "https://github.com/activepieces/activepieces/pull/17628",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:15Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17648": {
+      "state": "OPEN",
+      "createdAt": "2026-11-19T16:46:53Z",
+      "mergedAt": null,
+      "title": "feat(sign-now): add AI agent actions, output schemas and security fixes",
+      "url": "https://github.com/activepieces/activepieces/pull/17648",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:12Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17689": {
+      "state": "OPEN",
+      "createdAt": "2026-11-22T09:51:01Z",
+      "mergedAt": null,
+      "title": "feat(camb-ai): let AI agents create speech, translations, transcripts and video dubs, and show failed jobs right away",
+      "url": "https://github.com/activepieces/activepieces/pull/17689",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:09Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17742": {
+      "state": "OPEN",
+      "createdAt": "2026-11-23T13:05:54Z",
+      "mergedAt": null,
+      "title": "feat(backblaze): agents can list, read, upload, copy and delete files, and B2 regions work without an endpoint",
+      "url": "https://github.com/activepieces/activepieces/pull/17742",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:04Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17750": {
+      "state": "OPEN",
+      "createdAt": "2026-11-23T16:41:41Z",
+      "mergedAt": null,
+      "title": "feat(azure-blob-storage): AI agents can manage blobs, a new blob trigger, and safer tag search and outputs",
+      "url": "https://github.com/activepieces/activepieces/pull/17750",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-12-08T11:08:00Z",
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "17806": {
+      "state": "OPEN",
+      "createdAt": "2026-11-25T20:23:22Z",
+      "mergedAt": null,
+      "title": "feat(zenrows): add Zenrows piece",
+      "url": "https://github.com/activepieces/activepieces/pull/17806",
+      "author": "imoital",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "17844": {
+      "state": "OPEN",
+      "createdAt": "2026-11-27T05:08:24Z",
+      "mergedAt": null,
+      "title": "feat(cometapi): let AI agents generate text, images, video and audio with CometAPI models",
+      "url": "https://github.com/activepieces/activepieces/pull/17844",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-27T06:06:23Z",
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "17845": {
+      "state": "OPEN",
+      "createdAt": "2026-11-27T05:29:08Z",
+      "mergedAt": null,
+      "title": "feat(beamer): let AI agents manage Beamer posts and read their comments and reactions",
+      "url": "https://github.com/activepieces/activepieces/pull/17845",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": true,
+      "approvedAt": "2026-11-27T06:06:21Z",
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "17847": {
+      "state": "OPEN",
+      "createdAt": "2026-11-27T07:12:43Z",
+      "mergedAt": null,
+      "title": "feat(box): let AI agents manage Box files, folders, metadata, users, groups, Box AI and Sign",
+      "url": "https://github.com/activepieces/activepieces/pull/17847",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "17850": {
+      "state": "OPEN",
+      "createdAt": "2026-11-27T10:35:42Z",
+      "mergedAt": null,
+      "title": "feat(greip): let AI agents look up and score IPs, emails, phones, cards and payments",
+      "url": "https://github.com/activepieces/activepieces/pull/17850",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "18093": {
+      "state": "OPEN",
+      "createdAt": "2026-12-06T04:46:21Z",
+      "mergedAt": null,
+      "title": "feat(pieces): add TrainingTrackerHQ piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18093",
+      "author": "aruoyiz",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18173": {
+      "state": "OPEN",
+      "createdAt": "2026-12-08T12:57:43Z",
+      "mergedAt": null,
+      "title": "feat(lobstr-io): add lobstr.io piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18173",
+      "author": "sashaboulouds",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18191": {
+      "state": "OPEN",
+      "createdAt": "2026-12-08T21:00:28Z",
+      "mergedAt": null,
+      "title": "feat(totalcms): instant triggers, Run Automation and deck actions, and fixes",
+      "url": "https://github.com/activepieces/activepieces/pull/18191",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18196": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T02:01:43Z",
+      "mergedAt": null,
+      "title": "feat(bettermode): add space, member, post and upload actions for the flow builder",
+      "url": "https://github.com/activepieces/activepieces/pull/18196",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18197": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T02:32:08Z",
+      "mergedAt": null,
+      "title": "feat(robinreach): add RobinReach piece with post actions and instant triggers",
+      "url": "https://github.com/activepieces/activepieces/pull/18197",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18199": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T05:02:31Z",
+      "mergedAt": null,
+      "title": "feat(better-stack): add Better Stack piece with monitor, heartbeat and incident actions",
+      "url": "https://github.com/activepieces/activepieces/pull/18199",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18200": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T05:02:33Z",
+      "mergedAt": null,
+      "title": "feat(castmagic): add Castmagic piece with recording, transcript and AI output actions",
+      "url": "https://github.com/activepieces/activepieces/pull/18200",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18201": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T05:02:35Z",
+      "mergedAt": null,
+      "title": "feat(dmarc-report): add DMARC Report piece with domain, report and compliance actions",
+      "url": "https://github.com/activepieces/activepieces/pull/18201",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18202": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T05:02:38Z",
+      "mergedAt": null,
+      "title": "feat(encharge): add Encharge piece with people, tag and event actions and instant triggers",
+      "url": "https://github.com/activepieces/activepieces/pull/18202",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18203": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T05:02:40Z",
+      "mergedAt": null,
+      "title": "feat(reap): add Reap piece with video clip, caption, dub and transcription actions",
+      "url": "https://github.com/activepieces/activepieces/pull/18203",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18204": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T05:02:43Z",
+      "mergedAt": null,
+      "title": "feat(switchy): add Switchy piece with link actions and a new link trigger",
+      "url": "https://github.com/activepieces/activepieces/pull/18204",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18205": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T06:04:56Z",
+      "mergedAt": null,
+      "title": "feat(happy-scribe): add HappyScribe piece with transcription, export and meeting actions",
+      "url": "https://github.com/activepieces/activepieces/pull/18205",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18222": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T15:55:54Z",
+      "mergedAt": null,
+      "title": "feat(piece-supacrm): add supacrm community piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18222",
+      "author": "alexandre-sarfati",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18223": {
+      "state": "OPEN",
+      "createdAt": "2026-12-09T17:13:03Z",
+      "mergedAt": null,
+      "title": "feat(lcrs): add lcrs.fr piece 1.0.0",
+      "url": "https://github.com/activepieces/activepieces/pull/18223",
+      "author": "webinfopro",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18255": {
+      "state": "OPEN",
+      "createdAt": "2026-12-10T19:54:54Z",
+      "mergedAt": null,
+      "title": "feat(clerkfield): verify U.S. businesses and search UCC liens",
+      "url": "https://github.com/activepieces/activepieces/pull/18255",
+      "author": "bramontiventures",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18257": {
+      "state": "OPEN",
+      "createdAt": "2026-12-11T08:28:57Z",
+      "mergedAt": null,
+      "title": "feat(serveravatar): add ServerAvatar piece for servers, applications, databases and WordPress",
+      "url": "https://github.com/activepieces/activepieces/pull/18257",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18279": {
+      "state": "OPEN",
+      "createdAt": "2026-12-12T01:44:29Z",
+      "mergedAt": null,
+      "title": "feat(gravitec): add Gravitec piece for web push notifications",
+      "url": "https://github.com/activepieces/activepieces/pull/18279",
+      "author": "joeworkman",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18334": {
+      "state": "OPEN",
+      "createdAt": "2026-12-14T09:14:39Z",
+      "mergedAt": null,
+      "title": "feat(sap-successfactors-saml2-oauth): new SAP SuccessFactors piece with locally signed SAML bearer auth",
+      "url": "https://github.com/activepieces/activepieces/pull/18334",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18365": {
+      "state": "OPEN",
+      "createdAt": "2026-12-15T12:42:19Z",
+      "mergedAt": null,
+      "title": "feat(bird): add OAuth2 connection",
+      "url": "https://github.com/activepieces/activepieces/pull/18365",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "18439": {
+      "state": "OPEN",
+      "createdAt": "2026-12-16T18:25:26Z",
+      "mergedAt": null,
+      "title": "feat(conqueror): add Conqueror piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18439",
+      "author": "biny001",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18451": {
+      "state": "OPEN",
+      "createdAt": "2026-12-17T06:37:57Z",
+      "mergedAt": null,
+      "title": "feat(polarrank): add Polar Rank piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18451",
+      "author": "antoinersx",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18461": {
+      "state": "OPEN",
+      "createdAt": "2026-12-17T17:16:14Z",
+      "mergedAt": null,
+      "title": "feat(vpndetection): add VPNDetection piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18461",
+      "author": "UmanShahzad",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18473": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T08:27:58Z",
+      "mergedAt": null,
+      "title": "feat(fileferry): share files with expiring links and check credits",
+      "url": "https://github.com/activepieces/activepieces/pull/18473",
+      "author": "mikando",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18480": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T15:34:37Z",
+      "mergedAt": null,
+      "title": "feat(matomo): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18480",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18481": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T15:37:13Z",
+      "mergedAt": null,
+      "title": "feat(netsuite): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18481",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18482": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T15:40:52Z",
+      "mergedAt": null,
+      "title": "feat(metabase): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18482",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18484": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T16:01:36Z",
+      "mergedAt": null,
+      "title": "feat(emailit): add full Emailit API v2 actions and signed webhook triggers",
+      "url": "https://github.com/activepieces/activepieces/pull/18484",
+      "author": "CodeSkills",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18485": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T16:19:36Z",
+      "mergedAt": null,
+      "title": "feat(lemon-squeezy): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18485",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18486": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T16:21:22Z",
+      "mergedAt": null,
+      "title": "feat(smartsuite): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18486",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18487": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T18:49:43Z",
+      "mergedAt": null,
+      "title": "feat(jogg-ai): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18487",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18488": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T19:11:50Z",
+      "mergedAt": null,
+      "title": "feat(retell-ai): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18488",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18489": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T19:14:39Z",
+      "mergedAt": null,
+      "title": "feat(lemlist): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18489",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18490": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T19:21:37Z",
+      "mergedAt": null,
+      "title": "feat(village): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18490",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18491": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T19:22:50Z",
+      "mergedAt": null,
+      "title": "feat(zoho-campaigns): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18491",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18493": {
+      "state": "OPEN",
+      "createdAt": "2026-12-18T22:10:28Z",
+      "mergedAt": null,
+      "title": "feat(browserless): add Agent Run, Batch Scrape, Predefined Scrapers, Export, and Download actions",
+      "url": "https://github.com/activepieces/activepieces/pull/18493",
+      "author": "ChloeQuijano",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18506": {
+      "state": "OPEN",
+      "createdAt": "2026-12-19T19:46:09Z",
+      "mergedAt": null,
+      "title": "feat(vapi): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18506",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18508": {
+      "state": "OPEN",
+      "createdAt": "2026-12-19T19:50:02Z",
+      "mergedAt": null,
+      "title": "feat(posthog): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18508",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18509": {
+      "state": "OPEN",
+      "createdAt": "2026-12-19T20:02:27Z",
+      "mergedAt": null,
+      "title": "feat(invoiceninja): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18509",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18511": {
+      "state": "OPEN",
+      "createdAt": "2026-12-19T20:07:21Z",
+      "mergedAt": null,
+      "title": "feat(housecall-pro): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18511",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18527": {
+      "state": "OPEN",
+      "createdAt": "2026-12-20T20:16:58Z",
+      "mergedAt": null,
+      "title": "feat(battle-training): add battle.training piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18527",
+      "author": "via-garapan",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18539": {
+      "state": "OPEN",
+      "createdAt": "2026-12-21T14:37:43Z",
+      "mergedAt": null,
+      "title": "feat(placid): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18539",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18540": {
+      "state": "OPEN",
+      "createdAt": "2026-12-21T14:39:19Z",
+      "mergedAt": null,
+      "title": "feat(clarifai): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18540",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18541": {
+      "state": "OPEN",
+      "createdAt": "2026-12-21T14:40:33Z",
+      "mergedAt": null,
+      "title": "feat(qdrant): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18541",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18542": {
+      "state": "OPEN",
+      "createdAt": "2026-12-21T14:54:11Z",
+      "mergedAt": null,
+      "title": "feat(close): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18542",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18543": {
+      "state": "OPEN",
+      "createdAt": "2026-12-21T15:41:32Z",
+      "mergedAt": null,
+      "title": "feat(microsoft-dynamics-crm): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18543",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18555": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T10:08:29Z",
+      "mergedAt": null,
+      "title": "feat(foreplay-co): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18555",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18564": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T10:45:36Z",
+      "mergedAt": null,
+      "title": "feat(motion): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18564",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18565": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T10:47:08Z",
+      "mergedAt": null,
+      "title": "feat(emailoctopus): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18565",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18566": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T10:49:31Z",
+      "mergedAt": null,
+      "title": "feat(amazon-sqs): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18566",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18568": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T11:24:39Z",
+      "mergedAt": null,
+      "title": "feat(tarvent): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18568",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18573": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T12:22:34Z",
+      "mergedAt": null,
+      "title": "feat(bright-data): add Bright Data piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18573",
+      "author": "danielsha-brd",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18574": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T12:23:16Z",
+      "mergedAt": null,
+      "title": "fix(slack): messages keep blocks pasted from Block Kit Builder, and file steps return usable details",
+      "url": "https://github.com/activepieces/activepieces/pull/18574",
+      "author": "kishanprmr",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "kishanprmr"
+      ]
+    },
+    "18578": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T14:15:28Z",
+      "mergedAt": null,
+      "title": "feat(seven): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18578",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18580": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T15:08:09Z",
+      "mergedAt": null,
+      "title": "feat(microsoft-365-planner): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18580",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18581": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T15:16:19Z",
+      "mergedAt": null,
+      "title": "feat(formbricks): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18581",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18582": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T15:17:03Z",
+      "mergedAt": null,
+      "title": "feat(sendpulse): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18582",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18585": {
+      "state": "OPEN",
+      "createdAt": "2026-12-22T16:01:44Z",
+      "mergedAt": null,
+      "title": "feat(bexio): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18585",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18592": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T07:03:53Z",
+      "mergedAt": null,
+      "title": "feat(quick-sop): add Quick SOP piece",
+      "url": "https://github.com/activepieces/activepieces/pull/18592",
+      "author": "BoomChukkaLaka",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18605": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T17:33:54Z",
+      "mergedAt": null,
+      "title": "feat(twenty): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18605",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18606": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T17:36:40Z",
+      "mergedAt": null,
+      "title": "feat(raindrop): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18606",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18608": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T17:54:48Z",
+      "mergedAt": null,
+      "title": "feat(vadoo-ai): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18608",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18609": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T18:29:29Z",
+      "mergedAt": null,
+      "title": "feat(pandadoc): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18609",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18610": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T18:37:09Z",
+      "mergedAt": null,
+      "title": "feat(ninjapipe): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18610",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18613": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T21:44:41Z",
+      "mergedAt": null,
+      "title": "feat(woocommerce): add List Products action",
+      "url": "https://github.com/activepieces/activepieces/pull/18613",
+      "author": "rekttobi",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18615": {
+      "state": "OPEN",
+      "createdAt": "2026-12-23T22:27:02Z",
+      "mergedAt": null,
+      "title": "feat(microsoft-teams): add List Channel Messages action",
+      "url": "https://github.com/activepieces/activepieces/pull/18615",
+      "author": "rekttobi",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": []
+    },
+    "18638": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T12:00:19Z",
+      "mergedAt": null,
+      "title": "feat(googlechat): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18638",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18639": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T12:02:11Z",
+      "mergedAt": null,
+      "title": "feat(deftform): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18639",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18641": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T12:20:31Z",
+      "mergedAt": null,
+      "title": "feat(smartsheet): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18641",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18642": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T12:30:31Z",
+      "mergedAt": null,
+      "title": "feat(twitch): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18642",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18645": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T12:45:53Z",
+      "mergedAt": null,
+      "title": "feat(freshsales): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18645",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18649": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T16:34:20Z",
+      "mergedAt": null,
+      "title": "feat(freshdesk): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18649",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18650": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T16:38:50Z",
+      "mergedAt": null,
+      "title": "feat(heygen): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18650",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18651": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T16:47:31Z",
+      "mergedAt": null,
+      "title": "feat(iloveapi): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18651",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18652": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T17:09:40Z",
+      "mergedAt": null,
+      "title": "feat(bigin-by-zoho): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18652",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18653": {
+      "state": "OPEN",
+      "createdAt": "2026-12-25T17:13:07Z",
+      "mergedAt": null,
+      "title": "feat(folk): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18653",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18664": {
+      "state": "OPEN",
+      "createdAt": "2026-12-26T11:10:06Z",
+      "mergedAt": null,
+      "title": "feat(azure-communication-services): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18664",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18665": {
+      "state": "OPEN",
+      "createdAt": "2026-12-26T11:59:07Z",
+      "mergedAt": null,
+      "title": "feat(bannerbear): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18665",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18666": {
+      "state": "OPEN",
+      "createdAt": "2026-12-26T12:17:13Z",
+      "mergedAt": null,
+      "title": "feat(clockodo): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18666",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18667": {
+      "state": "OPEN",
+      "createdAt": "2026-12-26T12:19:06Z",
+      "mergedAt": null,
+      "title": "feat(campaign-monitor): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18667",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18668": {
+      "state": "OPEN",
+      "createdAt": "2026-12-26T12:24:53Z",
+      "mergedAt": null,
+      "title": "feat(zoo): ui improvement",
+      "url": "https://github.com/activepieces/activepieces/pull/18668",
+      "author": "Talaljaber",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "Talaljaber"
+      ]
+    },
+    "18676": {
+      "state": "OPEN",
+      "createdAt": "2026-12-27T12:46:04Z",
+      "mergedAt": null,
+      "title": "fix(google-drive): fix shared drive folders, search, sharing, file names and triggers",
+      "url": "https://github.com/activepieces/activepieces/pull/18676",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
+      "assignees": [
+        "OdaiAhmed99"
+      ]
+    },
+    "18677": {
+      "state": "OPEN",
+      "createdAt": "2026-12-27T13:27:23Z",
+      "mergedAt": null,
+      "title": "fix(youtube): keep playlist translations, list held comments and allow \"Any\" video filters",
+      "url": "https://github.com/activepieces/activepieces/pull/18677",
+      "author": "OdaiAhmed99",
+      "base": "main",
+      "approved": false,
+      "approvedAt": null,
       "assignees": [
         "OdaiAhmed99"
       ]

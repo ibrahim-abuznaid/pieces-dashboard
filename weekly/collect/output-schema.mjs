@@ -152,6 +152,7 @@ export function collectOutputSchema({ readJson }) {
       // so a summary.json built before it existed reports no queue rather than
       // failing the whole collector over detail.
       prOpen: typeof s.stages?.prOpen === 'number' ? s.stages.prOpen : null,
+      ...(typeof s.stages?.prOpenTeam === 'number' ? { prOpenTeam: s.stages.prOpenTeam } : {}),
       todo: num(s.status.todo, 'status.todo'),
       totalPieces: num(s.totals?.pieces, 'totals.pieces'),
       roster: readRoster(readJson),

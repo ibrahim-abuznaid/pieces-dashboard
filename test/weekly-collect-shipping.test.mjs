@@ -17,9 +17,14 @@ const GITHUB = {
     { d: '2026-07-10', p: 'sanket', kind: 'pieces' },   // outside the window
     { d: '2026-07-28', p: 'ahmad', kind: 'pieces' },    // outside the roster
   ],
-  reviews: { approx: true, weekly: [
-    { w: '2026-07-20', kishan: 3, sanket: 2, odai: 0, talal: 0 },
-    { w: '2026-07-27', kishan: 12, sanket: 9, odai: 4, talal: 1 },
+  reviews: { approx: false, events: [
+    { d: '2026-07-25', p: 'kishan', n: 1 },   // Saturday: the week's first day
+    { d: '2026-07-28', p: 'kishan', n: 1 },   // same PR again: one PR reviewed
+    { d: '2026-07-31', p: 'kishan', n: 2 },
+    { d: '2026-07-29', p: 'odai', n: 2 },     // same PR, another reviewer
+    { d: '2026-07-24', p: 'sanket', n: 3 },   // the day before
+    { d: '2026-08-01', p: 'sanket', n: 3 },   // the day after: in the Mon-Sun week, not in this one
+    { d: '2026-07-30', p: 'ahmad', n: 4 },    // outside the roster
   ] },
   recentPrs: [
     { number: 15611, title: 'chore(aws-bedrock): bump', author: 'kishan', state: 'MERGED',
@@ -62,18 +67,27 @@ test('a piece PR is one that touched packages/pieces, mixed included', () => {
   assert.equal(prsMerged, 5, 'the platform PR is still a merged PR');
 });
 
-test('reviews come from the bucket keyed by the Monday of the week', () => {
+test('reviews count the PRs each person reviewed inside the Sat-Fri week, once each', () => {
   const out = collectShipping({ window: WINDOW, weekId: WEEK, readJson: read() });
-  assert.equal(out.reviews, 26);
-  assert.deepEqual(out.reviewsByPerson, { kishan: 12, sanket: 9, odai: 4, talal: 1 });
-  assert.equal(out.reviewsApprox, true, 'GitHub cannot resolve a review finer than its week');
+  assert.deepEqual(out.reviewsByPerson, { kishan: 2, sanket: 0, odai: 1, talal: 0 });
+  assert.equal(out.reviews, 3);
+  assert.equal(out.reviewsApprox, false);
 });
 
-test('a week with no review bucket reads as zero, not as a crash', () => {
+test('a week with no review reads as zero, not as a crash', () => {
   const out = collectShipping({ window: WINDOW, weekId: WEEK,
-    readJson: read({ 'github.json': { ...GITHUB, reviews: { weekly: [] } } }) });
+    readJson: read({ 'github.json': { ...GITHUB, reviews: { events: [] } } }) });
   assert.equal(out.status, 'ok');
   assert.equal(out.reviews, 0);
+});
+
+// The old file counted a PR by its last update, not by the review's own date.
+test('a file without dated reviews is not measured, never the old weekly count', () => {
+  const out = collectShipping({ window: WINDOW, weekId: WEEK,
+    readJson: read({ 'github.json': { ...GITHUB, reviews: { weekly: [{ w: '2026-07-27', kishan: 12 }] } } }) });
+  assert.equal(out.status, 'ok');
+  assert.equal(out.prsMerged, 5);
+  assert.equal(out.reviews, null);
 });
 
 test('the strip carries only PRs merged inside the window', () => {

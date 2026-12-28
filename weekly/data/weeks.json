@@ -8213,8 +8213,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 10,
-        "live": 10,
+        "merged": 9,
+        "live": 9,
         "review": 8,
         "assigned": 0,
         "totalPieces": 764,
@@ -8306,14 +8306,6 @@
             "actions": 15,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/gmail.png"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "quickbooks-desktop-conductor",
@@ -10927,8 +10919,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 22,
-        "live": 22,
+        "merged": 21,
+        "live": 21,
         "review": 6,
         "assigned": 0,
         "totalPieces": 764,
@@ -11071,14 +11063,6 @@
             "actions": 15,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/microsoft-outlook.png"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "tables",
@@ -14012,8 +13996,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 23,
-        "live": 23,
+        "merged": 22,
+        "live": 22,
         "review": 12,
         "assigned": 0,
         "totalPieces": 766,
@@ -14186,14 +14170,6 @@
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/microsoft-outlook.png",
             "author": "Talaljaber"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "tables",
@@ -19225,14 +19201,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "tables",
             "name": "tables",
             "displayName": "Tables",
@@ -19420,6 +19388,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -19459,8 +19436,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 58,
-        "live": 58,
+        "merged": 59,
+        "live": 59,
         "review": 3,
         "assigned": 0,
         "totalPieces": 112,
@@ -19914,6 +19891,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/microsoft-dynamics-crm.png",
             "author": "AhmadTash"
+          },
+          {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
           },
           {
             "folder": "microsoft-outlook-calendar",
@@ -25191,14 +25176,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "tables",
             "name": "tables",
             "displayName": "Tables",
@@ -25490,6 +25467,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -25529,8 +25515,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 63,
-        "live": 63,
+        "merged": 65,
+        "live": 65,
         "review": 4,
         "assigned": 0,
         "totalPieces": 113,
@@ -26004,6 +25990,14 @@
             "author": "AhmadTash"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -26092,6 +26086,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png",
             "author": "kishanprmr"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -32455,8 +32457,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 70,
-        "live": 70,
+        "merged": 74,
+        "live": 74,
         "review": 19,
         "assigned": 0,
         "totalPieces": 773,
@@ -32791,14 +32793,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "webflow",
             "name": "webflow",
             "displayName": "Webflow",
@@ -33092,6 +33086,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "claude",
             "name": "claude",
             "displayName": "Anthropic Claude",
@@ -33106,6 +33109,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
             "author": "Talaljaber"
           },
           {
@@ -33199,6 +33211,24 @@
             "author": "OdaiAhmed99"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -33215,6 +33245,15 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg",
             "author": "kishanprmr"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "http-oauth2",
@@ -33255,8 +33294,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 66,
-        "live": 66,
+        "merged": 69,
+        "live": 69,
         "review": 3,
         "assigned": 0,
         "totalPieces": 117,
@@ -33604,6 +33643,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
+          },
+          {
             "folder": "google-search-console",
             "name": "google-search-console",
             "displayName": "Google Search Console",
@@ -33748,6 +33795,14 @@
             "author": "eliseukadesh67"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -33836,6 +33891,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png",
             "author": "kishanprmr"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -40676,8 +40739,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 82,
-        "live": 82,
+        "merged": 89,
+        "live": 89,
         "review": 10,
         "assigned": 0,
         "totalPieces": 775,
@@ -41017,14 +41080,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "webflow",
             "name": "webflow",
             "displayName": "Webflow",
@@ -41312,6 +41367,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "customer-io",
             "name": "customer-io",
             "displayName": "customer.io",
@@ -41347,6 +41411,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "claude",
             "name": "claude",
             "displayName": "Anthropic Claude",
@@ -41362,6 +41435,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "google-tasks",
@@ -41397,6 +41479,15 @@
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/messagebird.png",
             "author": "michsk"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "asana",
@@ -41443,6 +41534,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -41459,6 +41568,15 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg",
             "author": "kishanprmr"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "http-oauth2",
@@ -41488,6 +41606,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
@@ -41499,8 +41626,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 73,
-        "live": 73,
+        "merged": 77,
+        "live": 77,
         "review": 4,
         "assigned": 0,
         "totalPieces": 119,
@@ -41839,6 +41966,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -41882,6 +42017,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -42055,6 +42198,14 @@
             "author": "eliseukadesh67"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -42143,6 +42294,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png",
             "author": "kishanprmr"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -49737,8 +49896,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 82,
-        "live": 82,
+        "merged": 89,
+        "live": 89,
         "review": 29,
         "assigned": 0,
         "totalPieces": 775,
@@ -50077,14 +50236,6 @@
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/connectuc.png",
             "author": "Talaljaber"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "webflow",
@@ -50476,6 +50627,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "customer-io",
             "name": "customer-io",
             "displayName": "customer.io",
@@ -50511,6 +50671,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "claude",
             "name": "claude",
             "displayName": "Anthropic Claude",
@@ -50535,6 +50704,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "google-tasks",
@@ -50586,6 +50764,15 @@
             "actions": 3,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/tavily.jpg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
             "author": "Talaljaber"
           },
           {
@@ -50641,12 +50828,30 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "stability-ai",
             "name": "stability-ai",
             "displayName": "Stability AI",
             "actions": 2,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/stability-ai.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
             "author": "Talaljaber"
           },
           {
@@ -50666,6 +50871,15 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg",
             "author": "kishanprmr"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "deepseek",
@@ -50704,6 +50918,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
@@ -50715,8 +50938,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 73,
-        "live": 73,
+        "merged": 77,
+        "live": 77,
         "review": 5,
         "assigned": 0,
         "totalPieces": 119,
@@ -51055,6 +51278,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -51098,6 +51329,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -51270,6 +51509,14 @@
             "author": "eliseukadesh67"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -51356,6 +51603,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -59058,8 +59313,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 86,
-        "live": 85,
+        "merged": 93,
+        "live": 92,
         "review": 49,
         "assigned": 0,
         "totalPieces": 778,
@@ -59432,14 +59687,6 @@
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/connectuc.png",
             "author": "Talaljaber"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "jira-service-management",
@@ -59928,6 +60175,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "customer-io",
             "name": "customer-io",
             "displayName": "customer.io",
@@ -59979,6 +60235,15 @@
             "logo": "https://cdn.activepieces.com/pieces/serp-api.png"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "claude",
             "name": "claude",
             "displayName": "Anthropic Claude",
@@ -60003,6 +60268,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "google-tasks",
@@ -60063,6 +60337,15 @@
             "actions": 3,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/tavily.jpg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
             "author": "Talaljaber"
           },
           {
@@ -60162,6 +60445,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -60176,6 +60477,15 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "deepseek",
@@ -60213,6 +60523,15 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
@@ -60224,8 +60543,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 75,
-        "live": 75,
+        "merged": 79,
+        "live": 79,
         "review": 5,
         "assigned": 0,
         "totalPieces": 121,
@@ -60581,6 +60900,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -60624,6 +60951,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -60795,6 +61130,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -60881,6 +61224,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -68744,8 +69095,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 88,
-        "live": 88,
+        "merged": 95,
+        "live": 95,
         "review": 75,
         "assigned": 0,
         "totalPieces": 778,
@@ -69187,14 +69538,6 @@
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/connectuc.png",
             "author": "Talaljaber"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "jira-service-management",
@@ -69803,6 +70146,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "customer-io",
             "name": "customer-io",
             "displayName": "customer.io",
@@ -69853,6 +70205,15 @@
             "logo": "https://cdn.activepieces.com/pieces/serp-api.png"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "claude",
             "name": "claude",
             "displayName": "Anthropic Claude",
@@ -69876,6 +70237,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "google-tasks",
@@ -69944,6 +70314,15 @@
             "actions": 3,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/tavily.jpg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
             "author": "Talaljaber"
           },
           {
@@ -70069,6 +70448,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -70091,6 +70488,15 @@
             "actions": 1,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/afforai.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
             "author": "Talaljaber"
           },
           {
@@ -70127,6 +70533,15 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
@@ -70147,8 +70562,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 75,
-        "live": 75,
+        "merged": 79,
+        "live": 79,
         "review": 6,
         "assigned": 0,
         "totalPieces": 121,
@@ -70509,6 +70924,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -70551,6 +70974,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -70710,6 +71141,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -70796,6 +71235,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -73622,9 +74069,9 @@
           "talal": 0
         },
         "reviews": {
-          "kishan": 3,
-          "sanket": 7,
-          "odai": 1,
+          "kishan": 2,
+          "sanket": 6,
+          "odai": 5,
           "talal": 0
         },
         "shipped": [
@@ -73760,14 +74207,14 @@
           "odai": 4,
           "talal": 0
         },
-        "reviews": 11,
+        "reviews": 13,
         "reviewsByPerson": {
-          "kishan": 3,
-          "sanket": 7,
-          "odai": 1,
+          "kishan": 2,
+          "sanket": 6,
+          "odai": 5,
           "talal": 0
         },
-        "reviewsApprox": true,
+        "reviewsApprox": false,
         "shipped": [
           {
             "number": 17657,
@@ -78563,8 +79010,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 88,
-        "live": 88,
+        "merged": 95,
+        "live": 95,
         "review": 104,
         "assigned": 0,
         "totalPieces": 779,
@@ -79061,14 +79508,6 @@
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/connectuc.png",
             "author": "Talaljaber"
-          },
-          {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
           },
           {
             "folder": "jira-service-management",
@@ -79811,6 +80250,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "customer-io",
             "name": "customer-io",
             "displayName": "customer.io",
@@ -79879,6 +80327,15 @@
             "logo": "https://cdn.activepieces.com/pieces/serp-api.png"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "chatwoot",
             "name": "chatwoot",
             "displayName": "Chatwoot",
@@ -79911,6 +80368,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "google-tasks",
@@ -79997,6 +80463,15 @@
             "actions": 3,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/tavily.jpg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
             "author": "Talaljaber"
           },
           {
@@ -80140,6 +80615,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -80162,6 +80655,15 @@
             "actions": 1,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/afforai.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
             "author": "Talaljaber"
           },
           {
@@ -80198,6 +80700,15 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
@@ -80227,8 +80738,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 75,
-        "live": 75,
+        "merged": 79,
+        "live": 79,
         "review": 6,
         "assigned": 0,
         "totalPieces": 122,
@@ -80589,6 +81100,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -80631,6 +81150,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -80790,6 +81317,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -80876,6 +81411,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -83718,7 +84261,7 @@
           "talal": 0
         },
         "reviews": {
-          "kishan": 7,
+          "kishan": 6,
           "sanket": 8,
           "odai": 2,
           "talal": 0
@@ -83880,14 +84423,14 @@
           "odai": 5,
           "talal": 0
         },
-        "reviews": 17,
+        "reviews": 16,
         "reviewsByPerson": {
-          "kishan": 7,
+          "kishan": 6,
           "sanket": 8,
           "odai": 2,
           "talal": 0
         },
-        "reviewsApprox": true,
+        "reviewsApprox": false,
         "shipped": [
           {
             "number": 17852,
@@ -88751,8 +89294,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 138,
-        "live": 138,
+        "merged": 155,
+        "live": 155,
         "review": 64,
         "assigned": 0,
         "totalPieces": 778,
@@ -89286,14 +89829,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "jira-service-management",
             "name": "jira-service-management",
             "displayName": "Jira Service Management",
@@ -89652,6 +90187,15 @@
             "actions": 9,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/pinterest.png"
+          },
+          {
+            "folder": "sftp",
+            "name": "sftp",
+            "displayName": "FTP/SFTP",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/sftp.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "ticktick",
@@ -90060,12 +90604,30 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "queue",
+            "name": "queue",
+            "displayName": "Queue",
+            "actions": 5,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/queue.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "socialkit",
             "name": "socialkit",
             "displayName": "Socialkit",
             "actions": 5,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/socialkit.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
             "author": "Talaljaber"
           },
           {
@@ -90084,6 +90646,15 @@
             "actions": 4,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/dappier.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "data-summarizer",
+            "name": "data-summarizer",
+            "displayName": "Data Summarizer",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/data-summarizer.svg",
             "author": "Talaljaber"
           },
           {
@@ -90138,6 +90709,15 @@
             "logo": "https://cdn.activepieces.com/pieces/serp-api.png"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "chatwoot",
             "name": "chatwoot",
             "displayName": "Chatwoot",
@@ -90170,6 +90750,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "google-tasks",
@@ -90268,6 +90857,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "asana",
             "name": "asana",
             "displayName": "Asana",
@@ -90354,6 +90952,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "gravityforms",
+            "name": "gravityforms",
+            "displayName": "Gravity Forms",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gravityforms.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "hackernews",
+            "name": "hackernews",
+            "displayName": "Hacker News",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/hackernews.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "http",
             "name": "http",
             "displayName": "HTTP",
@@ -90408,6 +91024,33 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "supadata",
+            "name": "supadata",
+            "displayName": "Supadata",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/supadata.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -90424,12 +91067,30 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg"
           },
           {
+            "folder": "youform",
+            "name": "youform",
+            "displayName": "Youform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/youform.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "afforai",
             "name": "afforai",
             "displayName": "Afforai",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/afforai.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
             "author": "Talaljaber"
           },
           {
@@ -90475,12 +91136,48 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/smtp.svg"
+          },
+          {
+            "folder": "tags",
+            "name": "tags",
+            "displayName": "Tags",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/tags.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "whatsable",
+            "name": "whatsable",
+            "displayName": "Whatsable",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/whatsable.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "zerobounce",
+            "name": "zerobounce",
+            "displayName": "ZeroBounce",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/zerobounce.png",
+            "author": "Talaljaber"
           },
           {
             "folder": "sprinklr",
@@ -90504,8 +91201,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 75,
-        "live": 75,
+        "merged": 79,
+        "live": 79,
         "review": 6,
         "assigned": 0,
         "totalPieces": 122,
@@ -90865,6 +91562,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -90907,6 +91612,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -91066,6 +91779,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -91152,6 +91873,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -94042,9 +94771,9 @@
           "talal": 63
         },
         "reviews": {
-          "kishan": 10,
-          "sanket": 14,
-          "odai": 4,
+          "kishan": 8,
+          "sanket": 9,
+          "odai": 0,
           "talal": 0
         },
         "shipped": [
@@ -94204,14 +94933,14 @@
           "odai": 1,
           "talal": 63
         },
-        "reviews": 28,
+        "reviews": 17,
         "reviewsByPerson": {
-          "kishan": 10,
-          "sanket": 14,
-          "odai": 4,
+          "kishan": 8,
+          "sanket": 9,
+          "odai": 0,
           "talal": 0
         },
-        "reviewsApprox": true,
+        "reviewsApprox": false,
         "shipped": [
           {
             "number": 18061,
@@ -94427,7 +95156,213 @@
           "PIE-1143",
           "PIE-1150",
           "PIE-1171"
-        ]
+        ],
+        "plugin": {
+          "status": "ok",
+          "total": 109,
+          "fixed": 50,
+          "fixedThisWeek": 50,
+          "byPerson": {
+            "kishan": {
+              "fixed": 37,
+              "fixedThisWeek": 37
+            },
+            "sanket": {
+              "fixed": 8,
+              "fixedThisWeek": 8
+            },
+            "odai": {
+              "fixed": 0,
+              "fixedThisWeek": 0
+            },
+            "talal": {
+              "fixed": 5,
+              "fixedThisWeek": 5
+            }
+          },
+          "others": {
+            "fixed": 0,
+            "fixedThisWeek": 0
+          },
+          "unassigned": {
+            "fixed": 0,
+            "fixedThisWeek": 0
+          },
+          "projects": [
+            {
+              "id": "P-PIE-518",
+              "name": "Piece review sweep W1.1",
+              "total": 109,
+              "fixed": 50,
+              "fixedThisWeek": 50,
+              "url": "https://linear.app/activepieces/project/piece-review-sweep-w11-b65a3cb6b841"
+            }
+          ],
+          "fixedIds": [
+            "PIE-1288",
+            "PIE-1290",
+            "PIE-1294",
+            "PIE-1296",
+            "PIE-1298",
+            "PIE-1301",
+            "PIE-1308",
+            "PIE-1310",
+            "PIE-1312",
+            "PIE-1313",
+            "PIE-1316",
+            "PIE-1317",
+            "PIE-1319",
+            "PIE-1326",
+            "PIE-1327",
+            "PIE-1331",
+            "PIE-1334",
+            "PIE-1337",
+            "PIE-1338",
+            "PIE-1341",
+            "PIE-1343",
+            "PIE-1345",
+            "PIE-1346",
+            "PIE-1349",
+            "PIE-1350",
+            "PIE-1353",
+            "PIE-1354",
+            "PIE-1355",
+            "PIE-1358",
+            "PIE-1359",
+            "PIE-1363",
+            "PIE-1364",
+            "PIE-1365",
+            "PIE-1367",
+            "PIE-1368",
+            "PIE-1369",
+            "PIE-1370",
+            "PIE-1371",
+            "PIE-1373",
+            "PIE-1374",
+            "PIE-1375",
+            "PIE-1377",
+            "PIE-1379",
+            "PIE-1383",
+            "PIE-1407",
+            "PIE-1408",
+            "PIE-1409",
+            "PIE-1410",
+            "PIE-1411",
+            "PIE-1417"
+          ],
+          "openedThisWeek": 109,
+          "openedIds": [
+            "PIE-1285",
+            "PIE-1286",
+            "PIE-1287",
+            "PIE-1288",
+            "PIE-1289",
+            "PIE-1290",
+            "PIE-1291",
+            "PIE-1292",
+            "PIE-1293",
+            "PIE-1294",
+            "PIE-1295",
+            "PIE-1296",
+            "PIE-1297",
+            "PIE-1298",
+            "PIE-1299",
+            "PIE-1300",
+            "PIE-1301",
+            "PIE-1302",
+            "PIE-1303",
+            "PIE-1304",
+            "PIE-1305",
+            "PIE-1306",
+            "PIE-1307",
+            "PIE-1308",
+            "PIE-1309",
+            "PIE-1310",
+            "PIE-1311",
+            "PIE-1312",
+            "PIE-1313",
+            "PIE-1314",
+            "PIE-1315",
+            "PIE-1316",
+            "PIE-1317",
+            "PIE-1318",
+            "PIE-1319",
+            "PIE-1320",
+            "PIE-1321",
+            "PIE-1322",
+            "PIE-1323",
+            "PIE-1324",
+            "PIE-1325",
+            "PIE-1326",
+            "PIE-1327",
+            "PIE-1328",
+            "PIE-1329",
+            "PIE-1330",
+            "PIE-1331",
+            "PIE-1332",
+            "PIE-1333",
+            "PIE-1334",
+            "PIE-1335",
+            "PIE-1336",
+            "PIE-1337",
+            "PIE-1338",
+            "PIE-1340",
+            "PIE-1341",
+            "PIE-1342",
+            "PIE-1343",
+            "PIE-1344",
+            "PIE-1345",
+            "PIE-1346",
+            "PIE-1347",
+            "PIE-1349",
+            "PIE-1350",
+            "PIE-1351",
+            "PIE-1352",
+            "PIE-1353",
+            "PIE-1354",
+            "PIE-1355",
+            "PIE-1356",
+            "PIE-1357",
+            "PIE-1358",
+            "PIE-1359",
+            "PIE-1360",
+            "PIE-1361",
+            "PIE-1362",
+            "PIE-1363",
+            "PIE-1364",
+            "PIE-1365",
+            "PIE-1366",
+            "PIE-1367",
+            "PIE-1368",
+            "PIE-1369",
+            "PIE-1370",
+            "PIE-1371",
+            "PIE-1372",
+            "PIE-1373",
+            "PIE-1374",
+            "PIE-1375",
+            "PIE-1376",
+            "PIE-1377",
+            "PIE-1378",
+            "PIE-1379",
+            "PIE-1380",
+            "PIE-1381",
+            "PIE-1382",
+            "PIE-1383",
+            "PIE-1406",
+            "PIE-1407",
+            "PIE-1408",
+            "PIE-1409",
+            "PIE-1410",
+            "PIE-1411",
+            "PIE-1412",
+            "PIE-1413",
+            "PIE-1414",
+            "PIE-1415",
+            "PIE-1416",
+            "PIE-1417"
+          ]
+        }
       },
       "targets": {
         "aiActions": {
@@ -99422,8 +100357,8 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 214,
-        "live": 214,
+        "merged": 242,
+        "live": 242,
         "review": 38,
         "assigned": 0,
         "totalPieces": 778,
@@ -100128,14 +101063,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "jira-service-management",
             "name": "jira-service-management",
             "displayName": "Jira Service Management",
@@ -100400,6 +101327,15 @@
             "author": "OdaiAhmed99"
           },
           {
+            "folder": "reddit",
+            "name": "reddit",
+            "displayName": "Reddit",
+            "actions": 10,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/reddit.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "sendy",
             "name": "sendy",
             "displayName": "Sendy",
@@ -100538,6 +101474,15 @@
             "actions": 9,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/pinterest.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "sftp",
+            "name": "sftp",
+            "displayName": "FTP/SFTP",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/sftp.svg",
             "author": "Talaljaber"
           },
           {
@@ -100982,6 +101927,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "queue",
+            "name": "queue",
+            "displayName": "Queue",
+            "actions": 5,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/queue.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "socialkit",
             "name": "socialkit",
             "displayName": "Socialkit",
@@ -100997,6 +101951,15 @@
             "actions": 4,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/activepieces.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
             "author": "Talaljaber"
           },
           {
@@ -101018,6 +101981,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "data-summarizer",
+            "name": "data-summarizer",
+            "displayName": "Data Summarizer",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/data-summarizer.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "frame",
+            "name": "frame",
+            "displayName": "Frame",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/frameio.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "greenpt",
             "name": "greenpt",
             "displayName": "GreenPT",
@@ -101033,6 +102014,15 @@
             "actions": 4,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/groq.png"
+          },
+          {
+            "folder": "json",
+            "name": "json",
+            "displayName": "JSON",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/json-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "maileroo",
@@ -101114,6 +102104,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "zoho-desk",
             "name": "zoho-desk",
             "displayName": "Zoho Desk",
@@ -101155,6 +102154,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "forms",
@@ -101235,6 +102243,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "reoon-verifier",
+            "name": "reoon-verifier",
+            "displayName": "Reoon Email Verifier",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/reoon-verifier.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "returning-ai",
             "name": "returning-ai",
             "displayName": "Returning AI",
@@ -101268,6 +102285,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/xml.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
             "author": "Talaljaber"
           },
           {
@@ -101323,6 +102349,15 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/delay.svg"
           },
           {
+            "folder": "elevenlabs",
+            "name": "elevenlabs",
+            "displayName": "ElevenLabs",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/elevenlabs.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "facebook-leads",
             "name": "facebook-leads",
             "displayName": "Facebook Leads",
@@ -101367,12 +102402,39 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "gravityforms",
+            "name": "gravityforms",
+            "displayName": "Gravity Forms",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gravityforms.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "hackernews",
+            "name": "hackernews",
+            "displayName": "Hacker News",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/hackernews.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "http",
             "name": "http",
             "displayName": "HTTP",
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/http.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "jotform",
+            "name": "jotform",
+            "displayName": "Jotform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/jotform.svg",
             "author": "Talaljaber"
           },
           {
@@ -101400,6 +102462,15 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/mcp.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "opnform",
+            "name": "opnform",
+            "displayName": "Opnform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/opnform.png",
             "author": "Talaljaber"
           },
           {
@@ -101439,6 +102510,33 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "supadata",
+            "name": "supadata",
+            "displayName": "Supadata",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/supadata.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -101455,6 +102553,15 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg"
           },
           {
+            "folder": "youform",
+            "name": "youform",
+            "displayName": "Youform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/youform.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "afforai",
             "name": "afforai",
             "displayName": "Afforai",
@@ -101464,12 +102571,39 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "data-mapper",
+            "name": "data-mapper",
+            "displayName": "Data Mapper",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/data-mapper.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "deepseek",
             "name": "deepseek",
             "displayName": "DeepSeek",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/deepseek.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "generatebanners",
+            "name": "generatebanners",
+            "displayName": "GenerateBanners",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/generatebanners.png",
             "author": "Talaljaber"
           },
           {
@@ -101498,6 +102632,15 @@
             "logo": "https://cdn.activepieces.com/pieces/perplexity-ai.png"
           },
           {
+            "folder": "poper",
+            "name": "poper",
+            "displayName": "Poper",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/poper.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "pushover",
             "name": "pushover",
             "displayName": "Pushover",
@@ -101506,12 +102649,57 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "simplepdf",
+            "name": "simplepdf",
+            "displayName": "SimplePDF",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/simplepdf.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/smtp.svg"
+          },
+          {
+            "folder": "tags",
+            "name": "tags",
+            "displayName": "Tags",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/tags.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "whatsable",
+            "name": "whatsable",
+            "displayName": "Whatsable",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/whatsable.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "zerobounce",
+            "name": "zerobounce",
+            "displayName": "ZeroBounce",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/zerobounce.png",
+            "author": "Talaljaber"
           },
           {
             "folder": "better-stack",
@@ -101625,8 +102813,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 75,
-        "live": 75,
+        "merged": 79,
+        "live": 79,
         "review": 9,
         "assigned": 0,
         "totalPieces": 122,
@@ -101985,6 +103173,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -102027,6 +103223,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -102186,6 +103390,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -102272,6 +103484,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -105189,9 +106409,9 @@
           "talal": 94
         },
         "reviews": {
-          "kishan": 2,
-          "sanket": 4,
-          "odai": 8,
+          "kishan": 1,
+          "sanket": 2,
+          "odai": 9,
           "talal": 1
         },
         "shipped": [
@@ -105351,14 +106571,14 @@
           "odai": 20,
           "talal": 94
         },
-        "reviews": 15,
+        "reviews": 13,
         "reviewsByPerson": {
-          "kishan": 2,
-          "sanket": 4,
-          "odai": 8,
+          "kishan": 1,
+          "sanket": 2,
+          "odai": 9,
           "talal": 1
         },
-        "reviewsApprox": true,
+        "reviewsApprox": false,
         "shipped": [
           {
             "number": 17907,
@@ -105593,7 +106813,187 @@
           "PIE-1132",
           "PIE-1134",
           "PIE-1173"
-        ]
+        ],
+        "plugin": {
+          "status": "ok",
+          "total": 243,
+          "fixed": 50,
+          "fixedThisWeek": 0,
+          "byPerson": {
+            "kishan": {
+              "fixed": 37,
+              "fixedThisWeek": 0
+            },
+            "sanket": {
+              "fixed": 8,
+              "fixedThisWeek": 0
+            },
+            "odai": {
+              "fixed": 0,
+              "fixedThisWeek": 0
+            },
+            "talal": {
+              "fixed": 5,
+              "fixedThisWeek": 0
+            }
+          },
+          "others": {
+            "fixed": 0,
+            "fixedThisWeek": 0
+          },
+          "unassigned": {
+            "fixed": 0,
+            "fixedThisWeek": 0
+          },
+          "projects": [
+            {
+              "id": "P-PIE-518",
+              "name": "Piece review sweep W1.1",
+              "total": 243,
+              "fixed": 50,
+              "fixedThisWeek": 0,
+              "url": "https://linear.app/activepieces/project/piece-review-sweep-w11-b65a3cb6b841"
+            }
+          ],
+          "fixedIds": [],
+          "openedThisWeek": 134,
+          "openedIds": [
+            "PIE-1430",
+            "PIE-1431",
+            "PIE-1432",
+            "PIE-1433",
+            "PIE-1434",
+            "PIE-1435",
+            "PIE-1436",
+            "PIE-1437",
+            "PIE-1439",
+            "PIE-1440",
+            "PIE-1441",
+            "PIE-1442",
+            "PIE-1443",
+            "PIE-1444",
+            "PIE-1445",
+            "PIE-1447",
+            "PIE-1449",
+            "PIE-1450",
+            "PIE-1451",
+            "PIE-1452",
+            "PIE-1453",
+            "PIE-1455",
+            "PIE-1456",
+            "PIE-1457",
+            "PIE-1458",
+            "PIE-1459",
+            "PIE-1461",
+            "PIE-1462",
+            "PIE-1463",
+            "PIE-1465",
+            "PIE-1466",
+            "PIE-1468",
+            "PIE-1469",
+            "PIE-1470",
+            "PIE-1471",
+            "PIE-1472",
+            "PIE-1475",
+            "PIE-1476",
+            "PIE-1477",
+            "PIE-1478",
+            "PIE-1479",
+            "PIE-1480",
+            "PIE-1481",
+            "PIE-1482",
+            "PIE-1483",
+            "PIE-1484",
+            "PIE-1485",
+            "PIE-1486",
+            "PIE-1487",
+            "PIE-1488",
+            "PIE-1489",
+            "PIE-1491",
+            "PIE-1492",
+            "PIE-1493",
+            "PIE-1495",
+            "PIE-1497",
+            "PIE-1498",
+            "PIE-1499",
+            "PIE-1501",
+            "PIE-1502",
+            "PIE-1503",
+            "PIE-1504",
+            "PIE-1505",
+            "PIE-1506",
+            "PIE-1507",
+            "PIE-1508",
+            "PIE-1509",
+            "PIE-1510",
+            "PIE-1511",
+            "PIE-1512",
+            "PIE-1513",
+            "PIE-1514",
+            "PIE-1515",
+            "PIE-1516",
+            "PIE-1517",
+            "PIE-1518",
+            "PIE-1519",
+            "PIE-1521",
+            "PIE-1522",
+            "PIE-1523",
+            "PIE-1524",
+            "PIE-1525",
+            "PIE-1526",
+            "PIE-1528",
+            "PIE-1529",
+            "PIE-1530",
+            "PIE-1532",
+            "PIE-1533",
+            "PIE-1534",
+            "PIE-1535",
+            "PIE-1536",
+            "PIE-1538",
+            "PIE-1540",
+            "PIE-1541",
+            "PIE-1542",
+            "PIE-1544",
+            "PIE-1546",
+            "PIE-1547",
+            "PIE-1548",
+            "PIE-1550",
+            "PIE-1552",
+            "PIE-1553",
+            "PIE-1554",
+            "PIE-1555",
+            "PIE-1557",
+            "PIE-1558",
+            "PIE-1559",
+            "PIE-1560",
+            "PIE-1561",
+            "PIE-1562",
+            "PIE-1563",
+            "PIE-1564",
+            "PIE-1565",
+            "PIE-1567",
+            "PIE-1568",
+            "PIE-1569",
+            "PIE-1570",
+            "PIE-1571",
+            "PIE-1573",
+            "PIE-1574",
+            "PIE-1575",
+            "PIE-1577",
+            "PIE-1578",
+            "PIE-1579",
+            "PIE-1580",
+            "PIE-1582",
+            "PIE-1583",
+            "PIE-1584",
+            "PIE-1585",
+            "PIE-1586",
+            "PIE-1588",
+            "PIE-1589",
+            "PIE-1590",
+            "PIE-1591"
+          ]
+        }
       },
       "targets": {
         "aiActions": {
@@ -105622,10 +107022,10 @@
       "builtAt": "2026-12-19",
       "outputSchema": {
         "status": "ok",
-        "live": 300,
-        "mergedNotLive": 7,
+        "live": 307,
+        "mergedNotLive": 0,
         "review": 5,
-        "prOpen": 14,
+        "prOpen": 28,
         "todo": 468,
         "totalPieces": 780,
         "roster": [
@@ -105931,7 +107331,7 @@
             "name": "Shopify",
             "actions": 27,
             "triggers": 6,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P3",
             "logo": "https://cdn.activepieces.com/pieces/shopify.png"
           },
@@ -108262,7 +109662,7 @@
             "name": "Twitter",
             "actions": 2,
             "triggers": 0,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/twitter.png"
           },
@@ -108298,7 +109698,7 @@
             "name": "DuckDB",
             "actions": 1,
             "triggers": 0,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/duckdb.png"
           },
@@ -108325,7 +109725,7 @@
             "name": "Gravity Forms",
             "actions": 1,
             "triggers": 1,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/gravityforms.svg"
           },
@@ -108343,7 +109743,7 @@
             "name": "Jotform",
             "actions": 1,
             "triggers": 1,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/jotform.svg"
           },
@@ -108388,7 +109788,7 @@
             "name": "Tally",
             "actions": 1,
             "triggers": 1,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P1",
             "logo": "https://cdn.activepieces.com/pieces/tally.png"
           },
@@ -108406,7 +109806,7 @@
             "name": "Zoho Books",
             "actions": 1,
             "triggers": 0,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/zoho-books.png"
           },
@@ -108437,7 +109837,8 @@
             "tier": "P1",
             "logo": "https://cdn.activepieces.com/pieces/rss.png"
           }
-        ]
+        ],
+        "prOpenTeam": 25
       },
       "aiActions": {
         "status": "ok",
@@ -110428,12 +111829,12 @@
             "others": 0
           },
           "newActions": {
-            "total": 101,
+            "total": 96,
             "byPerson": {
               "kishan": 16,
               "sanket": 0,
               "odai": 80,
-              "talal": 5,
+              "talal": 0,
               "others": 0
             }
           },
@@ -110525,65 +111926,15 @@
                 "bird": 16
               },
               "author": "kishanprmr"
-            },
-            {
-              "pr": 18340,
-              "n": 0,
-              "pieces": {},
-              "nNew": 1,
-              "newActions": {
-                "matrix": 1
-              },
-              "author": "Talaljaber"
-            },
-            {
-              "pr": 18311,
-              "n": 0,
-              "pieces": {},
-              "nNew": 1,
-              "newActions": {
-                "deepgram": 1
-              },
-              "author": "Talaljaber"
-            },
-            {
-              "pr": 18402,
-              "n": 0,
-              "pieces": {},
-              "nNew": 1,
-              "newActions": {
-                "short-io": 1
-              },
-              "author": "Talaljaber"
-            },
-            {
-              "pr": 18342,
-              "n": 0,
-              "pieces": {},
-              "nNew": 1,
-              "newActions": {
-                "vtiger": 1
-              },
-              "author": "Talaljaber"
-            },
-            {
-              "pr": 18315,
-              "n": 0,
-              "pieces": {},
-              "nNew": 1,
-              "newActions": {
-                "intercom": 1
-              },
-              "author": "Talaljaber"
             }
           ]
         }
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 249,
-        "live": 249,
-        "review": 28,
+        "merged": 281,
+        "live": 281,
+        "review": 27,
         "assigned": 0,
         "totalPieces": 780,
         "roster": [
@@ -111385,14 +112736,6 @@
             "author": "Talaljaber"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "google-bigquery",
             "name": "google-bigquery",
             "displayName": "Google BigQuery",
@@ -111702,6 +113045,15 @@
             "author": "OdaiAhmed99"
           },
           {
+            "folder": "reddit",
+            "name": "reddit",
+            "displayName": "Reddit",
+            "actions": 10,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/reddit.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "sendy",
             "name": "sendy",
             "displayName": "Sendy",
@@ -111840,6 +113192,15 @@
             "actions": 9,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/pinterest.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "sftp",
+            "name": "sftp",
+            "displayName": "FTP/SFTP",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/sftp.svg",
             "author": "Talaljaber"
           },
           {
@@ -112338,6 +113699,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "queue",
+            "name": "queue",
+            "displayName": "Queue",
+            "actions": 5,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/queue.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "socialkit",
             "name": "socialkit",
             "displayName": "Socialkit",
@@ -112353,6 +113723,15 @@
             "actions": 4,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/activepieces.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
             "author": "Talaljaber"
           },
           {
@@ -112374,6 +113753,24 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "data-summarizer",
+            "name": "data-summarizer",
+            "displayName": "Data Summarizer",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/data-summarizer.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "frame",
+            "name": "frame",
+            "displayName": "Frame",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/frameio.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "greenpt",
             "name": "greenpt",
             "displayName": "GreenPT",
@@ -112389,6 +113786,15 @@
             "actions": 4,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/groq.png"
+          },
+          {
+            "folder": "json",
+            "name": "json",
+            "displayName": "JSON",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/json-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "maileroo",
@@ -112470,6 +113876,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "zoho-desk",
             "name": "zoho-desk",
             "displayName": "Zoho Desk",
@@ -112513,12 +113928,30 @@
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
           },
           {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "forms",
             "name": "forms",
             "displayName": "Human Input",
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/human-input.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "gitlab",
+            "name": "gitlab",
+            "displayName": "GitLab",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gitlab.png",
             "author": "Talaljaber"
           },
           {
@@ -112591,6 +114024,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "reoon-verifier",
+            "name": "reoon-verifier",
+            "displayName": "Reoon Email Verifier",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/reoon-verifier.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "returning-ai",
             "name": "returning-ai",
             "displayName": "Returning AI",
@@ -112624,6 +114066,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/xml.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
             "author": "Talaljaber"
           },
           {
@@ -112688,6 +114139,15 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/delay.svg"
           },
           {
+            "folder": "elevenlabs",
+            "name": "elevenlabs",
+            "displayName": "ElevenLabs",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/elevenlabs.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "facebook-leads",
             "name": "facebook-leads",
             "displayName": "Facebook Leads",
@@ -112714,6 +114174,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "gcloud-pubsub",
+            "name": "gcloud-pubsub",
+            "displayName": "GCloud Pub/Sub",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gcloud-pubsub.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "google-forms",
             "name": "google-forms",
             "displayName": "Google Forms",
@@ -112732,12 +114201,39 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "gravityforms",
+            "name": "gravityforms",
+            "displayName": "Gravity Forms",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gravityforms.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "hackernews",
+            "name": "hackernews",
+            "displayName": "Hacker News",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/hackernews.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "http",
             "name": "http",
             "displayName": "HTTP",
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/http.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "jotform",
+            "name": "jotform",
+            "displayName": "Jotform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/jotform.svg",
             "author": "Talaljaber"
           },
           {
@@ -112768,12 +114264,30 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "mattermost",
+            "name": "mattermost",
+            "displayName": "Mattermost",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/mattermost.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "mcp",
             "name": "mcp",
             "displayName": "MCP",
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/mcp.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "opnform",
+            "name": "opnform",
+            "displayName": "Opnform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/opnform.png",
             "author": "Talaljaber"
           },
           {
@@ -112813,6 +114327,33 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "supadata",
+            "name": "supadata",
+            "displayName": "Supadata",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/supadata.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -112829,6 +114370,15 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg"
           },
           {
+            "folder": "youform",
+            "name": "youform",
+            "displayName": "Youform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/youform.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "afforai",
             "name": "afforai",
             "displayName": "Afforai",
@@ -112838,12 +114388,39 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "data-mapper",
+            "name": "data-mapper",
+            "displayName": "Data Mapper",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/data-mapper.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "deepseek",
             "name": "deepseek",
             "displayName": "DeepSeek",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/deepseek.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "generatebanners",
+            "name": "generatebanners",
+            "displayName": "GenerateBanners",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/generatebanners.png",
             "author": "Talaljaber"
           },
           {
@@ -112872,6 +114449,15 @@
             "logo": "https://cdn.activepieces.com/pieces/perplexity-ai.png"
           },
           {
+            "folder": "poper",
+            "name": "poper",
+            "displayName": "Poper",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/poper.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "pushover",
             "name": "pushover",
             "displayName": "Pushover",
@@ -112880,12 +114466,66 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "simplepdf",
+            "name": "simplepdf",
+            "displayName": "SimplePDF",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/simplepdf.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/smtp.svg"
+          },
+          {
+            "folder": "tags",
+            "name": "tags",
+            "displayName": "Tags",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/tags.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "whatsable",
+            "name": "whatsable",
+            "displayName": "Whatsable",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/whatsable.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "zerobounce",
+            "name": "zerobounce",
+            "displayName": "ZeroBounce",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/zerobounce.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "zoho-books",
+            "name": "zoho-books",
+            "displayName": "Zoho Books",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/zoho-books.png",
+            "author": "Talaljaber"
           },
           {
             "folder": "better-stack",
@@ -112969,15 +114609,6 @@
             "author": "joeworkman"
           },
           {
-            "folder": "sap-successfactors-saml2-oauth",
-            "name": "sap-successfactors-saml2-oauth",
-            "displayName": "sap-successfactors-saml2-oauth",
-            "actions": 0,
-            "stage": "review",
-            "logo": null,
-            "author": "OdaiAhmed99"
-          },
-          {
             "folder": "serveravatar",
             "name": "serveravatar",
             "displayName": "serveravatar",
@@ -113008,8 +114639,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 76,
-        "live": 76,
+        "merged": 80,
+        "live": 80,
         "review": 11,
         "assigned": 0,
         "totalPieces": 123,
@@ -113377,6 +115008,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -113419,6 +115058,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -113578,6 +115225,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -113664,6 +115319,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -116599,9 +118262,9 @@
           "talal": 40
         },
         "reviews": {
-          "kishan": 12,
-          "sanket": 4,
-          "odai": 47,
+          "kishan": 9,
+          "sanket": 0,
+          "odai": 46,
           "talal": 0
         },
         "shipped": [
@@ -116689,14 +118352,14 @@
           "odai": 14,
           "talal": 40
         },
-        "reviews": 63,
+        "reviews": 55,
         "reviewsByPerson": {
-          "kishan": 12,
-          "sanket": 4,
-          "odai": 47,
+          "kishan": 9,
+          "sanket": 0,
+          "odai": 46,
           "talal": 0
         },
-        "reviewsApprox": true,
+        "reviewsApprox": false,
         "shipped": [
           {
             "number": 18107,
@@ -116836,6 +118499,272 @@
             "title": "feat(google-bigquery): ui improvement",
             "url": "https://github.com/activepieces/activepieces/pull/18344",
             "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18262,
+            "title": "feat(flowise): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18262",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18275,
+            "title": "feat(clockify): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18275",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18136,
+            "title": "feat(totalcms): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18136",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18268,
+            "title": "feat(square): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18268",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18086,
+            "title": "feat(maileroo): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18086",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18369,
+            "title": "feat(discourse): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18369",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18132,
+            "title": "feat(mattermost): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18132",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18113,
+            "title": "feat(taskade): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18113",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18215,
+            "title": "fix(activepieces): restore Custom API Call URL description",
+            "url": "https://github.com/activepieces/activepieces/pull/18215",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 17933,
+            "title": "fix(microsoft-teams): tidy send-action labels and format choice",
+            "url": "https://github.com/activepieces/activepieces/pull/17933",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18267,
+            "title": "feat(pinecone): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18267",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18269,
+            "title": "feat(klaviyo): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18269",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18273,
+            "title": "feat(telnyx): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18273",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18274,
+            "title": "feat(scrapeless): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18274",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18276,
+            "title": "feat(zoho-books): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18276",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18309,
+            "title": "feat(brilliant-directories): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18309",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18310,
+            "title": "feat(nuelink): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18310",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18312,
+            "title": "feat(instantly-ai): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18312",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18341,
+            "title": "feat(gitlab): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18341",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18343,
+            "title": "feat(snowflake): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18343",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18399,
+            "title": "feat(agentx): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18399",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18400,
+            "title": "feat(gcloud-pubsub): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18400",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18403,
+            "title": "feat(wedof): ui improvement",
+            "url": "https://github.com/activepieces/activepieces/pull/18403",
+            "author": "talal",
+            "kind": "mixed"
+          },
+          {
+            "number": 18407,
+            "title": "fix(tables): backlog sweep fixes",
+            "url": "https://github.com/activepieces/activepieces/pull/18407",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18408,
+            "title": "fix(google-calendar): backlog sweep fixes",
+            "url": "https://github.com/activepieces/activepieces/pull/18408",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18366,
+            "title": "fix(messagebird): show the piece as MessageBird",
+            "url": "https://github.com/activepieces/activepieces/pull/18366",
+            "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 18363,
+            "title": "feat(bird): add Bird piece",
+            "url": "https://github.com/activepieces/activepieces/pull/18363",
+            "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 18362,
+            "title": "feat(fleet): add Fleet device management piece",
+            "url": "https://github.com/activepieces/activepieces/pull/18362",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18338,
+            "title": "fix(youtube): keep a video's audio language on update and list up to 50 playlist videos",
+            "url": "https://github.com/activepieces/activepieces/pull/18338",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17927,
+            "title": "feat(denser-ai): add conversation triggers, AI actions and output schemas",
+            "url": "https://github.com/activepieces/activepieces/pull/17927",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18335,
+            "title": "fix(airtable): create base workspace list and agent tool fixes",
+            "url": "https://github.com/activepieces/activepieces/pull/18335",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 17703,
+            "title": "feat(clockodo): restore the piece on Clockodo's current API and let AI agents track time and manage projects",
+            "url": "https://github.com/activepieces/activepieces/pull/17703",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18333,
+            "title": "fix(airtable): keep untouched checkboxes, support User fields and attachment lists",
+            "url": "https://github.com/activepieces/activepieces/pull/18333",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 17749,
+            "title": "feat(amazon-sns): agents and flows can manage topics and subscriptions, send SMS and publish to FIFO topics",
+            "url": "https://github.com/activepieces/activepieces/pull/17749",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17917,
+            "title": "feat(dittofeed): fix write-key auth, add admin and AI actions with output schemas",
+            "url": "https://github.com/activepieces/activepieces/pull/17917",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18003,
+            "title": "fix(salesforce): page polling triggers and fix case attachment, queue and field history triggers",
+            "url": "https://github.com/activepieces/activepieces/pull/18003",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17963,
+            "title": "feat(extracta-ai): let AI agents create and manage extractions, with signed webhooks",
+            "url": "https://github.com/activepieces/activepieces/pull/17963",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17966,
+            "title": "feat(fathom-analytics): agent stats, site and milestone actions, new site and event triggers",
+            "url": "https://github.com/activepieces/activepieces/pull/17966",
+            "author": "odai",
             "kind": "mixed"
           }
         ]
@@ -116994,7 +118923,156 @@
           "PIE-1615",
           "PIE-1616",
           "PIE-1617"
-        ]
+        ],
+        "plugin": {
+          "status": "ok",
+          "total": 283,
+          "fixed": 111,
+          "fixedThisWeek": 61,
+          "byPerson": {
+            "kishan": {
+              "fixed": 46,
+              "fixedThisWeek": 9
+            },
+            "sanket": {
+              "fixed": 8,
+              "fixedThisWeek": 0
+            },
+            "odai": {
+              "fixed": 52,
+              "fixedThisWeek": 52
+            },
+            "talal": {
+              "fixed": 5,
+              "fixedThisWeek": 0
+            }
+          },
+          "others": {
+            "fixed": 0,
+            "fixedThisWeek": 0
+          },
+          "unassigned": {
+            "fixed": 0,
+            "fixedThisWeek": 0
+          },
+          "projects": [
+            {
+              "id": "P-PIE-518",
+              "name": "Piece review sweep W1.1",
+              "total": 283,
+              "fixed": 111,
+              "fixedThisWeek": 61,
+              "url": "https://linear.app/activepieces/project/piece-review-sweep-w11-b65a3cb6b841"
+            }
+          ],
+          "fixedIds": [
+            "PIE-1289",
+            "PIE-1293",
+            "PIE-1302",
+            "PIE-1309",
+            "PIE-1314",
+            "PIE-1318",
+            "PIE-1321",
+            "PIE-1324",
+            "PIE-1328",
+            "PIE-1332",
+            "PIE-1412",
+            "PIE-1416",
+            "PIE-1430",
+            "PIE-1433",
+            "PIE-1436",
+            "PIE-1439",
+            "PIE-1440",
+            "PIE-1441",
+            "PIE-1445",
+            "PIE-1450",
+            "PIE-1452",
+            "PIE-1457",
+            "PIE-1459",
+            "PIE-1461",
+            "PIE-1466",
+            "PIE-1468",
+            "PIE-1470",
+            "PIE-1475",
+            "PIE-1476",
+            "PIE-1482",
+            "PIE-1503",
+            "PIE-1509",
+            "PIE-1515",
+            "PIE-1521",
+            "PIE-1554",
+            "PIE-1555",
+            "PIE-1558",
+            "PIE-1559",
+            "PIE-1563",
+            "PIE-1564",
+            "PIE-1567",
+            "PIE-1568",
+            "PIE-1571",
+            "PIE-1574",
+            "PIE-1575",
+            "PIE-1578",
+            "PIE-1580",
+            "PIE-1583",
+            "PIE-1584",
+            "PIE-1588",
+            "PIE-1607",
+            "PIE-1608",
+            "PIE-1609",
+            "PIE-1610",
+            "PIE-1611",
+            "PIE-1612",
+            "PIE-1613",
+            "PIE-1614",
+            "PIE-1615",
+            "PIE-1616",
+            "PIE-1617"
+          ],
+          "openedThisWeek": 41,
+          "openedIds": [
+            "PIE-1607",
+            "PIE-1608",
+            "PIE-1609",
+            "PIE-1610",
+            "PIE-1611",
+            "PIE-1612",
+            "PIE-1613",
+            "PIE-1614",
+            "PIE-1615",
+            "PIE-1616",
+            "PIE-1617",
+            "PIE-1618",
+            "PIE-1619",
+            "PIE-1620",
+            "PIE-1621",
+            "PIE-1622",
+            "PIE-1623",
+            "PIE-1624",
+            "PIE-1625",
+            "PIE-1626",
+            "PIE-1627",
+            "PIE-1628",
+            "PIE-1629",
+            "PIE-1630",
+            "PIE-1631",
+            "PIE-1632",
+            "PIE-1633",
+            "PIE-1634",
+            "PIE-1647",
+            "PIE-1648",
+            "PIE-1649",
+            "PIE-1650",
+            "PIE-1651",
+            "PIE-1652",
+            "PIE-1655",
+            "PIE-1656",
+            "PIE-1657",
+            "PIE-1658",
+            "PIE-1659",
+            "PIE-1660",
+            "PIE-1661"
+          ]
+        }
       },
       "targets": {
         "aiActions": {
@@ -117004,17 +119082,12 @@
         "uiImprovements": {
           "talal": 15
         },
-        "testing": {
-          "sanket": 70
-        },
         "tickets": {
           "kishan": 5,
           "odai": 5
         }
       },
-      "decisions": [
-        "7 pieces merged but not live — needs a cloud release"
-      ]
+      "decisions": []
     },
     {
       "week": "2026-W52",
@@ -117023,10 +119096,10 @@
       "builtAt": "2026-12-26",
       "outputSchema": {
         "status": "ok",
-        "live": 308,
-        "mergedNotLive": 7,
+        "live": 315,
+        "mergedNotLive": 0,
         "review": 5,
-        "prOpen": 10,
+        "prOpen": 19,
         "todo": 460,
         "totalPieces": 780,
         "roster": [
@@ -117341,7 +119414,7 @@
             "name": "Shopify",
             "actions": 27,
             "triggers": 6,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P2",
             "logo": "https://cdn.activepieces.com/pieces/shopify.png"
           },
@@ -119735,7 +121808,7 @@
             "name": "Twitter",
             "actions": 2,
             "triggers": 0,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/twitter.png"
           },
@@ -119771,7 +121844,7 @@
             "name": "DuckDB",
             "actions": 1,
             "triggers": 0,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/duckdb.png"
           },
@@ -119798,7 +121871,7 @@
             "name": "Gravity Forms",
             "actions": 1,
             "triggers": 1,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/gravityforms.svg"
           },
@@ -119816,7 +121889,7 @@
             "name": "Jotform",
             "actions": 1,
             "triggers": 1,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/jotform.svg"
           },
@@ -119861,7 +121934,7 @@
             "name": "Tally",
             "actions": 1,
             "triggers": 1,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P1",
             "logo": "https://cdn.activepieces.com/pieces/tally.png"
           },
@@ -119879,7 +121952,7 @@
             "name": "Zoho Books",
             "actions": 1,
             "triggers": 0,
-            "stage": "merged-not-live",
+            "stage": "live",
             "tier": "P4",
             "logo": "https://cdn.activepieces.com/pieces/zoho-books.png"
           },
@@ -119910,7 +121983,8 @@
             "tier": "P2",
             "logo": "https://cdn.activepieces.com/pieces/rss.png"
           }
-        ]
+        ],
+        "prOpenTeam": 17
       },
       "aiActions": {
         "status": "ok",
@@ -122009,9 +124083,9 @@
       },
       "uiImprovements": {
         "status": "ok",
-        "merged": 250,
-        "live": 250,
-        "review": 59,
+        "merged": 282,
+        "live": 282,
+        "review": 58,
         "assigned": 0,
         "totalPieces": 780,
         "roster": [
@@ -122928,14 +125002,6 @@
             "logo": "https://cdn.activepieces.com/pieces/connectuc.png"
           },
           {
-            "folder": "coupa",
-            "name": "coupa",
-            "displayName": "Coupa",
-            "actions": 14,
-            "stage": "live",
-            "logo": "https://cdn.activepieces.com/pieces/coupa.png"
-          },
-          {
             "folder": "google-bigquery",
             "name": "google-bigquery",
             "displayName": "Google BigQuery",
@@ -123283,6 +125349,15 @@
             "author": "OdaiAhmed99"
           },
           {
+            "folder": "reddit",
+            "name": "reddit",
+            "displayName": "Reddit",
+            "actions": 10,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/reddit.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "sendy",
             "name": "sendy",
             "displayName": "Sendy",
@@ -123461,6 +125536,15 @@
             "actions": 9,
             "stage": "review",
             "logo": "https://cdn.activepieces.com/pieces/sendpulse.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "sftp",
+            "name": "sftp",
+            "displayName": "FTP/SFTP",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/sftp.svg",
             "author": "Talaljaber"
           },
           {
@@ -124010,6 +126094,15 @@
             "logo": "https://cdn.activepieces.com/pieces/nocodb.png"
           },
           {
+            "folder": "queue",
+            "name": "queue",
+            "displayName": "Queue",
+            "actions": 5,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/queue.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "seven",
             "name": "seven",
             "displayName": "seven",
@@ -124036,6 +126129,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "cal-com",
+            "name": "cal-com",
+            "displayName": "Cal.com",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/cal.com.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "customer-io",
             "name": "customer-io",
             "displayName": "Customer.io",
@@ -124052,6 +126154,24 @@
             "logo": "https://cdn.activepieces.com/pieces/dappier.png"
           },
           {
+            "folder": "data-summarizer",
+            "name": "data-summarizer",
+            "displayName": "Data Summarizer",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/data-summarizer.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "frame",
+            "name": "frame",
+            "displayName": "Frame",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/frameio.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "greenpt",
             "name": "greenpt",
             "displayName": "GreenPT",
@@ -124066,6 +126186,15 @@
             "actions": 4,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/groq.png"
+          },
+          {
+            "folder": "json",
+            "name": "json",
+            "displayName": "JSON",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/json-helper.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "maileroo",
@@ -124147,6 +126276,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "tidycal",
+            "name": "tidycal",
+            "displayName": "TidyCal",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tidycal.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "vadoo-ai",
             "name": "vadoo-ai",
             "displayName": "Vadoo AI",
@@ -124198,12 +126336,30 @@
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
           },
           {
+            "folder": "flow-helper",
+            "name": "flow-helper",
+            "displayName": "Flow Helper",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/flow-helper.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "forms",
             "name": "forms",
             "displayName": "Human Input",
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/human-input.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "gitlab",
+            "name": "gitlab",
+            "displayName": "GitLab",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gitlab.png",
             "author": "Talaljaber"
           },
           {
@@ -124265,6 +126421,15 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "reoon-verifier",
+            "name": "reoon-verifier",
+            "displayName": "Reoon Email Verifier",
+            "actions": 3,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/reoon-verifier.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "returning-ai",
             "name": "returning-ai",
             "displayName": "Returning AI",
@@ -124297,6 +126462,15 @@
             "actions": 3,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/xml.png"
+          },
+          {
+            "folder": "approval",
+            "name": "approval",
+            "displayName": "Approval (Legacy)",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/approvals.svg",
+            "author": "Talaljaber"
           },
           {
             "folder": "asana",
@@ -124357,6 +126531,15 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/delay.svg"
           },
           {
+            "folder": "elevenlabs",
+            "name": "elevenlabs",
+            "displayName": "ElevenLabs",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/elevenlabs.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "facebook-leads",
             "name": "facebook-leads",
             "displayName": "Facebook Leads",
@@ -124382,6 +126565,15 @@
             "logo": "https://cdn.activepieces.com/pieces/gamma.png"
           },
           {
+            "folder": "gcloud-pubsub",
+            "name": "gcloud-pubsub",
+            "displayName": "GCloud Pub/Sub",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gcloud-pubsub.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "google-forms",
             "name": "google-forms",
             "displayName": "Google Forms",
@@ -124400,12 +126592,39 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "gravityforms",
+            "name": "gravityforms",
+            "displayName": "Gravity Forms",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/gravityforms.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "hackernews",
+            "name": "hackernews",
+            "displayName": "Hacker News",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/hackernews.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "http",
             "name": "http",
             "displayName": "HTTP",
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/http.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "jotform",
+            "name": "jotform",
+            "displayName": "Jotform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/jotform.svg",
             "author": "Talaljaber"
           },
           {
@@ -124427,12 +126646,30 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "mattermost",
+            "name": "mattermost",
+            "displayName": "Mattermost",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/mattermost.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "mcp",
             "name": "mcp",
             "displayName": "MCP",
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/mcp.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "opnform",
+            "name": "opnform",
+            "displayName": "Opnform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/opnform.png",
             "author": "Talaljaber"
           },
           {
@@ -124471,6 +126708,33 @@
             "author": "Talaljaber"
           },
           {
+            "folder": "rss",
+            "name": "rss",
+            "displayName": "RSS Feed",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/rss.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "supadata",
+            "name": "supadata",
+            "displayName": "Supadata",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/supadata.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "tally",
+            "name": "tally",
+            "displayName": "Tally",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/tally.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "twitter",
             "name": "twitter",
             "displayName": "Twitter",
@@ -124487,6 +126751,15 @@
             "logo": "https://cdn.activepieces.com/pieces/new-core/word-documents.svg"
           },
           {
+            "folder": "youform",
+            "name": "youform",
+            "displayName": "Youform",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/youform.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "afforai",
             "name": "afforai",
             "displayName": "Afforai",
@@ -124495,12 +126768,39 @@
             "logo": "https://cdn.activepieces.com/pieces/afforai.png"
           },
           {
+            "folder": "connections",
+            "name": "connections",
+            "displayName": "Connections",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/connections.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "data-mapper",
+            "name": "data-mapper",
+            "displayName": "Data Mapper",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/data-mapper.svg",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "deepseek",
             "name": "deepseek",
             "displayName": "DeepSeek",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/deepseek.png"
+          },
+          {
+            "folder": "generatebanners",
+            "name": "generatebanners",
+            "displayName": "GenerateBanners",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/generatebanners.png",
+            "author": "Talaljaber"
           },
           {
             "folder": "graphql",
@@ -124527,6 +126827,15 @@
             "logo": "https://cdn.activepieces.com/pieces/perplexity-ai.png"
           },
           {
+            "folder": "poper",
+            "name": "poper",
+            "displayName": "Poper",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/poper.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "pushover",
             "name": "pushover",
             "displayName": "Pushover",
@@ -124535,12 +126844,66 @@
             "logo": "https://cdn.activepieces.com/pieces/pushover.png"
           },
           {
+            "folder": "qrcode",
+            "name": "qrcode",
+            "displayName": "QR Code",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/qrcode.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "simplepdf",
+            "name": "simplepdf",
+            "displayName": "SimplePDF",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/simplepdf.png",
+            "author": "Talaljaber"
+          },
+          {
             "folder": "smtp",
             "name": "smtp",
             "displayName": "SMTP",
             "actions": 1,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/new-core/smtp.svg"
+          },
+          {
+            "folder": "tags",
+            "name": "tags",
+            "displayName": "Tags",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/new-core/tags.svg",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "whatsable",
+            "name": "whatsable",
+            "displayName": "Whatsable",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/whatsable.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "zerobounce",
+            "name": "zerobounce",
+            "displayName": "ZeroBounce",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/zerobounce.png",
+            "author": "Talaljaber"
+          },
+          {
+            "folder": "zoho-books",
+            "name": "zoho-books",
+            "displayName": "Zoho Books",
+            "actions": 1,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/zoho-books.png",
+            "author": "Talaljaber"
           },
           {
             "folder": "better-stack",
@@ -124633,15 +126996,6 @@
             "author": "joeworkman"
           },
           {
-            "folder": "sap-successfactors-saml2-oauth",
-            "name": "sap-successfactors-saml2-oauth",
-            "displayName": "sap-successfactors-saml2-oauth",
-            "actions": 0,
-            "stage": "review",
-            "logo": null,
-            "author": "OdaiAhmed99"
-          },
-          {
             "folder": "serveravatar",
             "name": "serveravatar",
             "displayName": "serveravatar",
@@ -124672,8 +127026,8 @@
       },
       "connectionIdentifier": {
         "status": "ok",
-        "merged": 76,
-        "live": 76,
+        "merged": 80,
+        "live": 80,
         "review": 11,
         "assigned": 0,
         "totalPieces": 123,
@@ -125041,6 +127395,14 @@
             "author": "ibrahim-abuznaid"
           },
           {
+            "folder": "google-workspace",
+            "name": "google-workspace",
+            "displayName": "Google Workspace",
+            "actions": 12,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-workspace.png"
+          },
+          {
             "folder": "digital-ocean",
             "name": "digital-ocean",
             "displayName": "DigitalOcean",
@@ -125083,6 +127445,14 @@
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/zoom.png",
             "author": "ibrahim-abuznaid"
+          },
+          {
+            "folder": "google-ads",
+            "name": "google-ads",
+            "displayName": "Google Ads",
+            "actions": 9,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-ads.png"
           },
           {
             "folder": "google-search-console",
@@ -125242,6 +127612,14 @@
             "logo": "https://cdn.activepieces.com/pieces/apache-kafka.png"
           },
           {
+            "folder": "google-translate",
+            "name": "google-translate",
+            "displayName": "Google Translate",
+            "actions": 4,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-translate.png"
+          },
+          {
             "folder": "microsoft-outlook-calendar",
             "name": "microsoft-outlook-calendar",
             "displayName": "Microsoft Outlook Calendar",
@@ -125319,6 +127697,14 @@
             "actions": 2,
             "stage": "live",
             "logo": "https://cdn.activepieces.com/pieces/facebook.png"
+          },
+          {
+            "folder": "google-document-ai",
+            "name": "google-document-ai",
+            "displayName": "Google Document AI",
+            "actions": 2,
+            "stage": "live",
+            "logo": "https://cdn.activepieces.com/pieces/google-document-ai.png"
           },
           {
             "folder": "google-forms",
@@ -128263,9 +130649,9 @@
           "talal": 0
         },
         "reviews": {
-          "kishan": 11,
-          "sanket": 1,
-          "odai": 19,
+          "kishan": 10,
+          "sanket": 0,
+          "odai": 17,
           "talal": 0
         },
         "shipped": [
@@ -128425,14 +130811,14 @@
           "odai": 18,
           "talal": 0
         },
-        "reviews": 31,
+        "reviews": 27,
         "reviewsByPerson": {
-          "kishan": 11,
-          "sanket": 1,
-          "odai": 19,
+          "kishan": 10,
+          "sanket": 0,
+          "odai": 17,
           "talal": 0
         },
-        "reviewsApprox": true,
+        "reviewsApprox": false,
         "shipped": [
           {
             "number": 17687,
@@ -128572,6 +130958,111 @@
             "title": "fix(slack): Delete Message works on thread replies, group DMs and the bot's own messages",
             "url": "https://github.com/activepieces/activepieces/pull/18567",
             "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 18553,
+            "title": "fix(microsoft-outlook): stop mail trigger timeouts, missed and repeated emails, and keep batch results on a failed chunk",
+            "url": "https://github.com/activepieces/activepieces/pull/18553",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18552,
+            "title": "fix(slack): agents list and mark read as the connected person, and see who a DM is with",
+            "url": "https://github.com/activepieces/activepieces/pull/18552",
+            "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 18544,
+            "title": "fix(omnihr): keep the password out of connection errors and logs",
+            "url": "https://github.com/activepieces/activepieces/pull/18544",
+            "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 17609,
+            "title": "feat(placid): let AI agents render images, PDFs and videos and see failed renders right away",
+            "url": "https://github.com/activepieces/activepieces/pull/17609",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17602,
+            "title": "feat(matomo): pull reports, manage annotations, track events and trigger on new visits",
+            "url": "https://github.com/activepieces/activepieces/pull/17602",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17577,
+            "title": "feat(insightly): let AI agents manage contacts, leads, opportunities and tasks",
+            "url": "https://github.com/activepieces/activepieces/pull/17577",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18537,
+            "title": "fix(sftp): connect to implicit FTPS servers and ignore a blank private key",
+            "url": "https://github.com/activepieces/activepieces/pull/18537",
+            "author": "kishan",
+            "kind": "mixed"
+          },
+          {
+            "number": 18528,
+            "title": "fix(rss): use the fetched feed url, accept feed objects, fire every item without a guid",
+            "url": "https://github.com/activepieces/activepieces/pull/18528",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18525,
+            "title": "fix(wordpress): refuse redirects and http urls, drop anonymous site checks, list all posts",
+            "url": "https://github.com/activepieces/activepieces/pull/18525",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 18534,
+            "title": "fix(sftp): stop New File trigger from firing for folders",
+            "url": "https://github.com/activepieces/activepieces/pull/18534",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 18476,
+            "title": "fix(sftp): write FTP files to the right folder and report real FTP errors",
+            "url": "https://github.com/activepieces/activepieces/pull/18476",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 18475,
+            "title": "fix(sftp): pin SFTP connections to the server host key",
+            "url": "https://github.com/activepieces/activepieces/pull/18475",
+            "author": "kishan",
+            "kind": "pieces"
+          },
+          {
+            "number": 17575,
+            "title": "feat(vapi): let AI agents place calls, read results and manage assistants",
+            "url": "https://github.com/activepieces/activepieces/pull/17575",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17565,
+            "title": "feat(village): let AI agents find people, manage lists and run sequences",
+            "url": "https://github.com/activepieces/activepieces/pull/17565",
+            "author": "odai",
+            "kind": "mixed"
+          },
+          {
+            "number": 17495,
+            "title": "feat(azure-ad): manage Entra users, groups and licenses from flows and AI agents",
+            "url": "https://github.com/activepieces/activepieces/pull/17495",
+            "author": "odai",
             "kind": "mixed"
           }
         ]
@@ -128752,7 +131243,598 @@
           "PIE-1736",
           "PIE-1754",
           "PIE-1757"
-        ]
+        ],
+        "plugin": {
+          "status": "ok",
+          "total": 715,
+          "fixed": 198,
+          "fixedThisWeek": 87,
+          "inReview": 7,
+          "inProgress": 5,
+          "open": 505,
+          "canceled": 1,
+          "byPerson": {
+            "kishan": {
+              "assigned": 374,
+              "fixed": 97,
+              "fixedThisWeek": 51,
+              "inReview": 7,
+              "inProgress": 1
+            },
+            "sanket": {
+              "assigned": 8,
+              "fixed": 8,
+              "fixedThisWeek": 0,
+              "inReview": 0,
+              "inProgress": 0
+            },
+            "odai": {
+              "assigned": 328,
+              "fixed": 88,
+              "fixedThisWeek": 36,
+              "inReview": 0,
+              "inProgress": 4
+            },
+            "talal": {
+              "assigned": 5,
+              "fixed": 5,
+              "fixedThisWeek": 0,
+              "inReview": 0,
+              "inProgress": 0
+            }
+          },
+          "others": {
+            "assigned": 0,
+            "fixed": 0,
+            "fixedThisWeek": 0,
+            "inReview": 0,
+            "inProgress": 0
+          },
+          "unassigned": {
+            "assigned": 0,
+            "fixed": 0,
+            "fixedThisWeek": 0,
+            "inReview": 0,
+            "inProgress": 0
+          },
+          "projects": [
+            {
+              "id": "P-PIE-518",
+              "name": "Piece review sweep W1.1",
+              "total": 715,
+              "fixed": 198,
+              "fixedThisWeek": 87,
+              "url": "https://linear.app/activepieces/project/piece-review-sweep-w11-b65a3cb6b841",
+              "inReview": 7,
+              "inProgress": 5,
+              "open": 505
+            }
+          ],
+          "fixedIds": [
+            "PIE-1286",
+            "PIE-1292",
+            "PIE-1295",
+            "PIE-1297",
+            "PIE-1299",
+            "PIE-1303",
+            "PIE-1307",
+            "PIE-1311",
+            "PIE-1315",
+            "PIE-1336",
+            "PIE-1347",
+            "PIE-1352",
+            "PIE-1356",
+            "PIE-1380",
+            "PIE-1406",
+            "PIE-1413",
+            "PIE-1415",
+            "PIE-1434",
+            "PIE-1435",
+            "PIE-1437",
+            "PIE-1444",
+            "PIE-1449",
+            "PIE-1456",
+            "PIE-1462",
+            "PIE-1463",
+            "PIE-1469",
+            "PIE-1471",
+            "PIE-1480",
+            "PIE-1481",
+            "PIE-1484",
+            "PIE-1485",
+            "PIE-1486",
+            "PIE-1489",
+            "PIE-1492",
+            "PIE-1495",
+            "PIE-1498",
+            "PIE-1499",
+            "PIE-1501",
+            "PIE-1502",
+            "PIE-1507",
+            "PIE-1508",
+            "PIE-1512",
+            "PIE-1514",
+            "PIE-1516",
+            "PIE-1518",
+            "PIE-1524",
+            "PIE-1525",
+            "PIE-1530",
+            "PIE-1532",
+            "PIE-1533",
+            "PIE-1536",
+            "PIE-1538",
+            "PIE-1540",
+            "PIE-1542",
+            "PIE-1544",
+            "PIE-1546",
+            "PIE-1547",
+            "PIE-1550",
+            "PIE-1552",
+            "PIE-1553",
+            "PIE-1557",
+            "PIE-1560",
+            "PIE-1561",
+            "PIE-1565",
+            "PIE-1569",
+            "PIE-1570",
+            "PIE-1573",
+            "PIE-1577",
+            "PIE-1579",
+            "PIE-1585",
+            "PIE-1622",
+            "PIE-1623",
+            "PIE-1624",
+            "PIE-1625",
+            "PIE-1626",
+            "PIE-1627",
+            "PIE-1628",
+            "PIE-1629",
+            "PIE-1630",
+            "PIE-1631",
+            "PIE-1648",
+            "PIE-1652",
+            "PIE-1660",
+            "PIE-1704",
+            "PIE-1736",
+            "PIE-1754",
+            "PIE-1757"
+          ],
+          "openedThisWeek": 432,
+          "openedIds": [
+            "PIE-1671",
+            "PIE-1672",
+            "PIE-1673",
+            "PIE-1674",
+            "PIE-1675",
+            "PIE-1676",
+            "PIE-1677",
+            "PIE-1679",
+            "PIE-1680",
+            "PIE-1681",
+            "PIE-1683",
+            "PIE-1684",
+            "PIE-1686",
+            "PIE-1687",
+            "PIE-1688",
+            "PIE-1689",
+            "PIE-1690",
+            "PIE-1691",
+            "PIE-1692",
+            "PIE-1693",
+            "PIE-1694",
+            "PIE-1695",
+            "PIE-1696",
+            "PIE-1697",
+            "PIE-1698",
+            "PIE-1699",
+            "PIE-1700",
+            "PIE-1701",
+            "PIE-1703",
+            "PIE-1704",
+            "PIE-1705",
+            "PIE-1706",
+            "PIE-1707",
+            "PIE-1708",
+            "PIE-1709",
+            "PIE-1710",
+            "PIE-1711",
+            "PIE-1712",
+            "PIE-1713",
+            "PIE-1714",
+            "PIE-1715",
+            "PIE-1716",
+            "PIE-1717",
+            "PIE-1719",
+            "PIE-1720",
+            "PIE-1721",
+            "PIE-1722",
+            "PIE-1723",
+            "PIE-1724",
+            "PIE-1725",
+            "PIE-1726",
+            "PIE-1727",
+            "PIE-1728",
+            "PIE-1729",
+            "PIE-1730",
+            "PIE-1731",
+            "PIE-1732",
+            "PIE-1733",
+            "PIE-1734",
+            "PIE-1735",
+            "PIE-1736",
+            "PIE-1737",
+            "PIE-1738",
+            "PIE-1739",
+            "PIE-1740",
+            "PIE-1741",
+            "PIE-1742",
+            "PIE-1743",
+            "PIE-1744",
+            "PIE-1745",
+            "PIE-1746",
+            "PIE-1747",
+            "PIE-1748",
+            "PIE-1749",
+            "PIE-1750",
+            "PIE-1751",
+            "PIE-1752",
+            "PIE-1753",
+            "PIE-1754",
+            "PIE-1755",
+            "PIE-1756",
+            "PIE-1757",
+            "PIE-1758",
+            "PIE-1759",
+            "PIE-1761",
+            "PIE-1762",
+            "PIE-1763",
+            "PIE-1764",
+            "PIE-1765",
+            "PIE-1766",
+            "PIE-1767",
+            "PIE-1768",
+            "PIE-1769",
+            "PIE-1770",
+            "PIE-1771",
+            "PIE-1772",
+            "PIE-1773",
+            "PIE-1774",
+            "PIE-1775",
+            "PIE-1776",
+            "PIE-1777",
+            "PIE-1778",
+            "PIE-1779",
+            "PIE-1780",
+            "PIE-1781",
+            "PIE-1782",
+            "PIE-1783",
+            "PIE-1784",
+            "PIE-1785",
+            "PIE-1786",
+            "PIE-1787",
+            "PIE-1788",
+            "PIE-1789",
+            "PIE-1790",
+            "PIE-1791",
+            "PIE-1792",
+            "PIE-1793",
+            "PIE-1794",
+            "PIE-1795",
+            "PIE-1796",
+            "PIE-1797",
+            "PIE-1798",
+            "PIE-1799",
+            "PIE-1800",
+            "PIE-1801",
+            "PIE-1802",
+            "PIE-1803",
+            "PIE-1804",
+            "PIE-1805",
+            "PIE-1806",
+            "PIE-1807",
+            "PIE-1808",
+            "PIE-1809",
+            "PIE-1810",
+            "PIE-1811",
+            "PIE-1812",
+            "PIE-1813",
+            "PIE-1814",
+            "PIE-1815",
+            "PIE-1816",
+            "PIE-1817",
+            "PIE-1818",
+            "PIE-1819",
+            "PIE-1820",
+            "PIE-1821",
+            "PIE-1822",
+            "PIE-1823",
+            "PIE-1824",
+            "PIE-1825",
+            "PIE-1826",
+            "PIE-1827",
+            "PIE-1828",
+            "PIE-1829",
+            "PIE-1830",
+            "PIE-1831",
+            "PIE-1832",
+            "PIE-1833",
+            "PIE-1834",
+            "PIE-1835",
+            "PIE-1836",
+            "PIE-1837",
+            "PIE-1838",
+            "PIE-1839",
+            "PIE-1840",
+            "PIE-1841",
+            "PIE-1842",
+            "PIE-1843",
+            "PIE-1844",
+            "PIE-1845",
+            "PIE-1846",
+            "PIE-1847",
+            "PIE-1848",
+            "PIE-1849",
+            "PIE-1850",
+            "PIE-1851",
+            "PIE-1852",
+            "PIE-1853",
+            "PIE-1854",
+            "PIE-1855",
+            "PIE-1856",
+            "PIE-1857",
+            "PIE-1858",
+            "PIE-1859",
+            "PIE-1860",
+            "PIE-1861",
+            "PIE-1862",
+            "PIE-1863",
+            "PIE-1865",
+            "PIE-1866",
+            "PIE-1867",
+            "PIE-1868",
+            "PIE-1869",
+            "PIE-1870",
+            "PIE-1871",
+            "PIE-1872",
+            "PIE-1873",
+            "PIE-1874",
+            "PIE-1875",
+            "PIE-1876",
+            "PIE-1877",
+            "PIE-1879",
+            "PIE-1880",
+            "PIE-1881",
+            "PIE-1882",
+            "PIE-1883",
+            "PIE-1884",
+            "PIE-1885",
+            "PIE-1886",
+            "PIE-1887",
+            "PIE-1888",
+            "PIE-1889",
+            "PIE-1890",
+            "PIE-1891",
+            "PIE-1892",
+            "PIE-1893",
+            "PIE-1894",
+            "PIE-1896",
+            "PIE-1897",
+            "PIE-1899",
+            "PIE-1900",
+            "PIE-1901",
+            "PIE-1902",
+            "PIE-1903",
+            "PIE-1905",
+            "PIE-1906",
+            "PIE-1907",
+            "PIE-1908",
+            "PIE-1909",
+            "PIE-1911",
+            "PIE-1912",
+            "PIE-1913",
+            "PIE-1914",
+            "PIE-1915",
+            "PIE-1917",
+            "PIE-1918",
+            "PIE-1919",
+            "PIE-1920",
+            "PIE-1921",
+            "PIE-1924",
+            "PIE-1925",
+            "PIE-1926",
+            "PIE-1927",
+            "PIE-1928",
+            "PIE-1929",
+            "PIE-1930",
+            "PIE-1932",
+            "PIE-1933",
+            "PIE-1934",
+            "PIE-1935",
+            "PIE-1936",
+            "PIE-1937",
+            "PIE-1938",
+            "PIE-1940",
+            "PIE-1941",
+            "PIE-1942",
+            "PIE-1943",
+            "PIE-1944",
+            "PIE-1945",
+            "PIE-1946",
+            "PIE-1947",
+            "PIE-1949",
+            "PIE-1950",
+            "PIE-1951",
+            "PIE-1952",
+            "PIE-1953",
+            "PIE-1954",
+            "PIE-1955",
+            "PIE-1956",
+            "PIE-1957",
+            "PIE-1960",
+            "PIE-1961",
+            "PIE-1962",
+            "PIE-1963",
+            "PIE-1964",
+            "PIE-1965",
+            "PIE-1966",
+            "PIE-1967",
+            "PIE-1968",
+            "PIE-1969",
+            "PIE-1970",
+            "PIE-1972",
+            "PIE-1973",
+            "PIE-1974",
+            "PIE-1975",
+            "PIE-1976",
+            "PIE-1978",
+            "PIE-1979",
+            "PIE-1980",
+            "PIE-1981",
+            "PIE-1983",
+            "PIE-1984",
+            "PIE-1985",
+            "PIE-1986",
+            "PIE-1987",
+            "PIE-1988",
+            "PIE-1989",
+            "PIE-1990",
+            "PIE-1991",
+            "PIE-1992",
+            "PIE-1994",
+            "PIE-1996",
+            "PIE-1997",
+            "PIE-1998",
+            "PIE-1999",
+            "PIE-2000",
+            "PIE-2001",
+            "PIE-2002",
+            "PIE-2003",
+            "PIE-2004",
+            "PIE-2005",
+            "PIE-2006",
+            "PIE-2007",
+            "PIE-2008",
+            "PIE-2009",
+            "PIE-2010",
+            "PIE-2011",
+            "PIE-2012",
+            "PIE-2013",
+            "PIE-2014",
+            "PIE-2015",
+            "PIE-2016",
+            "PIE-2017",
+            "PIE-2018",
+            "PIE-2019",
+            "PIE-2020",
+            "PIE-2021",
+            "PIE-2022",
+            "PIE-2023",
+            "PIE-2024",
+            "PIE-2025",
+            "PIE-2026",
+            "PIE-2027",
+            "PIE-2028",
+            "PIE-2029",
+            "PIE-2030",
+            "PIE-2031",
+            "PIE-2032",
+            "PIE-2033",
+            "PIE-2034",
+            "PIE-2035",
+            "PIE-2036",
+            "PIE-2037",
+            "PIE-2038",
+            "PIE-2039",
+            "PIE-2040",
+            "PIE-2041",
+            "PIE-2042",
+            "PIE-2043",
+            "PIE-2046",
+            "PIE-2047",
+            "PIE-2048",
+            "PIE-2049",
+            "PIE-2050",
+            "PIE-2051",
+            "PIE-2052",
+            "PIE-2053",
+            "PIE-2054",
+            "PIE-2055",
+            "PIE-2056",
+            "PIE-2057",
+            "PIE-2058",
+            "PIE-2059",
+            "PIE-2060",
+            "PIE-2061",
+            "PIE-2062",
+            "PIE-2063",
+            "PIE-2064",
+            "PIE-2065",
+            "PIE-2066",
+            "PIE-2067",
+            "PIE-2068",
+            "PIE-2069",
+            "PIE-2070",
+            "PIE-2071",
+            "PIE-2072",
+            "PIE-2073",
+            "PIE-2074",
+            "PIE-2075",
+            "PIE-2076",
+            "PIE-2077",
+            "PIE-2078",
+            "PIE-2079",
+            "PIE-2080",
+            "PIE-2081",
+            "PIE-2082",
+            "PIE-2083",
+            "PIE-2084",
+            "PIE-2085",
+            "PIE-2086",
+            "PIE-2087",
+            "PIE-2088",
+            "PIE-2089",
+            "PIE-2090",
+            "PIE-2091",
+            "PIE-2092",
+            "PIE-2093",
+            "PIE-2094",
+            "PIE-2095",
+            "PIE-2096",
+            "PIE-2097",
+            "PIE-2098",
+            "PIE-2099",
+            "PIE-2100",
+            "PIE-2101",
+            "PIE-2102",
+            "PIE-2103",
+            "PIE-2104",
+            "PIE-2105",
+            "PIE-2106",
+            "PIE-2107",
+            "PIE-2108",
+            "PIE-2109",
+            "PIE-2110",
+            "PIE-2111",
+            "PIE-2112",
+            "PIE-2113",
+            "PIE-2114",
+            "PIE-2115",
+            "PIE-2116",
+            "PIE-2117",
+            "PIE-2118",
+            "PIE-2119",
+            "PIE-2120",
+            "PIE-2121",
+            "PIE-2122",
+            "PIE-2123",
+            "PIE-2124",
+            "PIE-2125",
+            "PIE-2126",
+            "PIE-2127",
+            "PIE-2128",
+            "PIE-2129"
+          ]
+        }
       },
       "targets": {
         "aiActions": {
@@ -128762,17 +131844,12 @@
         "uiImprovements": {
           "talal": 15
         },
-        "testing": {
-          "sanket": 70
-        },
         "tickets": {
           "kishan": 5,
           "odai": 5
         }
       },
-      "decisions": [
-        "7 pieces merged but not live — needs a cloud release"
-      ]
+      "decisions": []
     }
   ]
 }

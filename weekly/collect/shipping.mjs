@@ -11,8 +11,8 @@
 //
 // Same source and same reasoning as tickets.mjs: the internal dashboard's
 // already-refreshed data files, not a second GitHub pull. One pipeline.
-import { mondayOfWeekId } from '../../lib/isoweek.mjs';
 import { PEOPLE, zeroed, sumOverPeople } from './people.mjs';
+import { reviewsOrNull } from './reviews.mjs';
 
 const inWindow = (day, { start, end }) => Boolean(day) && day >= start && day <= end;
 
@@ -21,7 +21,7 @@ const inWindow = (day, { start, end }) => Boolean(day) && day >= start && day <=
 // excluding it would under-report the team's own subject.
 const TOUCHED_A_PIECE = new Set(['pieces', 'mixed']);
 
-export function collectShipping({ window, weekId, readJson }) {
+export function collectShipping({ window, readJson }) {
   try {
     const github = readJson('github.json');
     if (!Array.isArray(github?.mergedEvents)) throw new Error('github.json has no `mergedEvents` array');
@@ -45,20 +45,11 @@ export function collectShipping({ window, weekId, readJson }) {
       if (TOUCHED_A_PIECE.has(e.kind)) piecePrs += 1;
     }
 
-    // Reviews are weekly at best -- GitHub's search API cannot resolve them
-    // finer, which is why the internal pull buckets them by the Monday of each
-    // week and stamps `approx`. A week with no bucket is 0 rather than null:
-    // the buckets span the whole window, so a missing one means the week had
-    // none, not that nobody counted.
-    const bucket = (github.reviews?.weekly ?? []).find((w) => w.w === mondayOfWeekId(weekId));
-    const reviewsByPerson = Object.fromEntries(PEOPLE.map((p) => [p, Number(bucket?.[p]) || 0]));
+    const reviewsByPerson = reviewsOrNull(github, window);
 
-    // Chips for the strip, from the internal pull's recent-PR list. That list
-    // is capped upstream, so it can fall short of the headline on a big week --
-    // the count comes from `mergedEvents`, which is complete, and the strip
-    // shows what it can. A short strip under a true number beats a true strip
-    // under a number trimmed to match it.
-    const shipped = (github.recentPrs ?? [])
+    // Chips for the strip: every PR merged in the last three weeks, cut to this one.
+    // A file from before `weekPrs` holds the newest 20 only, and the strip says so.
+    const shipped = (github.weekPrs ?? github.recentPrs ?? [])
       .filter((pr) => pr?.state === 'MERGED' && inWindow(pr.mergedAt?.slice(0, 10), window))
       .map(({ number, title, url, author, kind }) => ({ number, title, url, author, kind }));
 
@@ -67,7 +58,7 @@ export function collectShipping({ window, weekId, readJson }) {
       prsMerged: sumOverPeople(byPerson),
       piecePrs,
       byPerson,
-      reviews: sumOverPeople(reviewsByPerson),
+      reviews: reviewsByPerson && sumOverPeople(reviewsByPerson),
       reviewsByPerson,
       reviewsApprox: github.reviews?.approx === true,
       shipped,

@@ -23,7 +23,20 @@ for (const [slug, ov] of Object.entries(readIf('output-schema/overrides.json')?.
 for (const [slug, ov] of Object.entries(readIf('ai-actions/overrides.json')?.pieces ?? {})) ref(ov.pr, slug);
 
 const REPO = 'activepieces/activepieces';
-const gh = (args) => JSON.parse(execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }));
+// Retried: the landing scan makes ~300 of these calls and, with LANDINGS_REQUIRED,
+// one lost to a network blip ("unexpected EOF", "TLS handshake timeout", a 502)
+// aborts the whole Saturday job. On 2026-12-19 that sank six runs in a row.
+const GH_TRIES = 3;
+const gh = (args) => {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return JSON.parse(execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }));
+    } catch (e) {
+      if (attempt >= GH_TRIES) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000 * attempt);
+    }
+  }
+};
 
 // Work IN FLIGHT is discovered, not declared. See lib/discover.mjs for why; the
 // short version is that a PR nobody wrote into a claims file used to be a PR the
@@ -45,12 +58,18 @@ const gh = (args) => JSON.parse(execFileSync('gh', args, { encoding: 'utf8', max
 // build still runs on the curated claims, which is what it did before this
 // existed. A hard failure here would take out the daily refresh over work that
 // is only ever additive.
+// The Saturday job archives the queue, so there a lost call or a list that hit its
+// limit stops the run (`openFailures`, checked at the end) instead of only warning.
+const OPEN_PR_LIMIT = 3000;
+const openFailures = [];
 function discover() {
   let open = [];
   try {
-    open = gh(['pr', 'list', '--repo', REPO, '--state', 'open', '--limit', '500',
+    open = gh(['pr', 'list', '--repo', REPO, '--state', 'open', '--limit', String(OPEN_PR_LIMIT),
       '--json', 'number,files,baseRefName']);
+    if (open.length >= OPEN_PR_LIMIT) openFailures.push(`open-PR list hit its limit of ${OPEN_PR_LIMIT}`);
   } catch (e) {
+    openFailures.push(`open-PR list failed (${e.message})`);
     console.warn(`⚠ open-PR discovery skipped (${e.message}) — in-flight counts fall back to the claims files`);
     return Object.fromEntries(ROLLOUTS.map((r) => [r, {}]));
   }
@@ -65,6 +84,7 @@ function discover() {
       const files = gh(['api', '--paginate', `repos/${REPO}/pulls/${pr.number}/files?per_page=100`]);
       withPatches.push({ number: pr.number, base: pr.baseRefName ?? null, files });
     } catch (e) {
+      openFailures.push(`open PR #${pr.number} files unavailable (${e.message})`);
       console.warn(`⚠ PR #${pr.number}: files unavailable (${e.message}) — not classified`);
     }
   }
@@ -161,7 +181,7 @@ for (const n of [...nums.keys()].sort((a, b) => a - b)) {
   // run fails CI and Pages keeps serving the last good deploy.
   let pr;
   try {
-    pr = JSON.parse(execFileSync('gh', ['api', `repos/activepieces/activepieces/pulls/${n}`], { encoding: 'utf8' }));
+    pr = gh(['api', `repos/${REPO}/pulls/${n}`]);
   } catch (e) {
     throw new Error(`PR #${n} fetch failed (check the number in overrides/pieces.json, gh auth, rate limits): ${e.message}`);
   }
@@ -171,8 +191,7 @@ for (const n of [...nums.keys()].sort((a, b) => a - b)) {
   let verdict = { approved: false, approvedAt: null };
   if (state === 'OPEN') {
     try {
-      verdict = reviewVerdict(JSON.parse(execFileSync('gh', ['api', '--paginate',
-        `repos/activepieces/activepieces/pulls/${n}/reviews?per_page=100`], { encoding: 'utf8' })));
+      verdict = reviewVerdict(gh(['api', '--paginate', `repos/${REPO}/pulls/${n}/reviews?per_page=100`]));
     } catch (e) {
       throw new Error(`PR #${n} reviews fetch failed: ${e.message}`);
     }
@@ -235,4 +254,7 @@ console.log(`✓ fetched ${Object.keys(prs).length} PRs → data/pr-states.json`
 if (landingScan.error) {
   console.error(`✗ ${landingScan.error}`);
   throw new Error('landing scan incomplete (LANDINGS_REQUIRED=1)');
+}
+if (openFailures.length && process.env.LANDINGS_REQUIRED === '1') {
+  throw new Error(`open-PR discovery incomplete (LANDINGS_REQUIRED=1): ${openFailures.join('; ')}`);
 }

@@ -392,7 +392,7 @@ const collectorReasons = () => {
   const window = { start: '2026-07-25', end: '2026-07-31' };
   const stale = (name) => ({
     'linear.json': { stamp: '2026-07-20', events: [], recent: [] },
-    'github.json': { stamp: '2026-07-20', mergedEvents: [], reviews: { weekly: [] } },
+    'github.json': { stamp: '2026-07-20', mergedEvents: [], reviews: { events: [] } },
   }[name]);
   const tickets = (over) => collectTickets({ window, weekId: '2026-W31', linearRefreshPending: false, ...over });
   return [
@@ -726,7 +726,7 @@ test("the PRs merged box carries the titles of the PRs it shipped", () => {
     shipped: [{ number: 5, title: 'feat(health): piece health board', url: 'https://x/pull/5' }] } })]),
     'PRs merged');
   assert.match(tile, /Piece health board/);
-  assert.match(tile, /Shipped/);
+  assert.match(tile, /Latest 1 of 7/);
   assert.doesNotMatch(tile, /class="ic"/, 'a PR title has no logo');
 });
 

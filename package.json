@@ -5,7 +5,7 @@
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
-    "fetch": "bash scripts/fetch-cloud.sh && bash scripts/fetch-repo-ai.sh && node scripts/fetch-pr-states.mjs && node scripts/fetch-ai-audit.mjs",
+    "fetch": "bash scripts/fetch-cloud.sh && bash scripts/fetch-repo-ai.sh && node scripts/fetch-pr-states.mjs && node scripts/fetch-ui-prs.mjs && node scripts/fetch-ai-audit.mjs",
     "fetch:ai": "bash scripts/fetch-repo-ai.sh",
     "fetch:prs": "node scripts/fetch-pr-states.mjs",
     "fetch:audit": "node scripts/fetch-ai-audit.mjs",

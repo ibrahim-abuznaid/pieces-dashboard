@@ -44,6 +44,12 @@ export const GITHUB = {
   talal: 'Talaljaber',
 };
 
+// The company's own logins beside the team's. Used only to tell our open PRs from the
+// community's in a review queue, never for credit.
+const COMPANY = ['ibrahim-abuznaid', 'AhmadTash'];
+export const isTeamLogin = (login) => personOf(login) !== null
+  || COMPANY.some((c) => c.toLowerCase() === String(login).toLowerCase());
+
 // GitHub treats logins case-insensitively and so do its APIs' answers, so a
 // login is matched the same way. Null for anyone off the team — the caller
 // decides whether that is "others" or "not credited".

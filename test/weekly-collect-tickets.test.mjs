@@ -41,8 +41,8 @@ const GITHUB = {
     { d: '2026-07-31', p: 'sanket', kind: 'pieces' },
     { d: '2026-07-10', p: 'sanket', kind: 'pieces' },
   ],
-  reviews: { kishan: 199, sanket: 120, approx: true,
-    weekly: [{ w: '2026-07-20', kishan: 3, sanket: 2 }, { w: '2026-07-27', kishan: 12, sanket: 9 }] },
+  reviews: { kishan: 199, sanket: 120, approx: false,
+    events: [{ d: '2026-07-25', p: 'kishan', n: 1 }, { d: '2026-07-31', p: 'sanket', n: 1 }, { d: '2026-08-01', p: 'sanket', n: 2 }] },
 };
 
 const read = (over = {}) => (name) => ({ 'linear.json': LINEAR, 'github.json': GITHUB, ...over }[name]);
@@ -59,13 +59,13 @@ test('merged PRs counted per person inside the window', () => {
   assert.deepEqual(out.prsMerged, { kishan: 2, sanket: 1, odai: 0, talal: 0 });
 });
 
-test('reviews come from the weekly bucket keyed by the Monday of the week', () => {
+test('reviews are dated by the review, inside the Sat-Fri week', () => {
   const out = collectTickets({ window: WINDOW, weekId: WEEK, readJson: read(), linearRefreshPending: false });
-  assert.deepEqual(out.reviews, { kishan: 12, sanket: 9, odai: 0, talal: 0 });
+  assert.deepEqual(out.reviews, { kishan: 1, sanket: 1, odai: 0, talal: 0 });
 });
 
-test('a missing weekly review bucket yields zeros, not a crash', () => {
-  const gh = { ...GITHUB, reviews: { ...GITHUB.reviews, weekly: [] } };
+test('a week with no review yields zeros, not a crash', () => {
+  const gh = { ...GITHUB, reviews: { ...GITHUB.reviews, events: [] } };
   const out = collectTickets({ window: WINDOW, weekId: WEEK, readJson: read({ 'github.json': gh }), linearRefreshPending: false });
   assert.deepEqual(out.reviews, { kishan: 0, sanket: 0, odai: 0, talal: 0 });
 });

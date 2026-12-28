@@ -22,6 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { deriveStage, assigneesOf } from '../lib/stages.mjs';
 import { claimedPr } from '../lib/discover.mjs';
 import { authorOf } from '../lib/credit.mjs';
+import { nothingToImprove } from '../lib/ui-prs.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -39,6 +40,9 @@ const discovered = (() => { try { return read('../data/discovered-claims.json');
 // (scripts/fetch-pr-states.mjs), so the weekly targets can credit its author.
 // Optional like discovery: without it those rows publish `author: null`.
 const landings = (() => { try { return read('../data/landings.json'); } catch { return {}; } })();
+
+// Merged "ui improvement" PRs per piece (scripts/fetch-ui-prs.mjs). Optional like the rest.
+const uiPrs = (() => { try { return read('../data/ui-prs.json'); } catch { return {}; } })();
 
 const DIST = join(ROOT, '../dist/ui-improvements');
 
@@ -82,6 +86,8 @@ const cloudMeasured = coverage.some((c) => typeof c?.uiGrouped === 'number');
 // `merged` — and `live` is a strictly-narrower subset of it.
 function stageOf(claim, cov) {
   if (cloudMeasured && liveOnCloud(cov)) return 'live';
+  // Its UI PR merged and its forms are too small to group: nothing is left to publish.
+  if (nothingToImprove(cov, uiPrs[claim.slug])) return 'live';
   const derived = deriveStage(claim, prData.prs);
   if (derived === 'merged') return 'merged';
   if (derived === 'pr-open') return 'review';
@@ -112,7 +118,8 @@ const rowFor = (claim) => {
     prState: pr != null ? (prData.prs[pr]?.state ?? null) : null,
     mergedAt: pr != null ? (prData.prs[pr]?.mergedAt ?? null) : null,
     assignees: assigneesOf({ assignee: claim.assignee ?? null, pr }, prData.prs),
-    author: authorOf({ slug: claim.slug, pr, stage }, 'uiImprovements', prData.prs, landings),
+    author: (!liveOnCloud(cov) && nothingToImprove(cov, uiPrs[claim.slug]) ? uiPrs[claim.slug].author : null)
+      ?? authorOf({ slug: claim.slug, pr, stage }, 'uiImprovements', prData.prs, landings),
     note: claim.note ?? null,
   };
 };
@@ -141,6 +148,11 @@ const claimed = new Set(rows.map((r) => r.folder));
 for (const [folder, cov] of covByFolder) {
   if (claimed.has(folder) || !cloudMeasured || !liveOnCloud(cov)) continue;
   console.warn(`WARN ${folder} publishes the new property UI but has no row in ui-improvements/pieces.json — add it (slug + pr) so the week it landed can be attributed`);
+  rows.push(rowFor({ slug: folder }));
+}
+
+for (const [folder, cov] of covByFolder) {
+  if (rows.some((r) => r.folder === folder) || liveOnCloud(cov) || !nothingToImprove(cov, uiPrs[folder])) continue;
   rows.push(rowFor({ slug: folder }));
 }
 
